@@ -1,0 +1,507 @@
+{
+ "_comment": [
+  "Site page of Case 061. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 07/12/2026 from case061.json, SCRIPT_EN.md and CASE061_RICERCA.md (reading status per source). The engine lists C01 and C06 twice: the build shows the second ones as C01b and C06b."
+ ],
+ "case": "061",
+ "engine_case": "Motore Vox/cases/case061.json",
+ "world": "prehistory",
+ "status": "CLOSED",
+ "updated": "2026-12-07",
+ "dominant_label": "HYPOTHESIS",
+ "yt": "G_iwrtVVXJE",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_061/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_giants.jpg",
+  "model": "p_ast.jpg",
+  "src_dir": "../Motore Vox/assets/case_061/raw",
+  "copy": {
+   "cover.jpg": "061_K_COVER.png",
+   "p_ahv.jpg": "061_B_AHVAYTUM.png",
+   "p_giants.jpg": "061_D_GIANTS.png",
+   "p_wonder.jpg": "061_G_WONDER.png",
+   "p_park.jpg": "061_J_PARK.png",
+   "p_ast.jpg": "061_X_ASTEROID.png"
+  }
+ },
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/G_iwrtVVXJE"
+  }
+ ],
+ "related": [
+  "071",
+  "020"
+ ],
+ "numbers": {
+  "ma230": {
+   "v": 230,
+   "d": 0
+  },
+  "ma233": {
+   "v": 233,
+   "d": 0
+  },
+  "reign": {
+   "v": 165,
+   "d": 0
+  },
+  "ma66": {
+   "v": 66,
+   "d": 0
+  },
+  "impact_exact": {
+   "v": 66038000,
+   "d": 0
+  },
+  "wc": {
+   "v": 66.7,
+   "d": 1
+  },
+  "birds": {
+   "v": 11063,
+   "d": 0
+  },
+  "birds_all": {
+   "v": 11227,
+   "d": 0
+  },
+  "birds_ext": {
+   "v": 164,
+   "d": 0
+  },
+  "mammals": {
+   "v": 6774,
+   "d": 0
+  },
+  "ratio": {
+   "v": 1.6,
+   "d": 1,
+   "u": "×"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C01",
+   "img": "p_ahv.jpg"
+  },
+  {
+   "claim": "C03",
+   "img": "p_giants.jpg"
+  },
+  {
+   "claim": "C10",
+   "img": "p_wonder.jpg"
+  },
+  {
+   "claim": "C04",
+   "img": "p_park.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C06",
+    "C06b"
+   ],
+   "axis_max": 12000,
+   "axis": [
+    0,
+    4000,
+    8000,
+    12000
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "birds",
+     "width": 11063,
+     "color": "gold"
+    },
+    {
+     "val": "mammals",
+     "width": 6774,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C01",
+  "C01b",
+  "C02",
+  "C03",
+  "C04",
+  "C05",
+  "C10",
+  "C06",
+  "C06b"
+ ],
+ "source_names": {
+  "C01": "Lovelace et al. 2025 · Zoological Journal of the Linnean Society 203(1)",
+  "C01b": "University of Wisconsin–Madison · announcement, 7 January 2025",
+  "C02": "Desojo et al. 2020 · Scientific Reports",
+  "C03": "UC Berkeley 2013 · Renne et al., Science",
+  "C04": "Natural History Museum, London · How dinosaurs evolved into birds",
+  "C05": "University of Bath 2018 · Field et al., Current Biology",
+  "C10": "University of Cambridge 2020 · Field et al., Nature",
+  "C06": "IOC World Bird List v15.2",
+  "C06b": "Mammal Diversity Database v2.5"
+ },
+ "read_override": {
+  "C01": "abstract",
+  "C01b": "full",
+  "C02": "abstract",
+  "C03": "full",
+  "C04": "full",
+  "C05": "full",
+  "C10": "full",
+  "C06": "data",
+  "C06b": "data"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if dinosaurs never went extinct?",
+   "title_html": "What if dinosaurs never went <em>extinct</em>?",
+   "seo_title": "What If Dinosaurs Never Went Extinct? | Case 061 | Pandas Lab",
+   "description": "An asteroid ended the age of the giants. But some dinosaurs made it through, and they are still everywhere. The evidence, from Wyoming to your street, and every source.",
+   "lede": "An asteroid ended the age of the giants. But the question has a true and surprising answer, and it is probably pecking at the pavement near you right now.",
+   "q_h2": "A clue at your <em>feet</em>",
+   "q_p": [
+    "In January 2025, scientists named North America's oldest known dinosaur, <i>Ahvaytum bahndooiveche</i>, from rocks in Wyoming about {ma230} million years old [OBSERVED]. It was about the size of a chicken, with a really long tail [ESTIMATE].",
+    "The oldest known dinosaurs are about {ma233} million years old [ESTIMATE]. Then, {ma66} million years ago, an asteroid hit [OBSERVED]. That makes about {reign} million years of dinosaurs walking the Earth [ESTIMATE]. So what if they never went extinct?"
+   ],
+   "q_note": "so who made it through? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "~{ma230} <small>million years</small>",
+     "text": "Known from just a few leg bones, Ahvaytum is the oldest dinosaur yet found in North America, according to the scientists who described it [OBSERVED]. It was probably an early cousin of the long-necked giants.",
+     "alt": "Felt early dinosaur with a long tail walking along a misty riverbank"
+    },
+    {
+     "big": "{ma66} <small>million years ago</small>",
+     "text": "The asteroid struck about {impact_exact} years ago, a date measured on rocks from the impact layer [OBSERVED]. The giants that had dominated the land were gone.",
+     "alt": "Felt long-necked dinosaurs drinking at a lake at sunset"
+    },
+    {
+     "big": "{wc} <small>million years</small>",
+     "text": "In 2020, scientists described a nearly complete bird skull from shortly before the impact, <i>Asteriornis</i>. Its nickname: the Wonderchicken [OBSERVED].",
+     "alt": "Felt palaeontologist holding up a small bird fossil next to a chicken"
+    },
+    {
+     "text": "Here is the twist: dinosaurs never went extinct. In the words of the Natural History Museum in London, strictly speaking, all birds are dinosaurs [OBSERVED].",
+     "alt": "Felt old man feeding pigeons on a park bench in autumn"
+    }
+   ],
+   "chart_e": {
+    "title": "Living species today",
+    "sub": "birds and wild mammals · counts from the IOC World Bird List and the Mammal Diversity Database",
+    "rows": [
+     "Birds, the dinosaurs that made it",
+     "Mammals"
+    ],
+    "read": "How to read it: each bar counts the living species in the group. The birds outnumber the mammals by about {ratio}.",
+    "note": "Bird count: {birds_all} species in the list, minus {birds_ext} that are extinct [OBSERVED]."
+   },
+   "m_h2": "The day the <em>forests</em> fell",
+   "m_p": [
+    "After the impact, forests collapsed around the world. A study of bird family trees and fossil pollen suggests that the only birds to make it through lived on the ground: those that lived in trees had nowhere left to go [HYPOTHESIS].",
+    "The Wonderchicken fits the picture: a small bird from shortly before the impact, close to the common ancestor of today's chickens and ducks [OBSERVED]. Exactly who survived, and why, is still being studied."
+   ],
+   "v_h2": "Not extinct. <em>Still here.</em>",
+   "v_p": [
+    "<b>What we know:</b> birds are dinosaurs, a line that runs straight past the asteroid. Today there are {birds} living bird species, against {mammals} species of wild mammals [OBSERVED].",
+    "<b>What we don't:</b> exactly why some birds survived when every other dinosaur died [HYPOTHESIS]. But the next pigeon you see is a living dinosaur."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C01": "The description of <i>Ahvaytum bahndooiveche</i>, Wyoming, about {ma230} million years old.",
+    "C01b": "The university's announcement: about the size of a chicken, with a really long tail, and North America's oldest known dinosaur.",
+    "C02": "The oldest known dinosaurs of the saurischian group: about {ma233} million years old.",
+    "C03": "The date of the impact: about {impact_exact} years ago.",
+    "C04": "Strictly speaking, all birds are dinosaurs.",
+    "C05": "After the forests collapsed, only birds living on the ground made it through.",
+    "C10": "<i>Asteriornis</i>, the Wonderchicken: about {wc} million years old.",
+    "C06": "The IOC World Bird List: {birds_all} species, {birds_ext} of them extinct, so {birds} living.",
+    "C06b": "The Mammal Diversity Database: {mammals} living wild mammal species."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se i dinosauri non si fossero mai estinti?",
+   "title_html": "E se i dinosauri non si fossero mai <em>estinti</em>?",
+   "seo_title": "E se i dinosauri non si fossero mai estinti? | Caso 061 | Pandas Lab",
+   "description": "Un asteroide ha chiuso l'era dei giganti. Ma alcuni dinosauri ce l'hanno fatta, e sono ancora ovunque. Le prove, dal Wyoming alla tua strada, e tutte le fonti.",
+   "lede": "Un asteroide ha chiuso l'era dei giganti. Ma la domanda ha una risposta vera e sorprendente, e probabilmente sta beccando il marciapiede vicino a te in questo momento.",
+   "q_h2": "Un indizio ai tuoi <em>piedi</em>",
+   "q_p": [
+    "Nel gennaio 2025 gli scienziati hanno dato un nome al più antico dinosauro noto del Nord America, <i>Ahvaytum bahndooiveche</i>, da rocce del Wyoming di circa {ma230} milioni di anni [OBSERVED]. Era grande più o meno come un pollo, con una coda lunghissima [ESTIMATE].",
+    "I dinosauri più antichi conosciuti hanno circa {ma233} milioni di anni [ESTIMATE]. Poi, {ma66} milioni di anni fa, è arrivato un asteroide [OBSERVED]. Fanno circa {reign} milioni di anni di dinosauri sulla Terra [ESTIMATE]. E se non si fossero mai estinti?"
+   ],
+   "q_note": "e allora chi ce l'ha fatta? →",
+   "e_h2": "Quattro <em>reperti</em>",
+   "ex": [
+    {
+     "big": "~{ma230} <small>milioni di anni</small>",
+     "text": "Conosciuto solo da poche ossa della zampa, Ahvaytum è il dinosauro più antico mai trovato in Nord America, secondo gli scienziati che l'hanno descritto [OBSERVED]. Probabilmente era un lontano cugino dei giganti dal collo lungo.",
+     "alt": "Dinosauro primitivo di feltro dalla lunga coda che cammina lungo un fiume nella nebbia"
+    },
+    {
+     "big": "{ma66} <small>milioni di anni fa</small>",
+     "text": "L'asteroide ha colpito circa {impact_exact} anni fa, una data misurata sulle rocce dello strato dell'impatto [OBSERVED]. I giganti che dominavano le terre emerse sono scomparsi.",
+     "alt": "Dinosauri di feltro dal collo lungo che bevono in un lago al tramonto"
+    },
+    {
+     "big": "{wc} <small>milioni di anni</small>",
+     "text": "Nel 2020 gli scienziati hanno descritto un cranio d'uccello quasi completo di poco prima dell'impatto, <i>Asteriornis</i>. Il soprannome: il Wonderchicken, il «pollo meraviglia» [OBSERVED].",
+     "alt": "Paleontologa di feltro che mostra un piccolo fossile d'uccello accanto a un pollo"
+    },
+    {
+     "text": "Ecco la svolta: i dinosauri non si sono mai estinti. Come dice il Natural History Museum di Londra, a rigore tutti gli uccelli sono dinosauri [OBSERVED].",
+     "alt": "Anziano di feltro che dà da mangiare ai piccioni su una panchina in autunno"
+    }
+   ],
+   "chart_e": {
+    "title": "Specie viventi oggi",
+    "sub": "uccelli e mammiferi selvatici · conteggi della IOC World Bird List e del Mammal Diversity Database",
+    "rows": [
+     "Uccelli, i dinosauri sopravvissuti",
+     "Mammiferi"
+    ],
+    "read": "Come si legge: ogni barra conta le specie viventi del gruppo. Gli uccelli sono circa {ratio} i mammiferi.",
+    "note": "Conteggio degli uccelli: {birds_all} specie nella lista, meno {birds_ext} estinte [OBSERVED]."
+   },
+   "m_h2": "Il giorno in cui caddero le <em>foreste</em>",
+   "m_p": [
+    "Dopo l'impatto le foreste crollarono in tutto il mondo. Uno studio sugli alberi genealogici degli uccelli e sui pollini fossili suggerisce che ce la fecero solo gli uccelli che vivevano a terra: quelli che vivevano sugli alberi non avevano più dove stare [HYPOTHESIS].",
+    "Il Wonderchicken è coerente con questo quadro: un piccolo uccello di poco prima dell'impatto, vicino all'antenato comune di polli e anatre di oggi [OBSERVED]. Chi sia sopravvissuto esattamente, e perché, è ancora oggetto di studio."
+   ],
+   "v_h2": "Non estinti. <em>Ancora qui.</em>",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> gli uccelli sono dinosauri, una linea che passa dritta oltre l'asteroide. Oggi esistono {birds} specie di uccelli viventi, contro {mammals} specie di mammiferi selvatici [OBSERVED].",
+    "<b>Cosa non sappiamo:</b> perché esattamente alcuni uccelli siano sopravvissuti mentre tutti gli altri dinosauri sono scomparsi [HYPOTHESIS]. Ma il prossimo piccione che vedi è un dinosauro vivente."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C01": "La descrizione di <i>Ahvaytum bahndooiveche</i>, Wyoming, circa {ma230} milioni di anni.",
+    "C01b": "Il comunicato dell'università: grande come un pollo, con una coda lunghissima, ed è il più antico dinosauro noto del Nord America.",
+    "C02": "I più antichi dinosauri noti del gruppo dei saurischi: circa {ma233} milioni di anni.",
+    "C03": "La data dell'impatto: circa {impact_exact} anni fa.",
+    "C04": "A rigore, tutti gli uccelli sono dinosauri.",
+    "C05": "Dopo il crollo delle foreste sopravvissero solo gli uccelli che vivevano a terra.",
+    "C10": "<i>Asteriornis</i>, il Wonderchicken: circa {wc} milioni di anni.",
+    "C06": "La IOC World Bird List: {birds_all} specie, di cui {birds_ext} estinte, quindi {birds} viventi.",
+    "C06b": "Il Mammal Diversity Database: {mammals} specie di mammiferi selvatici viventi."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn die Dinosaurier nie ausgestorben wären?",
+   "title_html": "Was wäre, wenn die Dinosaurier nie <em>ausgestorben</em> wären?",
+   "seo_title": "Was wäre, wenn die Dinosaurier nie ausgestorben wären? | Fall 061 | Pandas Lab",
+   "description": "Ein Asteroid beendete das Zeitalter der Giganten. Aber einige Dinosaurier kamen durch, und sie sind noch überall. Die Beweise, von Wyoming bis in deine Straße, und alle Quellen.",
+   "lede": "Ein Asteroid beendete das Zeitalter der Giganten. Aber die Frage hat eine wahre und überraschende Antwort, und die pickt wahrscheinlich gerade in deiner Nähe auf dem Gehweg.",
+   "q_h2": "Ein Hinweis zu deinen <em>Füßen</em>",
+   "q_p": [
+    "Im Januar 2025 benannten Forschende den ältesten bekannten Dinosaurier Nordamerikas, <i>Ahvaytum bahndooiveche</i>, aus etwa {ma230} Millionen Jahre alten Gesteinen in Wyoming [OBSERVED]. Er war etwa so groß wie ein Huhn, mit einem sehr langen Schwanz [ESTIMATE].",
+    "Die ältesten bekannten Dinosaurier sind etwa {ma233} Millionen Jahre alt [ESTIMATE]. Dann, vor {ma66} Millionen Jahren, schlug ein Asteroid ein [OBSERVED]. Das sind etwa {reign} Millionen Jahre, in denen Dinosaurier die Erde bevölkerten [ESTIMATE]. Was wäre also, wenn sie nie ausgestorben wären?"
+   ],
+   "q_note": "wer kam also durch? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "~{ma230} <small>Mio. Jahre</small>",
+     "text": "Ahvaytum ist nur von wenigen Beinknochen bekannt und laut den Forschenden, die ihn beschrieben haben, der älteste bisher in Nordamerika gefundene Dinosaurier [OBSERVED]. Wahrscheinlich war er ein früher Vetter der langhalsigen Giganten.",
+     "alt": "Früher Dinosaurier aus Filz mit langem Schwanz an einem nebligen Flussufer"
+    },
+    {
+     "big": "vor {ma66} <small>Mio. Jahren</small>",
+     "text": "Der Asteroid schlug vor etwa {impact_exact} Jahren ein, ein Datum, das an Gesteinen aus der Einschlagsschicht gemessen wurde [OBSERVED]. Die Giganten, die das Land beherrscht hatten, waren verschwunden.",
+     "alt": "Langhalsige Dinosaurier aus Filz trinken bei Sonnenuntergang an einem See"
+    },
+    {
+     "big": "{wc} <small>Mio. Jahre</small>",
+     "text": "Im Jahr 2020 beschrieben Forschende einen fast vollständigen Vogelschädel aus der Zeit kurz vor dem Einschlag, <i>Asteriornis</i>. Sein Spitzname: das Wonderchicken, das „Wunderhuhn“ [OBSERVED].",
+     "alt": "Paläontologin aus Filz hält ein kleines Vogelfossil neben ein Huhn"
+    },
+    {
+     "text": "Hier ist die Wendung: Die Dinosaurier sind nie ausgestorben. Mit den Worten des Natural History Museum in London: Streng genommen sind alle Vögel Dinosaurier [OBSERVED].",
+     "alt": "Älterer Mann aus Filz füttert im Herbst Tauben auf einer Parkbank"
+    }
+   ],
+   "chart_e": {
+    "title": "Heute lebende Arten",
+    "sub": "Vögel und wildlebende Säugetiere · Zahlen aus der IOC World Bird List und der Mammal Diversity Database",
+    "rows": [
+     "Vögel, die Dinosaurier, die es geschafft haben",
+     "Säugetiere"
+    ],
+    "read": "So liest man es: Jeder Balken zählt die lebenden Arten der Gruppe. Es gibt etwa {ratio} so viele Vogelarten wie Säugetierarten.",
+    "note": "Vogelzahl: {birds_all} Arten in der Liste, abzüglich {birds_ext} ausgestorbener [OBSERVED]."
+   },
+   "m_h2": "Der Tag, an dem die <em>Wälder</em> fielen",
+   "m_p": [
+    "Nach dem Einschlag brachen weltweit die Wälder zusammen. Eine Studie über Vogelstammbäume und fossile Pollen legt nahe, dass nur Vögel überlebten, die am Boden lebten: Die Baumbewohner hatten keinen Lebensraum mehr [HYPOTHESIS].",
+    "Das Wonderchicken passt ins Bild: ein kleiner Vogel aus der Zeit kurz vor dem Einschlag, nahe am gemeinsamen Vorfahren der heutigen Hühner und Enten [OBSERVED]. Wer genau überlebte, und warum, wird noch erforscht."
+   ],
+   "v_h2": "Nicht ausgestorben. <em>Noch da.</em>",
+   "v_p": [
+    "<b>Was wir wissen:</b> Vögel sind Dinosaurier, eine Linie, die direkt am Asteroiden vorbeiführt. Heute gibt es {birds} lebende Vogelarten, gegenüber {mammals} Arten wildlebender Säugetiere [OBSERVED].",
+    "<b>Was wir nicht wissen:</b> warum genau einige Vögel überlebten, während alle anderen Dinosaurier starben [HYPOTHESIS]. Aber die nächste Taube, die du siehst, ist ein lebender Dinosaurier."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C01": "Die Beschreibung von <i>Ahvaytum bahndooiveche</i>, Wyoming, etwa {ma230} Millionen Jahre alt.",
+    "C01b": "Die Mitteilung der Universität: etwa so groß wie ein Huhn, mit sehr langem Schwanz, und Nordamerikas ältester bekannter Dinosaurier.",
+    "C02": "Die ältesten bekannten Dinosaurier aus der Gruppe der Saurischier: etwa {ma233} Millionen Jahre alt.",
+    "C03": "Das Datum des Einschlags: vor etwa {impact_exact} Jahren.",
+    "C04": "Streng genommen sind alle Vögel Dinosaurier.",
+    "C05": "Nach dem Zusammenbruch der Wälder überlebten nur Vögel, die am Boden lebten.",
+    "C10": "<i>Asteriornis</i>, das Wonderchicken: etwa {wc} Millionen Jahre alt.",
+    "C06": "Die IOC World Bird List: {birds_all} Arten, davon {birds_ext} ausgestorben, also {birds} lebende.",
+    "C06b": "Die Mammal Diversity Database: {mammals} lebende Arten wildlebender Säugetiere."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si los dinosaurios nunca se hubieran extinguido?",
+   "title_html": "¿Y si los dinosaurios nunca se hubieran <em>extinguido</em>?",
+   "seo_title": "¿Y si los dinosaurios nunca se hubieran extinguido? | Caso 061 | Pandas Lab",
+   "description": "Un asteroide acabó con la era de los gigantes. Pero algunos dinosaurios sobrevivieron, y siguen por todas partes. Las pruebas, de Wyoming a tu calle, y todas las fuentes.",
+   "lede": "Un asteroide acabó con la era de los gigantes. Pero la pregunta tiene una respuesta real y sorprendente, y probablemente está picoteando la acera cerca de ti ahora mismo.",
+   "q_h2": "Una pista a tus <em>pies</em>",
+   "q_p": [
+    "En enero de 2025, los científicos pusieron nombre al dinosaurio más antiguo conocido de Norteamérica, <i>Ahvaytum bahndooiveche</i>, hallado en rocas de Wyoming de unos {ma230} millones de años [OBSERVED]. Era más o menos del tamaño de una gallina, con una cola larguísima [ESTIMATE].",
+    "Los dinosaurios más antiguos conocidos tienen unos {ma233} millones de años [ESTIMATE]. Después, hace {ma66} millones de años, cayó un asteroide [OBSERVED]. Son unos {reign} millones de años de dinosaurios sobre la Tierra [ESTIMATE]. ¿Y si nunca se hubieran extinguido?"
+   ],
+   "q_note": "¿y quién sobrevivió? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "~{ma230} <small>millones de años</small>",
+     "text": "Conocido solo por unos pocos huesos de la pata, Ahvaytum es el dinosaurio más antiguo hallado hasta ahora en Norteamérica, según los científicos que lo describieron [OBSERVED]. Probablemente era un primo temprano de los gigantes de cuello largo.",
+     "alt": "Dinosaurio primitivo de fieltro con una cola larga que camina junto a un río entre la niebla"
+    },
+    {
+     "big": "hace {ma66} <small>millones de años</small>",
+     "text": "El asteroide impactó hace unos {impact_exact} años, una fecha medida en rocas de la capa del impacto [OBSERVED]. Los gigantes que habían dominado la tierra desaparecieron.",
+     "alt": "Dinosaurios de fieltro de cuello largo bebiendo en un lago al atardecer"
+    },
+    {
+     "big": "{wc} <small>millones de años</small>",
+     "text": "En 2020, los científicos describieron un cráneo de ave casi completo de poco antes del impacto, <i>Asteriornis</i>. Su apodo: el Wonderchicken, el «pollo maravilla» [OBSERVED].",
+     "alt": "Paleontóloga de fieltro que muestra un pequeño fósil de ave junto a una gallina"
+    },
+    {
+     "text": "Aquí está el giro: los dinosaurios nunca se extinguieron. En palabras del Museo de Historia Natural de Londres, en sentido estricto, todas las aves son dinosaurios [OBSERVED].",
+     "alt": "Anciano de fieltro que da de comer a las palomas en un banco del parque en otoño"
+    }
+   ],
+   "chart_e": {
+    "title": "Especies vivas hoy",
+    "sub": "aves y mamíferos silvestres · recuentos de la IOC World Bird List y de la Mammal Diversity Database",
+    "rows": [
+     "Aves, los dinosaurios que sobrevivieron",
+     "Mamíferos"
+    ],
+    "read": "Cómo leerlo: cada barra cuenta las especies vivas del grupo. Hay unas {ratio} más especies de aves que de mamíferos.",
+    "note": "Recuento de aves: {birds_all} especies en la lista, menos {birds_ext} extintas [OBSERVED]."
+   },
+   "m_h2": "El día que cayeron los <em>bosques</em>",
+   "m_p": [
+    "Tras el impacto, los bosques se derrumbaron en todo el mundo. Un estudio de los árboles genealógicos de las aves y del polen fósil sugiere que solo sobrevivieron las aves que vivían en el suelo: las que vivían en los árboles se quedaron sin lugar [HYPOTHESIS].",
+    "El Wonderchicken encaja en el cuadro: un ave pequeña de poco antes del impacto, cercana al ancestro común de las gallinas y los patos actuales [OBSERVED]. Quién sobrevivió exactamente, y por qué, todavía se está estudiando."
+   ],
+   "v_h2": "No extintos. <em>Siguen aquí.</em>",
+   "v_p": [
+    "<b>Lo que sabemos:</b> las aves son dinosaurios, un linaje que pasa de largo junto al asteroide. Hoy existen {birds} especies de aves vivas, frente a {mammals} especies de mamíferos silvestres [OBSERVED].",
+    "<b>Lo que no sabemos:</b> por qué exactamente algunas aves sobrevivieron cuando todos los demás dinosaurios murieron [HYPOTHESIS]. Pero la próxima paloma que veas es un dinosaurio vivo."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C01": "La descripción de <i>Ahvaytum bahndooiveche</i>, Wyoming, de unos {ma230} millones de años.",
+    "C01b": "El comunicado de la universidad: del tamaño de una gallina, con una cola larguísima, y el dinosaurio más antiguo conocido de Norteamérica.",
+    "C02": "Los dinosaurios más antiguos conocidos del grupo de los saurisquios: unos {ma233} millones de años.",
+    "C03": "La fecha del impacto: hace unos {impact_exact} años.",
+    "C04": "En sentido estricto, todas las aves son dinosaurios.",
+    "C05": "Tras el derrumbe de los bosques, solo sobrevivieron las aves que vivían en el suelo.",
+    "C10": "<i>Asteriornis</i>, el Wonderchicken: unos {wc} millones de años.",
+    "C06": "La IOC World Bird List: {birds_all} especies, {birds_ext} de ellas extintas, es decir, {birds} vivas.",
+    "C06b": "La Mammal Diversity Database: {mammals} especies de mamíferos silvestres vivos."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si les dinosaures ne s'étaient jamais éteints ?",
+   "title_html": "Et si les dinosaures ne s'étaient jamais <em>éteints</em> ?",
+   "seo_title": "Et si les dinosaures ne s'étaient jamais éteints ? | Affaire 061 | Pandas Lab",
+   "description": "Un astéroïde a mis fin à l'ère des géants. Mais certains dinosaures s'en sont sortis, et ils sont encore partout. Les preuves, du Wyoming à ta rue, et toutes les sources.",
+   "lede": "Un astéroïde a mis fin à l'ère des géants. Mais la question a une réponse vraie et surprenante, et elle picore sans doute le trottoir près de chez toi en ce moment.",
+   "q_h2": "Un indice à tes <em>pieds</em>",
+   "q_p": [
+    "En janvier 2025, des scientifiques ont nommé le plus ancien dinosaure connu d'Amérique du Nord, <i>Ahvaytum bahndooiveche</i>, trouvé dans des roches du Wyoming vieilles d'environ {ma230} millions d'années [OBSERVED]. Il avait à peu près la taille d'une poule, avec une très longue queue [ESTIMATE].",
+    "Les plus anciens dinosaures connus ont environ {ma233} millions d'années [ESTIMATE]. Puis, il y a {ma66} millions d'années, un astéroïde a frappé [OBSERVED]. Cela fait environ {reign} millions d'années de dinosaures sur Terre [ESTIMATE]. Et s'ils ne s'étaient jamais éteints ?"
+   ],
+   "q_note": "alors, qui s'en est sorti ? →",
+   "e_h2": "Quatre <em>pièces à conviction</em>",
+   "ex": [
+    {
+     "big": "~{ma230} <small>millions d'années</small>",
+     "text": "Connu seulement par quelques os de patte, Ahvaytum est le plus ancien dinosaure trouvé à ce jour en Amérique du Nord, selon les scientifiques qui l'ont décrit [OBSERVED]. C'était probablement un lointain cousin des géants au long cou.",
+     "alt": "Dinosaure primitif en feutre à longue queue marchant au bord d'une rivière brumeuse"
+    },
+    {
+     "big": "il y a {ma66} <small>millions d'années</small>",
+     "text": "L'astéroïde a frappé il y a environ {impact_exact} ans, une date mesurée sur des roches de la couche de l'impact [OBSERVED]. Les géants qui dominaient les terres avaient disparu.",
+     "alt": "Dinosaures en feutre au long cou buvant dans un lac au coucher du soleil"
+    },
+    {
+     "big": "{wc} <small>millions d'années</small>",
+     "text": "En 2020, des scientifiques ont décrit un crâne d'oiseau presque complet datant de peu avant l'impact, <i>Asteriornis</i>. Son surnom : le Wonderchicken, le « poulet merveille » [OBSERVED].",
+     "alt": "Paléontologue en feutre montrant un petit fossile d'oiseau à côté d'une poule"
+    },
+    {
+     "text": "Voici le retournement : les dinosaures ne se sont jamais éteints. Comme le dit le Natural History Museum de Londres, à strictement parler, tous les oiseaux sont des dinosaures [OBSERVED].",
+     "alt": "Vieil homme en feutre nourrissant des pigeons sur un banc de parc en automne"
+    }
+   ],
+   "chart_e": {
+    "title": "Espèces vivantes aujourd'hui",
+    "sub": "oiseaux et mammifères sauvages · décomptes de l'IOC World Bird List et de la Mammal Diversity Database",
+    "rows": [
+     "Oiseaux, les dinosaures qui s'en sont sortis",
+     "Mammifères"
+    ],
+    "read": "Comment le lire : chaque barre compte les espèces vivantes du groupe. Il y a environ {ratio} plus d'espèces d'oiseaux que de mammifères.",
+    "note": "Décompte des oiseaux : {birds_all} espèces dans la liste, moins {birds_ext} éteintes [OBSERVED]."
+   },
+   "m_h2": "Le jour où les <em>forêts</em> sont tombées",
+   "m_p": [
+    "Après l'impact, les forêts se sont effondrées partout dans le monde. Une étude des arbres généalogiques des oiseaux et des pollens fossiles suggère que seuls les oiseaux qui vivaient au sol s'en sont sortis : ceux qui vivaient dans les arbres n'avaient plus nulle part où aller [HYPOTHESIS].",
+    "Le Wonderchicken colle au tableau : un petit oiseau de peu avant l'impact, proche de l'ancêtre commun des poules et des canards d'aujourd'hui [OBSERVED]. Qui a survécu exactement, et pourquoi, reste à l'étude."
+   ],
+   "v_h2": "Pas éteints. <em>Toujours là.</em>",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> les oiseaux sont des dinosaures, une lignée qui passe tout droit à côté de l'astéroïde. Il existe aujourd'hui {birds} espèces d'oiseaux vivantes, contre {mammals} espèces de mammifères sauvages [OBSERVED].",
+    "<b>Ce que l'on ne sait pas :</b> pourquoi exactement certains oiseaux ont survécu alors que tous les autres dinosaures ont disparu [HYPOTHESIS]. Mais le prochain pigeon que tu verras est un dinosaure vivant."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C01": "La description d'<i>Ahvaytum bahndooiveche</i>, Wyoming, environ {ma230} millions d'années.",
+    "C01b": "Le communiqué de l'université : de la taille d'une poule, avec une très longue queue, et le plus ancien dinosaure connu d'Amérique du Nord.",
+    "C02": "Les plus anciens dinosaures connus du groupe des saurischiens : environ {ma233} millions d'années.",
+    "C03": "La date de l'impact : il y a environ {impact_exact} ans.",
+    "C04": "À strictement parler, tous les oiseaux sont des dinosaures.",
+    "C05": "Après l'effondrement des forêts, seuls les oiseaux vivant au sol s'en sont sortis.",
+    "C10": "<i>Asteriornis</i>, le Wonderchicken : environ {wc} millions d'années.",
+    "C06": "L'IOC World Bird List : {birds_all} espèces, dont {birds_ext} éteintes, soit {birds} vivantes.",
+    "C06b": "La Mammal Diversity Database : {mammals} espèces de mammifères sauvages vivantes."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}

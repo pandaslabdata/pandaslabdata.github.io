@@ -146,6 +146,18 @@ def check_case(c, engine):
     return errs
 
 
+def split_repeated_claims(sources):
+    """Some engine files list two sources under the same claim id (e.g. two C01). Keep both: the
+    second becomes C01b, the third C01c. The engine file itself is never changed."""
+    seen, out = {}, []
+    for s in sources:
+        k = s["claim"]
+        n = seen.get(k, 0)
+        seen[k] = n + 1
+        out.append(dict(s, claim=k + "abcdefghij"[n]) if n else s)
+    return out
+
+
 # ---------- build ----------
 def read_kind(c, s):
     o = c.get("read_override", {}).get(s["claim"])
@@ -731,6 +743,7 @@ def main():
     for f in sorted((BUILD / "cases").glob("*.json")):
         c = json.loads(f.read_text(encoding="utf-8"))
         engine = json.loads((ROOT / c["engine_case"]).read_text(encoding="utf-8"))
+        engine["sources"] = split_repeated_claims(engine.get("sources", []))
         errs = check_case(c, engine)
         try:
             build_case(c, engine, ui_all, env, "0", write=False, pool=[x for x, _ in cases] + [c])   # rendering errors count as check errors
