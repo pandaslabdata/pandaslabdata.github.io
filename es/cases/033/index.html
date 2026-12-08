@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>¿Y si te quedaras atrapado en la Antártida? | Caso 033 | Pandas Lab</title>
+<meta name="description" content="El frío es solo el primer problema. El agua está congelada, el sol se va durante meses y los aviones dejan de llegar. Luego una tripulación real de 1916 demuestra que se puede sobrevivir. Las pruebas y todas las fuentes.">
+<link rel="canonical" href="https://pandaslab.it/es/cases/033/">
+<link rel="alternate" hreflang="en" href="https://pandaslab.it/cases/033/">
+<link rel="alternate" hreflang="de" href="https://pandaslab.it/de/cases/033/">
+<link rel="alternate" hreflang="es" href="https://pandaslab.it/es/cases/033/">
+<link rel="alternate" hreflang="it" href="https://pandaslab.it/it/cases/033/">
+<link rel="alternate" hreflang="fr" href="https://pandaslab.it/fr/cases/033/">
+<link rel="alternate" hreflang="x-default" href="https://pandaslab.it/cases/033/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Pandas Lab">
+<meta property="og:title" content="¿Y si te quedaras atrapado en la Antártida?"><meta property="og:description" content="El frío es solo el primer problema. El agua está congelada, el sol se va durante meses y los aviones dejan de llegar. Luego una tripulación real de 1916 demuestra que se puede sobrevivir. Las pruebas y todas las fuentes.">
+<meta property="og:url" content="https://pandaslab.it/es/cases/033/"><meta property="og:image" content="https://pandaslab.it/img/cases/033/cover.jpg">
+<meta property="og:locale" content="es_ES"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/pandaslab-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Caveat:wght@600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/case/case.css?v=202612081054">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/json" id="pl-alt">{"en": "/cases/033/", "de": "/de/cases/033/", "es": "/es/cases/033/", "it": "/it/cases/033/", "fr": "/fr/cases/033/"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "¿Y si te quedaras atrapado en la Antártida?", "description": "El frío es solo el primer problema. El agua está congelada, el sol se va durante meses y los aviones dejan de llegar. Luego una tripulación real de 1916 demuestra que se puede sobrevivir. Las pruebas y todas las fuentes.", "inLanguage": "es", "dateModified": "2026-12-08", "image": "https://pandaslab.it/img/cases/033/cover.jpg", "url": "https://pandaslab.it/es/cases/033/", "publisher": {"@type": "Organization", "name": "Pandas Lab", "url": "https://pandaslab.it/"}, "citation": ["https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety", "https://nsf.gov/geo/opp/support/southp.jsp", "https://wmo.int/news/media-centre/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record", "https://www.weather.gov/safety/cold-wind-chill-chart", "https://discoveringantarctica.org.uk/?p=338", "https://glacier.lbl.gov/gtp/SouthPole/rod_well.html", "https://gml.noaa.gov/news/6889.html", "https://www.noaa.gov/stories/sunset-at-south-pole-signals-6-months-of-darkness", "https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/", "https://www.gutenberg.org/ebooks/5199", "https://www.gutenberg.org/ebooks/5199", "https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/", "https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/", "https://amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won"]}</script>
+</head>
+<body>
+<div class="web-bg" aria-hidden="true"><div class="dust"></div></div>
+<header class="top"><div class="wrap">
+  <a class="logo" href="/es/"><img src="/assets/board/logo.webp" alt="Pandas Lab" width="520" height="102"></a>
+  <nav class="main" aria-label="Main">
+    <a href="/es/">Inicio</a><a href="/es/cases/" class="on">Casos</a><a href="/es/stories.html">Historias</a><a href="/es/about.html">Sobre nosotros</a>
+  </nav>
+  <div class="hdr-r"><div class="langs"><a href="/cases/033/" hreflang="en" data-setlang="en">EN</a><a href="/de/cases/033/" hreflang="de" data-setlang="de">DE</a><a href="/es/cases/033/" hreflang="es" data-setlang="es" class="on" aria-current="true">ES</a><a href="/it/cases/033/" hreflang="it" data-setlang="it">IT</a><a href="/fr/cases/033/" hreflang="fr" data-setlang="fr">FR</a></div></div>
+</div></header>
+
+
+<div class="dossier-head"><div class="wrap">
+  <div>
+    <div class="crumb"><a href="/es/cases/">Casos</a> / <a href="/es/worlds/earth/">Planeta Tierra</a> / 033</div>
+    <h1 class="slab long">¿Y si te quedaras atrapado en la <em>Antártida</em>?</h1>
+    <p class="lede">El frío es solo el primer problema. Luego el agua, la oscuridad y los aviones que dejan de llegar. Y una tripulación real que volvió a casa.</p>
+    <div class="facts"><span>CASO 033</span><span>Mundo: Planeta Tierra</span><span>15 afirmaciones · 2 etiquetas</span><span>Actualizado el 8 de diciembre de 2026</span></div>
+  </div>
+  <div class="cover paper"><span class="pin" style="left:46%;top:-4px"></span><img src="/img/cases/033/cover.jpg" alt="¿Y si te quedaras atrapado en la Antártida?" width="507" height="900"><span class="stamp anim">CLOSED</span></div>
+</div></div>
+
+<nav class="toc" aria-label="CASO 033"><div class="wrap">
+  <a href="#q">01 · La pregunta</a><a href="#e">02 · Las pruebas</a><a href="#m">03 · Los datos</a><a href="#v">04 · El veredicto</a><a href="#f">05 · El expediente</a><a href="#w">06 · Mira y explora</a>
+</div><div class="read-thread"><i></i></div></nav>
+
+<div class="wrap"><article>
+  <section id="q" class="sheet paper rv"><span class="pin" style="left:30px;top:16px"></span>
+    <div class="num">01 · La pregunta</div>
+    <h2 class="slab">Solo sobre el <em>hielo</em></h2>
+    <p>Tú solo en el Polo Sur es un <span class="label l-scenario">SCENARIO</span>. Cada obstáculo que encuentras es real: el clima y la logística de la estación del Polo.</p><p>Un problema tras otro, y cada uno resuelto abre otro peor. La respuesta viene de una historia que pasó de verdad.</p>
+    <div class="hand-note">¿y se puede sobrevivir? →</div>
+  </section>
+
+  <section id="e" class="sheet paper rv"><span class="tape" style="left:44%;top:-8px"></span>
+    <div class="num">02 · Las pruebas</div>
+    <h2 class="slab">Cuatro <em>pruebas</em></h2>
+    <div class="swipe-hint"><span>Desliza las pruebas</span><span class="arrow">→</span><span class="dots"></span></div>
+    <div class="exhibits rail">
+      <div class="ex"><span class="label l-observed tag">OBSERVED</span><img src="/img/cases/033/p_cold.jpg" alt="Exploradora de fieltro arrodillada en la ventisca, echándose el aliento en los guantes" loading="lazy" width="600" height="900">
+        <div class="big">-60 °C</div><p>Un invierno en el Polo Sur promedia unos -60 °C en julio; la media anual ronda los -49 °C <span class="label l-observed">OBSERVED</span>. La piel descubierta puede congelarse en minutos <span class="label l-estimate">ESTIMATE</span>.</p>
+        <div class="src">C3 · NSF · Amundsen-Scott South Pole Station · <a href="https://nsf.gov/geo/opp/support/southp.jsp" rel="noopener" target="_blank">nsf.gov</a></div></div>
+      <div class="ex"><span class="label l-observed tag">OBSERVED</span><img src="/img/cases/033/p_melt.jpg" alt="Exploradora de fieltro derritiendo nieve en un hornillo dentro de una tienda naranja" loading="lazy" width="600" height="900">
+        <div class="big">&lt; 50 mm</div><p>El interior es un desierto: menos de 50 mm de agua al año <span class="label l-observed">OBSERVED</span>. En la estación del Polo, el agua potable se obtiene fundiendo el hielo con el calor de generadores de combustible <span class="label l-observed">OBSERVED</span>.</p>
+        <div class="src">C5 · Discovering Antarctica (RGS-IBG with BAS) · <a href="https://discoveringantarctica.org.uk/?p=338" rel="noopener" target="_blank">discoveringantarctica.org.uk</a></div></div>
+      <div class="ex"><span class="label l-observed tag">OBSERVED</span><img src="/img/cases/033/p_night.jpg" alt="Exploradora de fieltro bajo la aurora austral junto a una tienda en la noche polar" loading="lazy" width="600" height="900">
+        <div class="big">MAR → SEP</div><p>En el Polo el sol se pone en marzo y no vuelve a salir hasta septiembre <span class="label l-observed">OBSERVED</span>. Durante 9 meses no llega ningún avión: la hidráulica se congela <span class="label l-observed">OBSERVED</span>.</p>
+        <div class="src">C6 · NOAA Global Monitoring Lab · South Pole sunset · <a href="https://gml.noaa.gov/news/6889.html" rel="noopener" target="_blank">gml.noaa.gov</a></div></div>
+      <div class="ex"><span class="label l-observed tag">OBSERVED</span><img src="/img/cases/033/p_island.jpg" alt="Marineros de fieltro refugiados bajo botes volcados en una isla helada" loading="lazy" width="600" height="900">
+        <div class="big">22</div><p>En 1915 el hielo aplastó el barco de Shackleton, el Endurance <span class="label l-observed">OBSERVED</span>. 22 de sus hombres esperaron unos 4,5 meses en la isla Elefante, bajo dos botes volcados <span class="label l-observed">OBSERVED</span>.</p>
+        <div class="src">C9 · Ernest Shackleton · South (1919) · <a href="https://www.gutenberg.org/ebooks/5199" rel="noopener" target="_blank">gutenberg.org</a></div></div>
+      
+    </div>
+    <figure class="fchart rv" role="img" aria-label="¿Cuánto frío es eso?">
+      <span class="fc-pin" style="left:10px;top:10px"></span><span class="fc-pin" style="right:10px;top:10px"></span><span class="fc-pin" style="left:10px;bottom:10px"></span><span class="fc-pin" style="right:10px;bottom:10px"></span>
+      <div class="fc-title">¿Cuánto frío es eso?</div><div class="fc-sub">grados bajo cero, °C · USDA, NSF, OMM</div>
+      <div class="fc-plot">
+        <div class="fc-row" style="--d:0.0s"><span class="fc-lab">Congelador de casa</span>
+          <div class="fc-track"><i class="fc-bar" style="--w:20.0%"></i></div>
+          <span class="fc-val">18</span></div><div class="fc-row" style="--d:0.18s"><span class="fc-lab">Polo Sur, media de un mes de invierno</span>
+          <div class="fc-track"><i class="fc-bar" style="--w:66.7%"></i></div>
+          <span class="fc-val">60</span></div><div class="fc-row" style="--d:0.36s"><span class="fc-lab">Lo más frío jamás registrado: Vostok, 1983</span>
+          <div class="fc-track"><i class="fc-bar" style="--w:99.1%"></i></div>
+          <span class="fc-val">89,2</span></div>
+        <div class="fc-axis"><span>0</span><span>30</span><span>60</span><span>90</span></div>
+      </div>
+      <figcaption class="fc-read">Cómo leerlo: cada barra indica cuánto se baja de cero. Un invierno en el Polo es más de tres veces más frío que tu congelador.</figcaption>
+      <p class="fc-note">El récord es -89,2 °C, medido en la estación Vostok el 21 de julio de 1983 <span class="label l-observed">OBSERVED</span>.</p>
+      <p class="fc-src">USDA FSIS · Freezing and food safety · NSF · Amundsen-Scott South Pole Station · WMO · Lowest recorded temperature, Vostok</p>
+    </figure>
+  </section>
+
+  <section id="m" class="sheet paper rv"><span class="pin" style="right:40px;top:16px"></span>
+    <div class="num">03 · Los datos</div>
+    <h2 class="slab">El <em>bote</em> que fue a pedir ayuda</h2>
+    <p>Shackleton y cinco hombres navegaron en el bote salvavidas James Caird más de 800 miles hasta Georgia del Sur, en abril de 1916 <span class="label l-observed">OBSERVED</span>.</p><p>El 30 de agosto de 1916 rescataron a los hombres de la isla Elefante. Los 28 hombres del grupo del Endurance sobrevivieron; el grupo separado del mar de Ross perdió 3 <span class="label l-observed">OBSERVED</span>.</p><p>Amundsen había llegado al Polo el 14 de diciembre de 1911 <span class="label l-observed">OBSERVED</span>.</p>
+    
+    
+  </section>
+
+  <section id="v" class="sheet paper rv"><span class="tape" style="left:20px;top:-6px"></span>
+    <div class="num">04 · El veredicto</div>
+    <h2 class="slab">Se puede <em>sobrevivir</em>.</h2>
+    <p><b>Lo que sabemos:</b> frío extremo, casi nada de agua, meses de noche y ningún vuelo de rescate. Y una tripulación que sobrevivió a todo eso, unida.</p><p><b>Lo que no es:</b> una promesa. Es un precedente documentado <span class="label l-observed">OBSERVED</span>.</p>
+    <span class="stamp anim" style="font-size:24px;margin-top:10px">CASO 033 — CLOSED</span>
+  </section>
+
+  <section id="d" class="sheet paper rv packbox" data-pack data-action="https://assets.mailerlite.com/jsonp/2814697/forms/204776361558017640/subscribe" data-case="033" data-lang="es">
+    <span class="pin" style="right:40px;top:16px"></span>
+    <div class="num">El expediente</div>
+    <h2 class="slab">Llévate el caso completo</h2>
+    <div class="pk-grid">
+      <div>
+        <p>Un pack gratuito: el resumen imprimible con todas las fuentes, los gráficos de fieltro en alta resolución y los datos que los forman. Deja tu email: recibes el pack y un mensaje cuando se abra un caso nuevo.</p>
+        <ul class="pk-items"><li>Resumen imprimible (PDF)</li><li>Gráficos de fieltro (PNG)</li><li>Datos y fuentes (CSV)</li></ul>
+        <form class="pk-form" data-pack-form novalidate>
+          <label class="pk-consent"><input type="checkbox" name="consent" required> <span>Acepto recibir emails de Pandas Lab sobre casos nuevos. Puedo darme de baja cuando quiera. <a href="/es/privacy.html">Política de privacidad</a></span></label>
+          <div class="pk-row"><input type="email" name="email" required autocomplete="email" placeholder="tu@email.es" aria-label="Email"><button class="btn" type="submit">Envíame el pack</button></div>
+          <p class="pk-msg" aria-live="polite" data-need="Escribe un email válido y marca la casilla." data-err="Algo ha fallado. Inténtalo de nuevo en un momento."></p>
+        </form>
+        <div class="pk-done" hidden><b>¡Gracias! Tu pack está listo.</b><a class="btn" href="/packs/pandaslab-case-033-es.zip" download>Descargar el pack (ZIP)</a><p>Revisa tu correo y confirma tu email para seguir en la lista.</p></div>
+      </div>
+      <div class="pk-stack" aria-hidden="true">
+        <span class="pk-sheet s1"><img src="/img/cases/033/cover.jpg" alt="" loading="lazy"><i>PDF</i></span>
+        <span class="pk-sheet s2"><i>PNG</i></span>
+        <span class="pk-sheet s3"><i>CSV</i></span>
+      </div>
+    </div>
+  </section>
+
+  <section id="f" class="sheet paper rv"><span class="pin" style="left:30px;top:16px"></span>
+    <div class="num">05 · El expediente</div>
+    <h2 class="slab">Todas las <em>fuentes</em>, y cómo las leímos</h2>
+    <ol class="sources">
+      <li id="c2"><b>C2</b><div>Un congelador doméstico a -18 °C. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">USDA FSIS · Freezing and food safety</span>
+        <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety" rel="noopener" target="_blank">www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/freezing-and-food-safety</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c3"><b>C3</b><div>Invierno en el Polo Sur: unos -60 °C en julio, -49 °C en el conjunto del año. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">NSF · Amundsen-Scott South Pole Station</span>
+        <a href="https://nsf.gov/geo/opp/support/southp.jsp" rel="noopener" target="_blank">nsf.gov/geo/opp/support/southp.jsp</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c3b"><b>C3b</b><div>La temperatura más baja medida en una estación: -89,2 °C, Vostok, 21 de julio de 1983. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">WMO · Lowest recorded temperature, Vostok</span>
+        <a href="https://wmo.int/news/media-centre/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record" rel="noopener" target="_blank">wmo.int/news/media-centre/wmo-verifies-696degc-greenland-temperature-northern-hemisphere-record</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c1-c3b"><b>C1-C3b</b><div>Nuestro termómetro: una escala lineal, marcas calculadas en código. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Pandas Lab calculation</span>
+        
+        <span class="read">leído: nuestro cálculo</span></div></li>
+      <li id="c4"><b>C4</b><div>Tabla de sensación térmica: la piel descubierta puede congelarse en minutos (extrapolado). <span class="label l-estimate">ESTIMATE</span>
+        <span class="cite">U.S. National Weather Service · Wind chill chart</span>
+        <a href="https://www.weather.gov/safety/cold-wind-chill-chart" rel="noopener" target="_blank">www.weather.gov/safety/cold-wind-chill-chart</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c5"><b>C5</b><div>El interior es un desierto: menos de 50 mm de agua al año. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Discovering Antarctica (RGS-IBG with BAS)</span>
+        <a href="https://discoveringantarctica.org.uk/?p=338" rel="noopener" target="_blank">discoveringantarctica.org.uk/?p=338</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c5b"><b>C5b</b><div>En el Polo, el agua se obtiene fundiendo el hielo con el calor de los generadores. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Berkeley Lab · South Pole Rodwell</span>
+        <a href="https://glacier.lbl.gov/gtp/SouthPole/rod_well.html" rel="noopener" target="_blank">glacier.lbl.gov/gtp/SouthPole/rod_well.html</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c6"><b>C6</b><div>En el Polo el sol se pone en marzo y sale en septiembre. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">NOAA Global Monitoring Lab · South Pole sunset</span>
+        <a href="https://gml.noaa.gov/news/6889.html" rel="noopener" target="_blank">gml.noaa.gov/news/6889.html</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c7"><b>C7</b><div>Durante 9 meses no entra ni sale ningún vuelo. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">NOAA · Sunset at South Pole signals 6 months of darkness</span>
+        <a href="https://www.noaa.gov/stories/sunset-at-south-pole-signals-6-months-of-darkness" rel="noopener" target="_blank">www.noaa.gov/stories/sunset-at-south-pole-signals-6-months-of-darkness</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c8"><b>C8</b><div>Endurance atrapado en enero de 1915, aplastado el 27 de octubre, hundido el 21 de noviembre de 1915. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Scott Polar Research Institute · Endurance expedition</span>
+        <a href="https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/" rel="noopener" target="_blank">www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c9"><b>C9</b><div>22 hombres esperaron unos 4,5 meses en la isla Elefante. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Ernest Shackleton · South (1919)</span>
+        <a href="https://www.gutenberg.org/ebooks/5199" rel="noopener" target="_blank">www.gutenberg.org/ebooks/5199</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c10"><b>C10</b><div>Shackleton y otros hombres, 6 en total, navegaron más de 800 miles hasta Georgia del Sur. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Ernest Shackleton · South (1919)</span>
+        <a href="https://www.gutenberg.org/ebooks/5199" rel="noopener" target="_blank">www.gutenberg.org/ebooks/5199</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c11"><b>C11</b><div>Los 28 hombres del grupo del Endurance sobrevivieron; rescatados el 30 de agosto de 1916. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Scott Polar Research Institute · Endurance expedition</span>
+        <a href="https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/" rel="noopener" target="_blank">www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c12"><b>C12</b><div>En la Antártida se puede sobrevivir: un precedente documentado. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">Scott Polar Research Institute · Endurance expedition</span>
+        <a href="https://www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/" rel="noopener" target="_blank">www.spri.cam.ac.uk/picturelibrary/expeditions/endurance/</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      <li id="c13"><b>C13</b><div>Amundsen llegó al Polo Sur el 14 de diciembre de 1911. <span class="label l-observed">OBSERVED</span>
+        <span class="cite">AMNH · Race to the South Pole</span>
+        <a href="https://amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won" rel="noopener" target="_blank">amnh.org/explore/ology/earth/race-to-the-south-pole/to-the-pole-who-won</a><br>
+        <span class="read">leído: texto completo</span></div></li>
+      
+    </ol>
+    <p class="labels-note">Las etiquetas de certeza se mantienen en inglés en todas las versiones: OBSERVED (observado), ESTIMATE (estimación), SIMULATION (simulación), SCENARIO (escenario), HYPOTHESIS (hipótesis).</p>
+  </section>
+
+  <section id="w" class="sheet paper rv"><span class="tape" style="right:40px;top:-8px"></span>
+    <div class="num">06 · Mira y explora</div>
+    <h2 class="slab">El caso en <em>movimiento</em></h2>
+    <div class="watch">
+      <div class="phone"><div class="early-lock" data-early-screen><img src="/img/cases/033/p_stranded.jpg" alt="" loading="lazy"><span class="early-tag">En primicia</span></div><video class="early-video" controls playsinline preload="none" poster="/img/cases/033/p_stranded.jpg" data-src="/video/case-033.mp4" hidden></video></div>
+      <div>
+        <div class="early-box" data-early data-action="https://assets.mailerlite.com/jsonp/2814697/forms/204776361558017640/subscribe" data-case="033" data-lang="es">
+          <p class="typed">Míralo antes que nadie</p><p>Este reel aún no ha salido en redes. Deja tu email y míralo aquí, ahora.</p>
+          <form class="pk-form" data-early-form novalidate>
+            <label class="pk-consent"><input type="checkbox" name="consent" required> <span>Acepto recibir emails de Pandas Lab sobre casos nuevos. Puedo darme de baja cuando quiera. <a href="/es/privacy.html">Política de privacidad</a></span></label>
+            <div class="pk-row"><input type="email" name="email" required autocomplete="email" placeholder="tu@email.es" aria-label="Email"><button class="btn" type="submit">Quiero ver el vídeo</button></div>
+            <p class="pk-msg" aria-live="polite" data-need="Escribe un email válido y marca la casilla." data-err="Algo ha fallado. Inténtalo de nuevo en un momento."></p>
+          </form>
+          <p class="early-ok" hidden><b>¡Gracias! Disfruta del caso.</b></p>
+        </div>
+        <p>Mira este caso y el resto del archivo en nuestro canal de YouTube:</p>
+        <div class="channels"><a href="https://www.youtube.com/@pandaslab_data" rel="noopener" target="_blank"><span>YouTube</span><span>→</span></a></div>
+        <div class="related rail"><a href="/es/cases/020/"><img src="/img/cases/020/cover.jpg" alt="" loading="lazy"><span>CASO 020 · ¿Y si Japón nunca hubiera atacado Pearl Harbor?</span></a><a href="/es/cases/031/"><img src="/img/cases/031/cover.jpg" alt="" loading="lazy"><span>CASO 031 · ¿Y si la Tierra dejara de girar?</span></a><a href="/es/cases/061/"><img src="/img/cases/061/cover.jpg" alt="" loading="lazy"><span>CASO 061 · ¿Y si los dinosaurios nunca se hubieran extinguido?</span></a><a href="/es/cases/067/"><img src="/img/cases/067/cover.jpg" alt="" loading="lazy"><span>CASO 067 · ¿Y si la gravedad se duplicara esta noche?</span></a><a href="/es/cases/068/"><img src="/img/cases/068/cover.jpg" alt="" loading="lazy"><span>CASO 068 · ¿Y si la Luna desapareciera esta noche?</span></a><a href="/es/cases/070/"><img src="/img/cases/070/cover.jpg" alt="" loading="lazy"><span>CASO 070 · ¿Y si hubieras nacido en Marte?</span></a><a href="/es/cases/071/"><img src="/img/cases/071/cover.jpg" alt="" loading="lazy"><span>CASO 071 · ¿Y si despertaras en el punto Nemo?</span></a><a href="/es/cases/073/"><img src="/img/cases/073/cover.jpg" alt="" loading="lazy"><span>CASO 073 · ¿Y si pudieras viajar en un rayo de luz?</span></a></div>
+        <a class="btn ghost allcases" href="/es/cases/">Todos los casos</a>
+      </div>
+    </div>
+  </section>
+</article></div>
+
+
+<footer><div class="wrap"><div>PANDAS LAB · IMPOSSIBLE QUESTIONS, REAL SCIENCE</div><div><a href="/es/privacy.html">Privacy</a> · <a href="mailto:info@pandaslab.it">info@pandaslab.it</a></div></div></footer>
+
+<nav class="tabbar" aria-label="Casos">
+  <a href="/es/cases/"><svg viewBox="0 0 24 24"><path d="M3 7.5V18a1.5 1.5 0 0 0 1.5 1.5h15A1.5 1.5 0 0 0 21 18V9a1.5 1.5 0 0 0-1.5-1.5H11L9 5H4.5A1.5 1.5 0 0 0 3 6.5z"/></svg><span>Casos</span></a>
+  <a href="#w"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.2v5.6l4.4-2.8z"/></svg><span>Ver</span></a>
+  
+  <a href="/es/stories.html"><svg viewBox="0 0 24 24"><path d="M4 5.5h7v14H4zM13 5.5h7v14h-7z"/></svg><span>Historias</span></a>
+  <button class="lg" type="button" aria-haspopup="dialog"><b>ES</b><span>Idioma</span></button>
+</nav>
+<div class="sheet-lang" aria-hidden="true"><div class="bg"></div><div class="pan" role="dialog" aria-label="Idioma"><div class="grab"></div><h2>Elige tu idioma</h2>
+  <a href="/cases/033/" hreflang="en" data-setlang="en">English<small>EN</small></a><a href="/de/cases/033/" hreflang="de" data-setlang="de">Deutsch<small>DE</small></a><a href="/es/cases/033/" hreflang="es" data-setlang="es" class="on">Español<small>ES</small></a><a href="/it/cases/033/" hreflang="it" data-setlang="it">Italiano<small>IT</small></a><a href="/fr/cases/033/" hreflang="fr" data-setlang="fr">Français<small>FR</small></a>
+</div></div>
+
+<script src="/assets/case/case.js?v=202612081054"></script>
+<script data-goatcounter="https://pandaslab.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

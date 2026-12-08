@@ -91,8 +91,17 @@
     <div class="num">06 · {{ ui.sec_w }}</div>
     <h2 class="slab">{{ t.w_h2|safe }}</h2>
     <div class="watch">
-      <div class="phone">{% if c.yt %}<iframe src="https://www.youtube-nocookie.com/embed/{{ c.yt }}" title="{{ t.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>{% else %}<img src="{{ img }}/{{ c.images.poster }}" alt="" loading="lazy">{% endif %}</div>
+      <div class="phone">{% if early %}<div class="early-lock" data-early-screen><img src="{{ img }}/{{ c.images.poster }}" alt="" loading="lazy"><span class="early-tag">{{ early.tag }}</span></div><video class="early-video" controls playsinline preload="none" poster="{{ img }}/{{ c.images.poster }}" data-src="/video/case-{{ c.case }}.mp4" hidden></video>{% elif c.yt %}<iframe src="https://www.youtube-nocookie.com/embed/{{ c.yt }}" title="{{ t.title }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>{% else %}<img src="{{ img }}/{{ c.images.poster }}" alt="" loading="lazy">{% endif %}</div>
       <div>
+        {% if early %}<div class="early-box" data-early data-action="{{ mailer.action }}" data-case="{{ c.case }}" data-lang="{{ lang }}">
+          <p class="typed">{{ early.h }}</p><p>{{ early.p }}</p>
+          <form class="pk-form" data-early-form novalidate>
+            <label class="pk-consent"><input type="checkbox" name="consent" required> <span>{{ pkui.consent if pkui else early.consent }} <a href="{{ prefix }}/privacy.html">{{ pkui.privacy if pkui else early.privacy }}</a></span></label>
+            <div class="pk-row"><input type="email" name="email" required autocomplete="email" placeholder="{{ early.ph }}" aria-label="Email"><button class="btn" type="submit">{{ early.btn }}</button></div>
+            <p class="pk-msg" aria-live="polite" data-need="{{ early.need }}" data-err="{{ early.err }}"></p>
+          </form>
+          <p class="early-ok" hidden><b>{{ early.ok }}</b></p>
+        </div>{% endif %}
         {% if posts %}<p class="typed">{{ ui.posts_title }}</p>
         <div class="channels">{% for p in posts %}<a href="{{ p.url }}" rel="noopener" target="_blank"><span>{{ p.platform }}</span><span>→</span></a>{% endfor %}</div>
         {% else %}<p>{{ ui.watch_intro }}</p>

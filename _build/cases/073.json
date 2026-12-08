@@ -1,0 +1,536 @@
+{
+ "_comment": [
+  "Site page of Case 073. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case073.json and SCRIPT_EN.md (Science QA v1)."
+ ],
+ "case": "073",
+ "engine_case": "Motore Vox/cases/case073.json",
+ "world": "space",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_073/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_depart.jpg",
+  "src_dir": "../Motore Vox/assets/case_073",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 073 - WHAT IF YOU COULD RIDE A BEAM OF LIGHT/073_COVER_v3.png",
+   "p_depart.jpg": "raw/073_A_DEPART.png",
+   "p_moon.jpg": "raw/073_B_MOON.png",
+   "p_jupiter.jpg": "raw/073_C_JUPITER.png",
+   "p_voyager.jpg": "raw/073_E_VOYAGER.png",
+   "p_proxima.jpg": "raw/073_G_PROXIMA.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "070",
+  "068"
+ ],
+ "numbers": {
+  "laps": {
+   "v": 7.5,
+   "d": 1
+  },
+  "moon_s": {
+   "v": 1.3,
+   "d": 1,
+   "u": " s"
+  },
+  "moon_km": {
+   "v": 384400,
+   "d": 0,
+   "u": " km"
+  },
+  "jup_min": {
+   "v": 41,
+   "d": 0,
+   "u": " min"
+  },
+  "jup_r": {
+   "r": [
+    33,
+    54
+   ],
+   "d": 0,
+   "u": " min"
+  },
+  "nep_h": {
+   "v": 4.1,
+   "d": 1,
+   "u": " h"
+  },
+  "nep_r": {
+   "r": [
+    4.0,
+    4.3
+   ],
+   "d": 1,
+   "u": " h"
+  },
+  "prox_ly": {
+   "v": 4.2,
+   "d": 1
+  },
+  "prox_ly4": {
+   "v": 4.2465,
+   "d": 4
+  },
+  "prox_days": {
+   "v": 1551,
+   "d": 0
+  },
+  "vg_day": {
+   "v": 1,
+   "d": 0
+  },
+  "vg_years": {
+   "v": 49,
+   "d": 0
+  },
+  "vg_speed": {
+   "v": 16.9,
+   "d": 1,
+   "u": " km/s"
+  },
+  "trip": {
+   "v": 75000,
+   "d": 0,
+   "pre": "~"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C3",
+   "img": "p_moon.jpg"
+  },
+  {
+   "claim": "C4",
+   "img": "p_jupiter.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_voyager.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_proxima.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C5",
+    "C8"
+   ],
+   "axis_max": 1600,
+   "axis": [
+    0,
+    400,
+    800,
+    1200,
+    1600
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "vg_day",
+     "width": 1,
+     "color": "gold"
+    },
+    {
+     "val": "prox_days",
+     "width": 1551,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C7",
+  "C7b",
+  "C8",
+  "C9"
+ ],
+ "source_names": {
+  "C1": "NASA Goddard · Cosmicopia, speed of light",
+  "C2": "NASA Glenn · How fast is the speed of light?",
+  "C3": "NASA NSSDC · Planetary Fact Sheet",
+  "C4": "NASA/JPL Horizons · Pandas Lab calculation",
+  "C5": "NASA (Nov 2026) · Voyager 1 reaches one light-day from Earth",
+  "C7": "NASA Science · Proxima Centauri",
+  "C7b": "NASA Science · How big is space?",
+  "C8": "Pandas Lab calculation",
+  "C9": "NASA Science · Voyager 1 · Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C3": "data",
+  "C4": "data",
+  "C5": "full",
+  "C7": "full",
+  "C7b": "full",
+  "C8": "calc",
+  "C9": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you could ride a beam of light?",
+   "title_html": "What if you could ride a <em>beam of light</em>?",
+   "seo_title": "What If You Could Ride a Beam of Light? | Case 073 | Pandas Lab",
+   "description": "Nothing is faster. The planets fly by in hours, then you pass the farthest thing humans ever built, and the real waiting begins. Every stop timed from Earth. The evidence and every source.",
+   "lede": "Nothing in the universe is faster than you. The planets go by in hours. Then you pass the farthest thing we ever built, and the long wait begins.",
+   "q_h2": "The fastest <em>ride</em> there is",
+   "q_p": [
+    "Nothing with mass can reach the speed of light [OBSERVED], so riding a beam is a [SCENARIO]. But at that speed you would circle Earth's equator about {laps} times in one second [OBSERVED].",
+    "We timed every stop from Earth, as a counter of light-time that never stops climbing."
+   ],
+   "q_note": "so how far do you get? →",
+   "e_h2": "Four <em>stops</em>",
+   "ex": [
+    {
+     "big": "{moon_s}",
+     "text": "The Moon is {moon_km} away: {moon_s} of light [OBSERVED].",
+     "alt": "Felt Moon passing close beside the beam of light"
+    },
+    {
+     "big": "{jup_min}",
+     "text": "Jupiter is {jup_r} of light from Earth, depending on the orbits; {jup_min} on December 9, 2026. Neptune, the last planet, about {nep_h} [OBSERVED].",
+     "alt": "Felt Jupiter with its stripes, seen from the beam"
+    },
+    {
+     "big": "{vg_day} <small>light-day</small>",
+     "text": "Voyager 1, launched in 1977, reached one light-day from Earth on November 18, 2026. It is the farthest spacecraft we have [OBSERVED].",
+     "alt": "Felt Voyager 1 probe drifting in the dark"
+    },
+    {
+     "big": "{prox_ly} <small>years</small>",
+     "text": "Proxima Centauri, the nearest star, is {prox_ly4} light-years away [OBSERVED]. Between Voyager and Proxima there is nothing: days, weeks, months, years of light.",
+     "alt": "Felt red star Proxima Centauri glowing at the end of the trip"
+    }
+   ],
+   "chart_e": {
+    "title": "One square, one light-day",
+    "sub": "distance from Earth in light-days · computed in code from NASA values",
+    "rows": [
+     "Voyager 1, after {vg_years} years of flight",
+     "Proxima Centauri, the nearest star"
+    ],
+    "read": "How to read it: the Voyager bar is so short you can barely see it. That sliver is everything we have reached in {vg_years} years.",
+    "note": "The grid in the video has {prox_days} squares, one per light-day [OBSERVED]."
+   },
+   "m_h2": "At <em>Voyager's</em> speed",
+   "m_p": [
+    "Voyager 1 moves at {vg_speed} relative to the Sun. Keep that speed, in a straight line, and the {prox_ly4} light-years to Proxima take about {trip} years [ESTIMATE].",
+    "Voyager is not heading to Proxima: this is a comparison of size, not a flight plan.",
+    "Every stop is measured from Earth. Jupiter and Neptune change distance as the planets move; the counter shows them on December 9, 2026."
+   ],
+   "v_h2": "Fast to the planets. <em>Lonely</em> after.",
+   "v_p": [
+    "<b>What we know:</b> light reaches the Moon in {moon_s}, Neptune in hours, and our farthest spacecraft in a single day.",
+    "<b>What it means:</b> the nearest star is {prox_days} light-days away. At the speed of our best probe, the trip would take about {trip} years [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Objects with mass cannot reach the speed of light.",
+    "C2": "At light speed, about {laps} laps of the equator in one second.",
+    "C3": "The Moon at {moon_km}: {moon_s} of light.",
+    "C4": "Jupiter {jup_r} of light from Earth, Neptune {nep_r}; values for December 9, 2026 from JPL Horizons.",
+    "C5": "Voyager 1 reaches one light-day from Earth, November 18, 2026.",
+    "C7": "Proxima Centauri, the nearest star, {prox_ly4} light-years away.",
+    "C7b": "The nearest star, about {prox_ly} light-years away.",
+    "C8": "Our grid: {prox_days} squares, one per light-day to Proxima.",
+    "C9": "Our calculation: at {vg_speed}, about {trip} years to Proxima."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se potessi cavalcare un raggio di luce?",
+   "title_html": "E se potessi cavalcare un <em>raggio di luce</em>?",
+   "seo_title": "E se potessi cavalcare un raggio di luce? | Caso 073 | Pandas Lab",
+   "description": "Niente è più veloce. I pianeti passano in poche ore, poi superi l'oggetto più lontano mai costruito, e comincia la vera attesa. Ogni tappa misurata dalla Terra. Le prove e tutte le fonti.",
+   "lede": "Niente nell'universo è più veloce di te. I pianeti passano in poche ore. Poi superi la cosa più lontana che abbiamo mai costruito, e comincia la lunga attesa.",
+   "q_h2": "Il <em>viaggio</em> più veloce che esista",
+   "q_p": [
+    "Niente che abbia massa può raggiungere la velocità della luce [OBSERVED], quindi cavalcare un raggio è uno [SCENARIO]. Ma a quella velocità faresti il giro dell'equatore circa {laps} volte in un secondo [OBSERVED].",
+    "Abbiamo cronometrato ogni tappa dalla Terra, come un contatore del tempo luce che non smette mai di salire."
+   ],
+   "q_note": "e allora fin dove arrivi? →",
+   "e_h2": "Quattro <em>tappe</em>",
+   "ex": [
+    {
+     "big": "{moon_s}",
+     "text": "La Luna è a {moon_km}: {moon_s} di luce [OBSERVED].",
+     "alt": "Luna di feltro che passa accanto al raggio di luce"
+    },
+    {
+     "big": "{jup_min}",
+     "text": "Giove è a {jup_r} luce dalla Terra, a seconda delle orbite; {jup_min} il 9 dicembre 2026. Nettuno, l'ultimo pianeta, a circa {nep_h} [OBSERVED].",
+     "alt": "Giove di feltro con le sue bande, visto dal raggio"
+    },
+    {
+     "big": "{vg_day} <small>giorno luce</small>",
+     "text": "Voyager 1, lanciata nel 1977, ha raggiunto un giorno luce dalla Terra il 18 novembre 2026. È la sonda più lontana che abbiamo [OBSERVED].",
+     "alt": "La sonda Voyager 1 di feltro che fluttua nel buio"
+    },
+    {
+     "big": "{prox_ly} <small>anni</small>",
+     "text": "Proxima Centauri, la stella più vicina, è a {prox_ly4} anni luce [OBSERVED]. Tra Voyager e Proxima non c'è niente: giorni, settimane, mesi, anni di luce.",
+     "alt": "La stella rossa Proxima Centauri di feltro che brilla alla fine del viaggio"
+    }
+   ],
+   "chart_e": {
+    "title": "Un quadretto, un giorno luce",
+    "sub": "distanza dalla Terra in giorni luce · calcolata in codice da valori NASA",
+    "rows": [
+     "Voyager 1, dopo {vg_years} anni di volo",
+     "Proxima Centauri, la stella più vicina"
+    ],
+    "read": "Come si legge: la barra di Voyager è così corta che quasi non si vede. Quella striscia è tutto ciò che abbiamo raggiunto in {vg_years} anni.",
+    "note": "La griglia del video ha {prox_days} quadretti, uno per giorno luce [OBSERVED]."
+   },
+   "m_h2": "Alla velocità di <em>Voyager</em>",
+   "m_p": [
+    "Voyager 1 viaggia a {vg_speed} rispetto al Sole. Mantenendo quella velocità, in linea retta, i {prox_ly4} anni luce fino a Proxima richiedono circa {trip} anni [ESTIMATE].",
+    "Voyager non è diretta verso Proxima: è un confronto di dimensioni, non un piano di volo.",
+    "Ogni tappa è misurata dalla Terra. Giove e Nettuno cambiano distanza mentre i pianeti si muovono; il contatore li mostra al 9 dicembre 2026."
+   ],
+   "v_h2": "Veloce fino ai pianeti. <em>Solo</em> dopo.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> la luce arriva alla Luna in {moon_s}, a Nettuno in poche ore e alla nostra sonda più lontana in un solo giorno.",
+    "<b>Cosa significa:</b> la stella più vicina è a {prox_days} giorni luce. Alla velocità della nostra sonda migliore, il viaggio durerebbe circa {trip} anni [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Gli oggetti con massa non possono raggiungere la velocità della luce.",
+    "C2": "Alla velocità della luce, circa {laps} giri dell'equatore in un secondo.",
+    "C3": "La Luna a {moon_km}: {moon_s} di luce.",
+    "C4": "Giove a {jup_r} luce dalla Terra, Nettuno a {nep_r}; valori del 9 dicembre 2026 da JPL Horizons.",
+    "C5": "Voyager 1 raggiunge un giorno luce dalla Terra, 18 novembre 2026.",
+    "C7": "Proxima Centauri, la stella più vicina, a {prox_ly4} anni luce.",
+    "C7b": "La stella più vicina, a circa {prox_ly} anni luce.",
+    "C8": "La nostra griglia: {prox_days} quadretti, uno per ogni giorno luce fino a Proxima.",
+    "C9": "Nostro calcolo: a {vg_speed}, circa {trip} anni fino a Proxima."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du auf einem Lichtstrahl reiten könntest?",
+   "title_html": "Was wäre, wenn du auf einem <em>Lichtstrahl</em> reiten könntest?",
+   "seo_title": "Was wäre, wenn du auf einem Lichtstrahl reiten könntest? | Fall 073 | Pandas Lab",
+   "description": "Nichts ist schneller. Die Planeten ziehen in Stunden vorbei, dann überholst du das Entfernteste, was Menschen je gebaut haben, und das echte Warten beginnt. Jeder Halt von der Erde aus gemessen. Die Beweise und alle Quellen.",
+   "lede": "Nichts im Universum ist schneller als du. Die Planeten ziehen in Stunden vorbei. Dann überholst du das Entfernteste, was wir je gebaut haben, und das lange Warten beginnt.",
+   "q_h2": "Die schnellste <em>Reise</em>, die es gibt",
+   "q_p": [
+    "Nichts mit Masse kann Lichtgeschwindigkeit erreichen [OBSERVED], also ist der Ritt auf einem Lichtstrahl ein [SCENARIO]. Aber bei diesem Tempo würdest du den Erdäquator in einer Sekunde etwa {laps}-mal umrunden [OBSERVED].",
+    "Wir haben jeden Halt von der Erde aus gemessen, als Zähler der Lichtlaufzeit, der nie aufhört zu steigen."
+   ],
+   "q_note": "wie weit kommst du also? →",
+   "e_h2": "Vier <em>Halte</em>",
+   "ex": [
+    {
+     "big": "{moon_s}",
+     "text": "Der Mond ist {moon_km} entfernt: {moon_s} Licht [OBSERVED].",
+     "alt": "Mond aus Filz, der dicht am Lichtstrahl vorbeizieht"
+    },
+    {
+     "big": "{jup_min}",
+     "text": "Jupiter ist je nach Umlaufbahn {jup_r} Licht von der Erde entfernt; {jup_min} am 9. Dezember 2026. Neptun, der letzte Planet, etwa {nep_h} [OBSERVED].",
+     "alt": "Jupiter aus Filz mit seinen Streifen, vom Strahl aus gesehen"
+    },
+    {
+     "big": "{vg_day} <small>Lichttag</small>",
+     "text": "Voyager 1, gestartet 1977, erreichte am 18. November 2026 einen Lichttag Entfernung von der Erde. Sie ist unsere entfernteste Raumsonde [OBSERVED].",
+     "alt": "Die Sonde Voyager 1 aus Filz treibt im Dunkeln"
+    },
+    {
+     "big": "{prox_ly} <small>Jahre</small>",
+     "text": "Proxima Centauri, der nächste Stern, ist {prox_ly4} Lichtjahre entfernt [OBSERVED]. Zwischen Voyager und Proxima ist nichts: Tage, Wochen, Monate, Jahre aus Licht.",
+     "alt": "Der rote Stern Proxima Centauri aus Filz leuchtet am Ende der Reise"
+    }
+   ],
+   "chart_e": {
+    "title": "Ein Kästchen, ein Lichttag",
+    "sub": "Entfernung von der Erde in Lichttagen · im Code aus NASA-Werten berechnet",
+    "rows": [
+     "Voyager 1, nach {vg_years} Jahren Flug",
+     "Proxima Centauri, der nächste Stern"
+    ],
+    "read": "So liest man es: Der Balken von Voyager ist so kurz, dass man ihn kaum sieht. Dieser Streifen ist alles, was wir in {vg_years} Jahren erreicht haben.",
+    "note": "Das Raster im Video hat {prox_days} Kästchen, eines pro Lichttag [OBSERVED]."
+   },
+   "m_h2": "Mit dem Tempo von <em>Voyager</em>",
+   "m_p": [
+    "Voyager 1 fliegt mit {vg_speed} relativ zur Sonne. Bei gleichem Tempo und auf gerader Linie dauern die {prox_ly4} Lichtjahre bis Proxima etwa {trip} Jahre [ESTIMATE].",
+    "Voyager fliegt nicht Richtung Proxima: Das ist ein Größenvergleich, kein Flugplan.",
+    "Jeder Halt ist von der Erde aus gemessen. Jupiter und Neptun ändern ihre Entfernung, während sich die Planeten bewegen; der Zähler zeigt sie am 9. Dezember 2026."
+   ],
+   "v_h2": "Schnell bis zu den Planeten. <em>Einsam</em> danach.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Licht erreicht den Mond in {moon_s}, Neptun in Stunden und unsere entfernteste Sonde an einem einzigen Tag.",
+    "<b>Was das bedeutet:</b> Der nächste Stern ist {prox_days} Lichttage entfernt. Mit dem Tempo unserer besten Sonde würde die Reise etwa {trip} Jahre dauern [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Objekte mit Masse können keine Lichtgeschwindigkeit erreichen.",
+    "C2": "Mit Lichtgeschwindigkeit etwa {laps} Runden um den Äquator in einer Sekunde.",
+    "C3": "Der Mond in {moon_km}: {moon_s} Licht.",
+    "C4": "Jupiter {jup_r} Licht von der Erde, Neptun {nep_r}; Werte für den 9. Dezember 2026 aus JPL Horizons.",
+    "C5": "Voyager 1 erreicht einen Lichttag Entfernung von der Erde, 18. November 2026.",
+    "C7": "Proxima Centauri, der nächste Stern, {prox_ly4} Lichtjahre entfernt.",
+    "C7b": "Der nächste Stern, etwa {prox_ly} Lichtjahre entfernt.",
+    "C8": "Unser Raster: {prox_days} Kästchen, eines pro Lichttag bis Proxima.",
+    "C9": "Unsere Berechnung: mit {vg_speed} etwa {trip} Jahre bis Proxima."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si pudieras viajar en un rayo de luz?",
+   "title_html": "¿Y si pudieras viajar en un <em>rayo de luz</em>?",
+   "seo_title": "¿Y si pudieras viajar en un rayo de luz? | Caso 073 | Pandas Lab",
+   "description": "Nada es más rápido. Los planetas pasan en horas, luego adelantas lo más lejano que el ser humano ha construido, y empieza la verdadera espera. Cada parada medida desde la Tierra. Las pruebas y todas las fuentes.",
+   "lede": "Nada en el universo es más rápido que tú. Los planetas pasan en horas. Luego adelantas lo más lejano que hemos construido, y empieza la larga espera.",
+   "q_h2": "El <em>viaje</em> más rápido que existe",
+   "q_p": [
+    "Nada con masa puede alcanzar la velocidad de la luz [OBSERVED], así que viajar en un rayo es un [SCENARIO]. Pero a esa velocidad darías la vuelta al ecuador unas {laps} veces en un segundo [OBSERVED].",
+    "Cronometramos cada parada desde la Tierra, como un contador de tiempo luz que nunca deja de subir."
+   ],
+   "q_note": "¿y hasta dónde llegas? →",
+   "e_h2": "Cuatro <em>paradas</em>",
+   "ex": [
+    {
+     "big": "{moon_s}",
+     "text": "La Luna está a {moon_km}: {moon_s} de luz [OBSERVED].",
+     "alt": "Luna de fieltro pasando junto al rayo de luz"
+    },
+    {
+     "big": "{jup_min}",
+     "text": "Júpiter está a {jup_r} luz de la Tierra, según las órbitas; {jup_min} el 9 de diciembre de 2026. Neptuno, el último planeta, a unas {nep_h} [OBSERVED].",
+     "alt": "Júpiter de fieltro con sus bandas, visto desde el rayo"
+    },
+    {
+     "big": "{vg_day} <small>día luz</small>",
+     "text": "La Voyager 1, lanzada en 1977, llegó a un día luz de la Tierra el 18 de noviembre de 2026. Es la nave más lejana que tenemos [OBSERVED].",
+     "alt": "La sonda Voyager 1 de fieltro flotando en la oscuridad"
+    },
+    {
+     "big": "{prox_ly} <small>años</small>",
+     "text": "Próxima Centauri, la estrella más cercana, está a {prox_ly4} años luz [OBSERVED]. Entre la Voyager y Próxima no hay nada: días, semanas, meses, años de luz.",
+     "alt": "La estrella roja Próxima Centauri de fieltro brillando al final del viaje"
+    }
+   ],
+   "chart_e": {
+    "title": "Un cuadro, un día luz",
+    "sub": "distancia desde la Tierra en días luz · calculada en código con valores de la NASA",
+    "rows": [
+     "Voyager 1, tras {vg_years} años de vuelo",
+     "Próxima Centauri, la estrella más cercana"
+    ],
+    "read": "Cómo leerlo: la barra de la Voyager es tan corta que apenas se ve. Esa franja es todo lo que hemos alcanzado en {vg_years} años.",
+    "note": "La cuadrícula del vídeo tiene {prox_days} cuadros, uno por día luz [OBSERVED]."
+   },
+   "m_h2": "A la velocidad de la <em>Voyager</em>",
+   "m_p": [
+    "La Voyager 1 viaja a {vg_speed} respecto al Sol. Con esa velocidad, en línea recta, los {prox_ly4} años luz hasta Próxima llevarían unos {trip} años [ESTIMATE].",
+    "La Voyager no va hacia Próxima: es una comparación de tamaños, no un plan de vuelo.",
+    "Cada parada se mide desde la Tierra. Júpiter y Neptuno cambian de distancia al moverse los planetas; el contador los muestra el 9 de diciembre de 2026."
+   ],
+   "v_h2": "Rápido hasta los planetas. <em>Solo</em> después.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> la luz llega a la Luna en {moon_s}, a Neptuno en horas y a nuestra nave más lejana en un solo día.",
+    "<b>Lo que significa:</b> la estrella más cercana está a {prox_days} días luz. A la velocidad de nuestra mejor sonda, el viaje duraría unos {trip} años [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Los objetos con masa no pueden alcanzar la velocidad de la luz.",
+    "C2": "A la velocidad de la luz, unas {laps} vueltas al ecuador en un segundo.",
+    "C3": "La Luna a {moon_km}: {moon_s} de luz.",
+    "C4": "Júpiter a {jup_r} luz de la Tierra, Neptuno a {nep_r}; valores del 9 de diciembre de 2026 de JPL Horizons.",
+    "C5": "La Voyager 1 llega a un día luz de la Tierra, 18 de noviembre de 2026.",
+    "C7": "Próxima Centauri, la estrella más cercana, a {prox_ly4} años luz.",
+    "C7b": "La estrella más cercana, a unos {prox_ly} años luz.",
+    "C8": "Nuestra cuadrícula: {prox_days} cuadros, uno por día luz hasta Próxima.",
+    "C9": "Nuestro cálculo: a {vg_speed}, unos {trip} años hasta Próxima."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu pouvais chevaucher un rayon de lumière ?",
+   "title_html": "Et si tu pouvais chevaucher un <em>rayon de lumière</em> ?",
+   "seo_title": "Et si tu pouvais chevaucher un rayon de lumière ? | Affaire 073 | Pandas Lab",
+   "description": "Rien n'est plus rapide. Les planètes défilent en quelques heures, puis tu dépasses l'objet le plus lointain jamais construit, et la vraie attente commence. Chaque étape mesurée depuis la Terre. Les preuves et toutes les sources.",
+   "lede": "Rien dans l'univers n'est plus rapide que toi. Les planètes défilent en quelques heures. Puis tu dépasses la chose la plus lointaine que nous ayons construite, et la longue attente commence.",
+   "q_h2": "Le <em>voyage</em> le plus rapide qui soit",
+   "q_p": [
+    "Rien qui ait une masse ne peut atteindre la vitesse de la lumière [OBSERVED] : chevaucher un rayon est donc un [SCENARIO]. Mais à cette vitesse, tu ferais le tour de l'équateur environ {laps} fois en une seconde [OBSERVED].",
+    "Nous avons chronométré chaque étape depuis la Terre, comme un compteur de temps-lumière qui ne cesse jamais de monter."
+   ],
+   "q_note": "alors, jusqu'où vas-tu ? →",
+   "e_h2": "Quatre <em>étapes</em>",
+   "ex": [
+    {
+     "big": "{moon_s}",
+     "text": "La Lune est à {moon_km} : {moon_s} de lumière [OBSERVED].",
+     "alt": "Lune en feutre passant tout près du rayon de lumière"
+    },
+    {
+     "big": "{jup_min}",
+     "text": "Jupiter est à {jup_r} de lumière de la Terre, selon les orbites ; {jup_min} le 9 décembre 2026. Neptune, la dernière planète, à environ {nep_h} [OBSERVED].",
+     "alt": "Jupiter en feutre avec ses bandes, vu depuis le rayon"
+    },
+    {
+     "big": "{vg_day} <small>jour-lumière</small>",
+     "text": "Voyager 1, lancée en 1977, a atteint un jour-lumière de la Terre le 18 novembre 2026. C'est notre sonde la plus lointaine [OBSERVED].",
+     "alt": "La sonde Voyager 1 en feutre dérivant dans le noir"
+    },
+    {
+     "big": "{prox_ly} <small>ans</small>",
+     "text": "Proxima du Centaure, l'étoile la plus proche, est à {prox_ly4} années-lumière [OBSERVED]. Entre Voyager et Proxima, il n'y a rien : des jours, des semaines, des mois, des années de lumière.",
+     "alt": "L'étoile rouge Proxima du Centaure en feutre qui brille au bout du voyage"
+    }
+   ],
+   "chart_e": {
+    "title": "Un carré, un jour-lumière",
+    "sub": "distance depuis la Terre en jours-lumière · calculée en code à partir des valeurs de la NASA",
+    "rows": [
+     "Voyager 1, après {vg_years} ans de vol",
+     "Proxima du Centaure, l'étoile la plus proche"
+    ],
+    "read": "Comment le lire : la barre de Voyager est si courte qu'on la voit à peine. Ce trait, c'est tout ce que nous avons atteint en {vg_years} ans.",
+    "note": "La grille de la vidéo compte {prox_days} carrés, un par jour-lumière [OBSERVED]."
+   },
+   "m_h2": "À la vitesse de <em>Voyager</em>",
+   "m_p": [
+    "Voyager 1 file à {vg_speed} par rapport au Soleil. À cette vitesse, en ligne droite, les {prox_ly4} années-lumière jusqu'à Proxima prendraient environ {trip} ans [ESTIMATE].",
+    "Voyager ne se dirige pas vers Proxima : c'est une comparaison de taille, pas un plan de vol.",
+    "Chaque étape est mesurée depuis la Terre. Jupiter et Neptune changent de distance au fil des orbites ; le compteur les montre au 9 décembre 2026."
+   ],
+   "v_h2": "Rapide jusqu'aux planètes. <em>Seul</em> ensuite.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> la lumière atteint la Lune en {moon_s}, Neptune en quelques heures et notre sonde la plus lointaine en une seule journée.",
+    "<b>Ce que cela signifie :</b> l'étoile la plus proche est à {prox_days} jours-lumière. À la vitesse de notre meilleure sonde, le voyage durerait environ {trip} ans [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Les objets qui ont une masse ne peuvent pas atteindre la vitesse de la lumière.",
+    "C2": "À la vitesse de la lumière, environ {laps} tours de l'équateur en une seconde.",
+    "C3": "La Lune à {moon_km} : {moon_s} de lumière.",
+    "C4": "Jupiter à {jup_r} de lumière de la Terre, Neptune à {nep_r} ; valeurs du 9 décembre 2026 tirées de JPL Horizons.",
+    "C5": "Voyager 1 atteint un jour-lumière de la Terre, le 18 novembre 2026.",
+    "C7": "Proxima du Centaure, l'étoile la plus proche, à {prox_ly4} années-lumière.",
+    "C7b": "L'étoile la plus proche, à environ {prox_ly} années-lumière.",
+    "C8": "Notre grille : {prox_days} carrés, un par jour-lumière jusqu'à Proxima.",
+    "C9": "Notre calcul : à {vg_speed}, environ {trip} ans jusqu'à Proxima."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}
