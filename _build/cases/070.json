@@ -23,7 +23,13 @@
    "p_monster.jpg": "raw/070_10_MOSTRO.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/nyVh2XBz6d0"
+  }
+ ],
+ "yt": "nyVh2XBz6d0",
  "related": [
   "068",
   "067"

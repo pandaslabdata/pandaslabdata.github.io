@@ -80,6 +80,10 @@
    "068": {
     "face": "terrified",
     "text": "No Moon?! Who turns the lights off?"
+   },
+   "070": {
+    "face": "dizzy",
+    "text": "Born on Mars?! Will I turn into a monster?"
    }
   },
   "files_n": "{n} FILES",
@@ -170,6 +174,10 @@
    "068": {
     "face": "terrified",
     "text": "Niente Luna?! E chi spegne la luce?"
+   },
+   "070": {
+    "face": "dizzy",
+    "text": "Nato su Marte?! Divento un mostro?"
    }
   },
   "files_n": "{n} FASCICOLI",
@@ -260,6 +268,10 @@
    "068": {
     "face": "terrified",
     "text": "Kein Mond?! Wer macht das Licht aus?"
+   },
+   "070": {
+    "face": "dizzy",
+    "text": "Auf dem Mars geboren?! Werde ich ein Monster?"
    }
   },
   "files_n": "{n} AKTEN",
@@ -350,6 +362,10 @@
    "068": {
     "face": "terrified",
     "text": "¿Sin Luna?! ¿Quién apaga la luz?"
+   },
+   "070": {
+    "face": "dizzy",
+    "text": "¿Nacer en Marte?! ¿Me volveré un monstruo?"
    }
   },
   "files_n": "{n} EXPEDIENTES",
@@ -440,6 +456,10 @@
    "068": {
     "face": "terrified",
     "text": "Plus de Lune ?! Qui éteint la lumière ?"
+   },
+   "070": {
+    "face": "dizzy",
+    "text": "Né sur Mars ?! Je deviens un monstre ?"
    }
   },
   "files_n": "{n} DOSSIERS",
@@ -451,6 +471,7 @@
  },
  "_exp_img": {
   "067": "p02.jpg",
-  "068": "p1.jpg"
+  "068": "p1.jpg",
+  "070": "p_monster.jpg"
  }
 }
