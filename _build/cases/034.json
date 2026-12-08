@@ -1,0 +1,524 @@
+{
+ "_comment": [
+  "Site page of Case 034. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case034.json and SCRIPT_EN.md. Metric values converted from the sources' feet and mph."
+ ],
+ "case": "034",
+ "engine_case": "Motore Vox/cases/case034.json",
+ "world": "history",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_034/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_full.jpg",
+  "src_dir": "../Motore Vox/assets/case_034",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 034 - WHAT IF YOU WERE THERE FOR THE FIRST FLIGHT/034_COVER.jpg",
+   "p_full.jpg": "raw/034_A_FULL.png",
+   "p_witnesses.jpg": "raw/034_D_WITNESSES.png",
+   "p_flyer.jpg": "raw/034_C_FLYER.png",
+   "p_gust.jpg": "raw/034_F_GUST.png",
+   "p_moon.jpg": "raw/034_H_MOON.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "073",
+  "020"
+ ],
+ "numbers": {
+  "s": {
+   "v": 12,
+   "d": 0,
+   "u": " s"
+  },
+  "m": {
+   "v": 36.6,
+   "d": 1,
+   "u": " m"
+  },
+  "hp": {
+   "v": 12,
+   "d": 0
+  },
+  "wit": {
+   "v": 5,
+   "d": 0
+  },
+  "kmh": {
+   "v": 11,
+   "d": 0,
+   "u": " km/h",
+   "pre": "~"
+  },
+  "wind": {
+   "v": 43,
+   "d": 0,
+   "u": " km/h"
+  },
+  "m4": {
+   "v": 260,
+   "d": 0,
+   "u": " m"
+  },
+  "s4": {
+   "v": 59,
+   "d": 0,
+   "u": " s"
+  },
+  "wing": {
+   "v": 68.4,
+   "d": 1,
+   "u": " m"
+  },
+  "len": {
+   "v": 76.3,
+   "d": 1,
+   "u": " m"
+  },
+  "pct": {
+   "v": 53,
+   "d": 0,
+   "u": "%"
+  },
+  "pctl": {
+   "v": 48,
+   "d": 0,
+   "u": "%"
+  },
+  "yrs": {
+   "v": 66,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C09",
+   "img": "p_witnesses.jpg"
+  },
+  {
+   "claim": "C01",
+   "img": "p_flyer.jpg"
+  },
+  {
+   "claim": "C02",
+   "img": "p_gust.jpg"
+  },
+  {
+   "claim": "C28",
+   "img": "p_moon.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C01",
+    "C22",
+    "C23"
+   ],
+   "axis_max": 80,
+   "axis": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "m",
+     "width": 36.6,
+     "color": "gold"
+    },
+    {
+     "val": "wing",
+     "width": 68.4,
+     "color": "blue"
+    },
+    {
+     "val": "len",
+     "width": 76.3,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C01",
+  "C02",
+  "C09",
+  "C07",
+  "C22",
+  "C28",
+  "C23"
+ ],
+ "source_names": {
+  "C01": "U.S. National Park Service · The first flight",
+  "C02": "Smithsonian NASM · 1903 Wright Flyer",
+  "C09": "NPS Historical Handbook 34 · Wright Brothers",
+  "C07": "ECU Libraries · Kitty Hawk weather, Dec 17, 1903",
+  "C22": "Boeing · 747-8 Airplane Characteristics for Airport Planning",
+  "C28": "Smithsonian NASM · Flyer wood and fabric on Apollo 11",
+  "C23": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C01": "full",
+  "C02": "full",
+  "C09": "full",
+  "C07": "data",
+  "C22": "data",
+  "C28": "full",
+  "C23": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were there for the first flight?",
+   "title_html": "What if you were there for the <em>first flight</em>?",
+   "seo_title": "What If You Were There for the First Flight? | Case 034 | Pandas Lab",
+   "description": "A freezing beach in North Carolina, a machine of wood and cloth and only a handful of witnesses. The Wright brothers' first flight, measured against a jumbo jet. The evidence and every source.",
+   "lede": "A freezing beach, a strong wind and a machine made of wood and cloth. The first powered flight was shorter than the wings of a jumbo jet.",
+   "q_h2": "A cold morning on the <em>beach</em>",
+   "q_p": [
+    "December 17, 1903, Kill Devil Hills, North Carolina. It is near freezing and the wind blows at about {wind} [OBSERVED].",
+    "Imagine standing on the sand that morning [SCENARIO]. We checked every number of the flight against the sources."
+   ],
+   "q_note": "so how far did it fly? →",
+   "e_h2": "Four <em>moments</em>",
+   "ex": [
+    {
+     "big": "{wit}",
+     "text": "Only {wit} people came to watch, three of them lifesavers from the station down the beach [OBSERVED].",
+     "alt": "Felt witnesses in coats watching from the cold beach"
+    },
+    {
+     "big": "{s}",
+     "text": "At 10:35 Orville lifts off. Against the wind the plane crawls over the sand at {kmh}, and lands after {s} and {m} [OBSERVED].",
+     "alt": "Felt Wright Flyer lifting off the sand with Wilbur running beside it"
+    },
+    {
+     "big": "{s4}",
+     "text": "Around noon Wilbur flies {m4} in {s4}. Then a gust flips the parked plane over. It never flew again [OBSERVED].",
+     "alt": "Felt Wright Flyer flipped over by a gust of wind on the sand"
+    },
+    {
+     "big": "{yrs} <small>years</small>",
+     "text": "In 1969 a piece of wood and fabric from the Flyer went to the Moon aboard Apollo 11 [OBSERVED].",
+     "alt": "Felt lunar module carrying a small piece of the Wright Flyer to the Moon"
+    }
+   ],
+   "chart_e": {
+    "title": "Shorter than a wing",
+    "sub": "metres · Boeing and Smithsonian values",
+    "rows": [
+     "The first flight",
+     "Wingspan of a Boeing 747-8",
+     "Length of a Boeing 747-8"
+    ],
+    "read": "How to read it: the whole first flight covers {pct} of a jumbo jet's wingspan, and {pctl} of its length [ESTIMATE].",
+    "note": "The engine of the Flyer had {hp} horsepower [OBSERVED]."
+   },
+   "m_h2": "How we <em>measured</em> it",
+   "m_p": [
+    "The official distance of the first flight is {m} [OBSERVED]. Orville's own diary that evening says about a hundred feet: we use the official figure.",
+    "The comparison with the jumbo jet is ours, computed from Boeing's airport planning data [ESTIMATE]. It holds for every version of the 747.",
+    "First flight means the first powered, controlled airplane flight with a pilot aboard. Balloons and gliders flew earlier."
+   ],
+   "v_h2": "A <em>short</em> hop that changed everything.",
+   "v_p": [
+    "<b>What we know:</b> on December 17, 1903, the Wright Flyer flew for {s} and covered {m}, slower than a bicycle over the sand.",
+    "<b>What it means:</b> the first flight would fit on the wing of a jumbo jet. {yrs} years later, a piece of that plane reached the Moon."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C01": "December 17, 1903: first flight at 10:35, {s} and {m}, about {kmh} over the sand; the fourth flight covers {m4} in {s4}.",
+    "C02": "The 1903 Wright Flyer: {hp} horsepower, damaged by a gust, never flew again.",
+    "C09": "The {wit} witnesses; John T. Daniels caught in the overturned plane.",
+    "C07": "Weather readings at Kitty Hawk on December 17, 1903.",
+    "C22": "Boeing 747-8: wingspan {wing}, length {len}.",
+    "C28": "Wood and fabric from the Flyer flew on Apollo 11.",
+    "C23": "Our calculation: the first flight is {pct} of a 747-8's wingspan and {pctl} of its length."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se fossi stato lì per il primo volo?",
+   "title_html": "E se fossi stato lì per il <em>primo volo</em>?",
+   "seo_title": "E se fossi stato lì per il primo volo? | Caso 034 | Pandas Lab",
+   "description": "Una spiaggia gelida in North Carolina, una macchina di legno e tela e pochissimi testimoni. Il primo volo dei fratelli Wright, misurato contro un jumbo jet. Le prove e tutte le fonti.",
+   "lede": "Una spiaggia gelida, un vento forte e una macchina di legno e tela. Il primo volo a motore fu più corto delle ali di un jumbo jet.",
+   "q_h2": "Una mattina fredda sulla <em>spiaggia</em>",
+   "q_p": [
+    "17 dicembre 1903, Kill Devil Hills, North Carolina. Si è vicini allo zero e il vento soffia a circa {wind} [OBSERVED].",
+    "Immagina di essere sulla sabbia quella mattina [SCENARIO]. Abbiamo controllato ogni numero del volo sulle fonti."
+   ],
+   "q_note": "e quanto lontano volò? →",
+   "e_h2": "Quattro <em>momenti</em>",
+   "ex": [
+    {
+     "big": "{wit}",
+     "text": "A guardare vennero solo {wit} persone, tre delle quali soccorritori della stazione lungo la spiaggia [OBSERVED].",
+     "alt": "Testimoni in feltro con i cappotti che guardano dalla spiaggia fredda"
+    },
+    {
+     "big": "{s}",
+     "text": "Alle 10:35 Orville si alza in volo. Controvento l'aereo avanza sulla sabbia a {kmh}, e atterra dopo {s} e {m} [OBSERVED].",
+     "alt": "Wright Flyer in feltro che si stacca dalla sabbia con Wilbur che corre accanto"
+    },
+    {
+     "big": "{s4}",
+     "text": "Verso mezzogiorno Wilbur vola per {m4} in {s4}. Poi una raffica ribalta l'aereo parcheggiato. Non volò mai più [OBSERVED].",
+     "alt": "Wright Flyer in feltro ribaltato da una raffica di vento sulla sabbia"
+    },
+    {
+     "big": "{yrs} <small>anni</small>",
+     "text": "Nel 1969 un pezzo di legno e di tela del Flyer andò sulla Luna a bordo dell'Apollo 11 [OBSERVED].",
+     "alt": "Modulo lunare in feltro che porta un piccolo pezzo del Wright Flyer sulla Luna"
+    }
+   ],
+   "chart_e": {
+    "title": "Più corto di un'ala",
+    "sub": "metri · valori Boeing e Smithsonian",
+    "rows": [
+     "Il primo volo",
+     "Apertura alare di un Boeing 747-8",
+     "Lunghezza di un Boeing 747-8"
+    ],
+    "read": "Come si legge: tutto il primo volo copre il {pct} dell'apertura alare di un jumbo jet, e il {pctl} della sua lunghezza [ESTIMATE].",
+    "note": "Il motore del Flyer aveva {hp} cavalli [OBSERVED]."
+   },
+   "m_h2": "Come l'abbiamo <em>misurato</em>",
+   "m_p": [
+    "La distanza ufficiale del primo volo è {m} [OBSERVED]. Il diario di Orville quella sera dice circa cento piedi: usiamo la cifra ufficiale.",
+    "Il confronto con il jumbo jet è nostro, calcolato dai dati Boeing per gli aeroporti [ESTIMATE]. Vale per ogni versione del 747.",
+    "Primo volo vuol dire il primo volo a motore, controllato, con un pilota a bordo. Mongolfiere e alianti avevano volato prima."
+   ],
+   "v_h2": "Un <em>piccolo</em> salto che cambiò tutto.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> il 17 dicembre 1903 il Wright Flyer volò per {s} e percorse {m}, più piano di una bicicletta sopra la sabbia.",
+    "<b>Cosa significa:</b> il primo volo starebbe sull'ala di un jumbo jet. {yrs} anni dopo, un pezzo di quell'aereo arrivò sulla Luna."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C01": "17 dicembre 1903: primo volo alle 10:35, {s} e {m}, circa {kmh} sopra la sabbia; il quarto volo copre {m4} in {s4}.",
+    "C02": "Il Wright Flyer del 1903: {hp} cavalli, danneggiato da una raffica, non volò mai più.",
+    "C09": "I {wit} testimoni; John T. Daniels finì dentro l'aereo ribaltato.",
+    "C07": "Le misure meteo di Kitty Hawk del 17 dicembre 1903.",
+    "C22": "Boeing 747-8: apertura alare {wing}, lunghezza {len}.",
+    "C28": "Legno e tela del Flyer volarono sull'Apollo 11.",
+    "C23": "Il nostro calcolo: il primo volo è il {pct} dell'apertura alare di un 747-8 e il {pctl} della sua lunghezza."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du beim ersten Flug dabei gewesen wärst?",
+   "title_html": "Was wäre, wenn du beim <em>ersten Flug</em> dabei gewesen wärst?",
+   "seo_title": "Was wäre, wenn du beim ersten Flug dabei gewesen wärst? | Fall 034 | Pandas Lab",
+   "description": "Ein eiskalter Strand in North Carolina, eine Maschine aus Holz und Stoff und nur eine Handvoll Zeugen. Der erste Flug der Brüder Wright, gemessen an einem Jumbo-Jet. Die Beweise und alle Quellen.",
+   "lede": "Ein eiskalter Strand, starker Wind und eine Maschine aus Holz und Stoff. Der erste Motorflug war kürzer als die Flügel eines Jumbo-Jets.",
+   "q_h2": "Ein kalter Morgen am <em>Strand</em>",
+   "q_p": [
+    "17. Dezember 1903, Kill Devil Hills, North Carolina. Es ist nahe dem Gefrierpunkt, und der Wind weht mit etwa {wind} [OBSERVED].",
+    "Stell dir vor, du stehst an diesem Morgen im Sand [SCENARIO]. Wir haben jede Zahl des Flugs an den Quellen geprüft."
+   ],
+   "q_note": "und wie weit flog er? →",
+   "e_h2": "Vier <em>Momente</em>",
+   "ex": [
+    {
+     "big": "{wit}",
+     "text": "Nur {wit} Menschen kamen zum Zuschauen, drei davon Rettungsschwimmer der Station weiter unten am Strand [OBSERVED].",
+     "alt": "Zeugen aus Filz in Mänteln schauen vom kalten Strand zu"
+    },
+    {
+     "big": "{s}",
+     "text": "Um 10:35 hebt Orville ab. Gegen den Wind kriecht das Flugzeug mit {kmh} über den Sand und landet nach {s} und {m} [OBSERVED].",
+     "alt": "Wright Flyer aus Filz hebt vom Sand ab, Wilbur läuft nebenher"
+    },
+    {
+     "big": "{s4}",
+     "text": "Gegen Mittag fliegt Wilbur {m4} in {s4}. Dann wirft eine Böe das geparkte Flugzeug um. Es flog nie wieder [OBSERVED].",
+     "alt": "Wright Flyer aus Filz, von einer Windböe auf dem Sand umgeworfen"
+    },
+    {
+     "big": "{yrs} <small>Jahre</small>",
+     "text": "Im Jahr 1969 flog ein Stück Holz und Stoff des Flyer mit Apollo 11 zum Mond [OBSERVED].",
+     "alt": "Mondlandefähre aus Filz bringt ein kleines Stück des Wright Flyer zum Mond"
+    }
+   ],
+   "chart_e": {
+    "title": "Kürzer als ein Flügel",
+    "sub": "Meter · Werte von Boeing und Smithsonian",
+    "rows": [
+     "Der erste Flug",
+     "Spannweite einer Boeing 747-8",
+     "Länge einer Boeing 747-8"
+    ],
+    "read": "So liest du es: Der ganze erste Flug entspricht {pct} der Spannweite eines Jumbo-Jets und {pctl} seiner Länge [ESTIMATE].",
+    "note": "Der Motor des Flyer hatte {hp} PS [OBSERVED]."
+   },
+   "m_h2": "Wie wir es <em>gemessen</em> haben",
+   "m_p": [
+    "Die offizielle Strecke des ersten Flugs beträgt {m} [OBSERVED]. Orvilles eigenes Tagebuch spricht an jenem Abend von etwa hundert Fuß: Wir nehmen die offizielle Zahl.",
+    "Der Vergleich mit dem Jumbo-Jet ist unserer, berechnet aus Boeings Flughafen-Planungsdaten [ESTIMATE]. Er gilt für jede Version der 747.",
+    "Erster Flug heißt: der erste motorisierte, gesteuerte Flug eines Flugzeugs mit Pilot an Bord. Ballone und Gleiter flogen schon früher."
+   ],
+   "v_h2": "Ein <em>kurzer</em> Hüpfer, der alles veränderte.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Am 17. Dezember 1903 flog der Wright Flyer {s} lang und legte {m} zurück, langsamer als ein Fahrrad über dem Sand.",
+    "<b>Was es bedeutet:</b> Der erste Flug hätte auf dem Flügel eines Jumbo-Jets Platz. {yrs} Jahre später erreichte ein Stück dieses Flugzeugs den Mond."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C01": "17. Dezember 1903: erster Flug um 10:35, {s} und {m}, etwa {kmh} über dem Sand; der vierte Flug schafft {m4} in {s4}.",
+    "C02": "Der Wright Flyer von 1903: {hp} PS, von einer Böe beschädigt, flog nie wieder.",
+    "C09": "Die {wit} Zeugen; John T. Daniels geriet in das umgestürzte Flugzeug.",
+    "C07": "Wetterdaten aus Kitty Hawk vom 17. Dezember 1903.",
+    "C22": "Boeing 747-8: Spannweite {wing}, Länge {len}.",
+    "C28": "Holz und Stoff des Flyer flogen mit Apollo 11.",
+    "C23": "Unsere Rechnung: Der erste Flug entspricht {pct} der Spannweite einer 747-8 und {pctl} ihrer Länge."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si hubieras estado en el primer vuelo?",
+   "title_html": "¿Y si hubieras estado en el <em>primer vuelo</em>?",
+   "seo_title": "¿Y si hubieras estado en el primer vuelo? | Caso 034 | Pandas Lab",
+   "description": "Una playa helada en Carolina del Norte, una máquina de madera y tela y apenas unos testigos. El primer vuelo de los hermanos Wright, medido contra un jumbo. Las pruebas y todas las fuentes.",
+   "lede": "Una playa helada, un viento fuerte y una máquina de madera y tela. El primer vuelo a motor fue más corto que las alas de un jumbo.",
+   "q_h2": "Una mañana fría en la <em>playa</em>",
+   "q_p": [
+    "17 de diciembre de 1903, Kill Devil Hills, Carolina del Norte. Hace casi cero grados y el viento sopla a unos {wind} [OBSERVED].",
+    "Imagina que estás en la arena esa mañana [SCENARIO]. Comprobamos cada número del vuelo con las fuentes."
+   ],
+   "q_note": "¿y hasta dónde voló? →",
+   "e_h2": "Cuatro <em>momentos</em>",
+   "ex": [
+    {
+     "big": "{wit}",
+     "text": "Solo vinieron a mirar {wit} personas, tres de ellas socorristas de la estación playa abajo [OBSERVED].",
+     "alt": "Testigos de fieltro con abrigos mirando desde la playa fría"
+    },
+    {
+     "big": "{s}",
+     "text": "A las 10:35 Orville despega. Contra el viento el avión avanza sobre la arena a {kmh}, y aterriza tras {s} y {m} [OBSERVED].",
+     "alt": "Wright Flyer de fieltro despegando de la arena con Wilbur corriendo al lado"
+    },
+    {
+     "big": "{s4}",
+     "text": "Hacia el mediodía Wilbur vuela {m4} en {s4}. Luego una ráfaga vuelca el avión aparcado. Nunca volvió a volar [OBSERVED].",
+     "alt": "Wright Flyer de fieltro volcado por una ráfaga de viento en la arena"
+    },
+    {
+     "big": "{yrs} <small>años</small>",
+     "text": "En 1969 un trozo de madera y tela del Flyer viajó a la Luna a bordo del Apolo 11 [OBSERVED].",
+     "alt": "Módulo lunar de fieltro llevando un pequeño trozo del Wright Flyer a la Luna"
+    }
+   ],
+   "chart_e": {
+    "title": "Más corto que un ala",
+    "sub": "metros · valores de Boeing y del Smithsonian",
+    "rows": [
+     "El primer vuelo",
+     "Envergadura de un Boeing 747-8",
+     "Longitud de un Boeing 747-8"
+    ],
+    "read": "Cómo leerlo: todo el primer vuelo cubre el {pct} de la envergadura de un jumbo, y el {pctl} de su longitud [ESTIMATE].",
+    "note": "El motor del Flyer tenía {hp} caballos [OBSERVED]."
+   },
+   "m_h2": "Cómo lo <em>medimos</em>",
+   "m_p": [
+    "La distancia oficial del primer vuelo es {m} [OBSERVED]. El diario de Orville esa noche dice unos cien pies: usamos la cifra oficial.",
+    "La comparación con el jumbo es nuestra, calculada con los datos de Boeing para aeropuertos [ESTIMATE]. Vale para todas las versiones del 747.",
+    "Primer vuelo significa el primer vuelo a motor, controlado, con un piloto a bordo. Globos y planeadores volaron antes."
+   ],
+   "v_h2": "Un <em>pequeño</em> salto que lo cambió todo.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el 17 de diciembre de 1903 el Wright Flyer voló {s} y recorrió {m}, más despacio que una bicicleta sobre la arena.",
+    "<b>Lo que significa:</b> el primer vuelo cabría sobre el ala de un jumbo. {yrs} años después, un trozo de ese avión llegó a la Luna."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C01": "17 de diciembre de 1903: primer vuelo a las 10:35, {s} y {m}, unos {kmh} sobre la arena; el cuarto vuelo cubre {m4} en {s4}.",
+    "C02": "El Wright Flyer de 1903: {hp} caballos, dañado por una ráfaga, nunca volvió a volar.",
+    "C09": "Los {wit} testigos; John T. Daniels quedó atrapado en el avión volcado.",
+    "C07": "Datos meteorológicos de Kitty Hawk del 17 de diciembre de 1903.",
+    "C22": "Boeing 747-8: envergadura {wing}, longitud {len}.",
+    "C28": "Madera y tela del Flyer volaron en el Apolo 11.",
+    "C23": "Nuestro cálculo: el primer vuelo es el {pct} de la envergadura de un 747-8 y el {pctl} de su longitud."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu avais assisté au premier vol ?",
+   "title_html": "Et si tu avais assisté au <em>premier vol</em> ?",
+   "seo_title": "Et si tu avais assisté au premier vol ? | Cas 034 | Pandas Lab",
+   "description": "Une plage glacée en Caroline du Nord, une machine de bois et de toile et une poignée de témoins. Le premier vol des frères Wright, mesuré face à un jumbo-jet. Les preuves et toutes les sources.",
+   "lede": "Une plage glacée, un vent fort et une machine de bois et de toile. Le premier vol motorisé fut plus court que les ailes d'un jumbo-jet.",
+   "q_h2": "Un matin froid sur la <em>plage</em>",
+   "q_p": [
+    "17 décembre 1903, Kill Devil Hills, Caroline du Nord. Il fait presque zéro et le vent souffle à environ {wind} [OBSERVED].",
+    "Imagine-toi sur le sable ce matin-là [SCENARIO]. Nous avons vérifié chaque chiffre du vol dans les sources."
+   ],
+   "q_note": "et jusqu'où a-t-il volé ? →",
+   "e_h2": "Quatre <em>moments</em>",
+   "ex": [
+    {
+     "big": "{wit}",
+     "text": "Seules {wit} personnes vinrent regarder, dont trois sauveteurs de la station plus loin sur la plage [OBSERVED].",
+     "alt": "Témoins en feutre en manteau regardant depuis la plage froide"
+    },
+    {
+     "big": "{s}",
+     "text": "À 10:35, Orville décolle. Face au vent, l'avion avance sur le sable à {kmh}, et se pose après {s} et {m} [OBSERVED].",
+     "alt": "Wright Flyer en feutre décollant du sable, Wilbur courant à côté"
+    },
+    {
+     "big": "{s4}",
+     "text": "Vers midi, Wilbur vole {m4} en {s4}. Puis une rafale retourne l'avion garé. Il ne vola plus jamais [OBSERVED].",
+     "alt": "Wright Flyer en feutre retourné par une rafale de vent sur le sable"
+    },
+    {
+     "big": "{yrs} <small>ans</small>",
+     "text": "En 1969, un morceau de bois et de toile du Flyer est allé sur la Lune à bord d'Apollo 11 [OBSERVED].",
+     "alt": "Module lunaire en feutre emportant un petit morceau du Wright Flyer vers la Lune"
+    }
+   ],
+   "chart_e": {
+    "title": "Plus court qu'une aile",
+    "sub": "mètres · valeurs Boeing et Smithsonian",
+    "rows": [
+     "Le premier vol",
+     "Envergure d'un Boeing 747-8",
+     "Longueur d'un Boeing 747-8"
+    ],
+    "read": "Comment le lire : tout le premier vol couvre {pct} de l'envergure d'un jumbo-jet, et {pctl} de sa longueur [ESTIMATE].",
+    "note": "Le moteur du Flyer avait {hp} chevaux [OBSERVED]."
+   },
+   "m_h2": "Comment nous l'avons <em>mesuré</em>",
+   "m_p": [
+    "La distance officielle du premier vol est de {m} [OBSERVED]. Le journal d'Orville ce soir-là parle d'environ cent pieds : nous gardons le chiffre officiel.",
+    "La comparaison avec le jumbo-jet est la nôtre, calculée à partir des données Boeing pour les aéroports [ESTIMATE]. Elle vaut pour toutes les versions du 747.",
+    "Premier vol veut dire le premier vol motorisé et contrôlé d'un avion avec un pilote à bord. Ballons et planeurs avaient volé avant."
+   ],
+   "v_h2": "Un <em>petit</em> saut qui a tout changé.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> le 17 décembre 1903, le Wright Flyer a volé {s} et parcouru {m}, moins vite qu'un vélo au-dessus du sable.",
+    "<b>Ce que cela signifie :</b> le premier vol tiendrait sur l'aile d'un jumbo-jet. {yrs} ans plus tard, un morceau de cet avion a atteint la Lune."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C01": "17 décembre 1903 : premier vol à 10:35, {s} et {m}, environ {kmh} au-dessus du sable ; le quatrième vol couvre {m4} en {s4}.",
+    "C02": "Le Wright Flyer de 1903 : {hp} chevaux, endommagé par une rafale, n'a plus jamais volé.",
+    "C09": "Les {wit} témoins ; John T. Daniels pris dans l'avion retourné.",
+    "C07": "Relevés météo de Kitty Hawk du 17 décembre 1903.",
+    "C22": "Boeing 747-8 : envergure {wing}, longueur {len}.",
+    "C28": "Du bois et de la toile du Flyer ont volé sur Apollo 11.",
+    "C23": "Notre calcul : le premier vol représente {pct} de l'envergure d'un 747-8 et {pctl} de sa longueur."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}
