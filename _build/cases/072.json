@@ -1,0 +1,525 @@
+{
+ "_comment": [
+  "Site page of Case 072. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case072.json and SCRIPT_EN.md (Science QA v1)."
+ ],
+ "case": "072",
+ "engine_case": "Motore Vox/cases/case072.json",
+ "world": "prehistory",
+ "status": "UNSOLVED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_072/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_desert.jpg",
+  "src_dir": "../Motore Vox/assets/case_072",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 072 - WHAT IF YOU FOUND THE FIRST SPINOSAURUS/072_COVER_v3.png",
+   "p_desert.jpg": "raw/072_A_DESERT.png",
+   "p_museum.jpg": "raw/072_B_MUSEUM.png",
+   "p_night.jpg": "raw/072_C_NIGHT.png",
+   "p_archive.jpg": "raw/072_D_ARCHIVE.png",
+   "p_morocco.jpg": "raw/072_E_MOROCCO.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "061",
+  "020"
+ ],
+ "numbers": {
+  "alive": {
+   "v": 32,
+   "d": 0
+  },
+  "gap": {
+   "v": 70,
+   "d": 0
+  },
+  "since": {
+   "v": 12,
+   "d": 0
+  },
+  "photos": {
+   "v": 2,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C2",
+   "img": "p_museum.jpg"
+  },
+  {
+   "claim": "C4",
+   "img": "p_night.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_archive.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_morocco.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C1",
+    "C4",
+    "C8"
+   ],
+   "axis_max": 80,
+   "axis": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "alive",
+     "width": 32,
+     "color": "gold"
+    },
+    {
+     "val": "gap",
+     "width": 70,
+     "color": "red"
+    },
+    {
+     "val": "since",
+     "width": 12,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C4b",
+  "C5",
+  "C6",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "BG",
+  "T1"
+ ],
+ "source_names": {
+  "C1": "Linda Hall Library · Ernst Stromer",
+  "C2": "Sereno et al. 2022 · eLife",
+  "C3": "Wikipedia · Spinosaurus",
+  "C4": "Smith et al. 2006 · Journal of Paleontology",
+  "C4b": "Sereno Lab · Carcharodontosaurus",
+  "C5": "Linda Hall Library · Ernst Stromer",
+  "C6": "ScienceDaily (2006) · Spinosaurus photos found",
+  "C8": "Ibrahim et al. 2014 · Science",
+  "C9": "Ibrahim et al. 2020 · Nature",
+  "C10": "Ibrahim et al. 2020 · Nature",
+  "C11": "Sereno et al. 2022 · eLife",
+  "BG": "Kellermann, Cuesta & Rauhut 2025 · PLOS ONE",
+  "T1": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C3": "full",
+  "C4": "abstract",
+  "C4b": "full",
+  "C5": "full",
+  "C6": "full",
+  "C8": "abstract",
+  "C9": "abstract",
+  "C10": "abstract",
+  "C11": "full",
+  "BG": "full",
+  "T1": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you found the first Spinosaurus?",
+   "title_html": "What if you found the first <em>Spinosaurus</em>?",
+   "seo_title": "What If You Found the First Spinosaurus? | Case 072 | Pandas Lab",
+   "description": "Egypt, a giant predator out of the desert, a museum in Munich and one night of bombs. The story of the first Spinosaurus, year by year, with the evidence and every source.",
+   "lede": "You pull a giant out of the Egyptian desert and give it a name. Then a war takes it from you, and for decades it exists only on paper.",
+   "q_h2": "A giant out of the <em>desert</em>",
+   "q_p": [
+    "In 1912, huge bones come out of the sand at Bahariya Oasis, in Egypt [OBSERVED]. Some spines are almost as tall as a person [ESTIMATE].",
+    "Here you are the scientist who names it [SCENARIO]. We followed the bones year by year, from the desert to today."
+   ],
+   "q_note": "so what happened to them? →",
+   "e_h2": "Five <em>dates</em>",
+   "ex": [
+    {
+     "big": "1915",
+     "text": "Ernst Stromer describes the animal and names it Spinosaurus aegyptiacus [OBSERVED].",
+     "alt": "Felt scientist digging huge spined bones out of the desert sand"
+    },
+    {
+     "big": "1944",
+     "text": "On the night of April 24 to 25, 1944, a British raid hits the Munich collection. The original skeleton is destroyed [OBSERVED].",
+     "alt": "Felt museum in Munich lit by fire during a night bombing"
+    },
+    {
+     "big": "{photos} <small>photos</small>",
+     "text": "What survives: drawings, notes and two photographs of the bones, found in the Munich archives in 2000 [OBSERVED].",
+     "alt": "Felt archive drawer with two old photographs of the fossil"
+    },
+    {
+     "big": "2014",
+     "text": "A new skeleton from Morocco becomes the new reference specimen for the species [OBSERVED].",
+     "alt": "Felt paleontologists uncovering a new skeleton in the Moroccan desert"
+    }
+   ],
+   "chart_e": {
+    "title": "The years on paper",
+    "sub": "years · computed in code from the dates of the sources",
+    "rows": [
+     "With the bones, 1912 to 1944",
+     "Only on paper, 1944 to 2014",
+     "With the new skeleton, 2014 to today"
+    ],
+    "read": "How to read it: the bones existed for {alive} years. The gap after them is more than twice as long.",
+    "note": "The timeline in the video is drawn to scale, from 1912 to 2026 [OBSERVED]."
+   },
+   "m_h2": "What we <em>still</em> argue about",
+   "m_p": [
+    "In 2020 the tail turned out tall and flat, like a fin [OBSERVED]. One team reads it as a swimmer that chased fish underwater [HYPOTHESIS].",
+    "Another team sees a wader that stood in the shallows and ambushed large fish [HYPOTHESIS]. We take no side: both ideas are open.",
+    "The story of the director who refused to move the fossils comes from a history book, not from a scientific paper."
+   ],
+   "v_h2": "Found, named, <em>lost</em>.",
+   "v_p": [
+    "<b>What we know:</b> the first Spinosaurus came out of the desert in 1912, got its name in 1915 and burned in 1944.",
+    "<b>What it means:</b> for {gap} years the species lived on drawings and two photographs. Today a new skeleton speaks for it, and scientists still argue about how it hunted."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Bones dug up in 1912 at Bahariya Oasis, Egypt, by Richard Markgraf for Ernst Stromer.",
+    "C2": "Stromer describes and names Spinosaurus aegyptiacus in 1915.",
+    "C3": "The tallest spine is about as tall as a person (secondary sources).",
+    "C4": "The original skeleton is destroyed in a British raid on Munich, night of April 24 to 25, 1944.",
+    "C4b": "The RAF raid of April 1944 on the Munich museum.",
+    "C5": "Stromer asks the director to move the collection, and he refuses (history book).",
+    "C6": "Two photographs of the original found in 2000 in the Munich archives, published in 2006.",
+    "C8": "2014: a new skeleton from Morocco becomes the reference specimen.",
+    "C9": "2020: the tail, tall and shaped like a fin.",
+    "C10": "Hypothesis: a swimmer that chased prey underwater.",
+    "C11": "Hypothesis: a wader that ambushed large fish from the shallows.",
+    "BG": "The Munich losses of 1944 and Stromer's material from Bahariya.",
+    "T1": "Our timeline: drawn to scale from 1912 to 2026, years from the sources above."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se trovassi il primo Spinosauro?",
+   "title_html": "E se trovassi il primo <em>Spinosauro</em>?",
+   "seo_title": "E se trovassi il primo Spinosauro? | Caso 072 | Pandas Lab",
+   "description": "L'Egitto, un predatore gigante dal deserto, un museo a Monaco e una notte di bombe. La storia del primo Spinosauro anno per anno, con le prove e tutte le fonti.",
+   "lede": "Tiri fuori un gigante dal deserto egiziano e gli dai un nome. Poi una guerra te lo porta via, e per decenni esiste solo sulla carta.",
+   "q_h2": "Un gigante dal <em>deserto</em>",
+   "q_p": [
+    "Nel 1912 dalla sabbia dell'oasi di Bahariya, in Egitto, escono ossa enormi [OBSERVED]. Alcune spine sono alte quasi quanto una persona [ESTIMATE].",
+    "Qui sei tu lo scienziato che gli dà il nome [SCENARIO]. Abbiamo seguito le ossa anno per anno, dal deserto a oggi."
+   ],
+   "q_note": "e che fine hanno fatto? →",
+   "e_h2": "Cinque <em>date</em>",
+   "ex": [
+    {
+     "big": "1915",
+     "text": "Ernst Stromer descrive l'animale e lo chiama Spinosaurus aegyptiacus [OBSERVED].",
+     "alt": "Scienziato in feltro che dissotterra enormi ossa con le spine dalla sabbia"
+    },
+    {
+     "big": "1944",
+     "text": "Nella notte tra il 24 e il 25 aprile 1944 un raid britannico colpisce la collezione di Monaco. Lo scheletro originale va distrutto [OBSERVED].",
+     "alt": "Museo di Monaco in feltro illuminato dal fuoco durante un bombardamento notturno"
+    },
+    {
+     "big": "{photos} <small>foto</small>",
+     "text": "Cosa sopravvive: disegni, appunti e due fotografie delle ossa, ritrovate negli archivi di Monaco nel 2000 [OBSERVED].",
+     "alt": "Cassetto d'archivio in feltro con due vecchie fotografie del fossile"
+    },
+    {
+     "big": "2014",
+     "text": "Un nuovo scheletro dal Marocco diventa il nuovo esemplare di riferimento della specie [OBSERVED].",
+     "alt": "Paleontologi in feltro che scoprono un nuovo scheletro nel deserto del Marocco"
+    }
+   ],
+   "chart_e": {
+    "title": "Gli anni sulla carta",
+    "sub": "anni · calcolati nel codice dalle date delle fonti",
+    "rows": [
+     "Con le ossa, dal 1912 al 1944",
+     "Solo sulla carta, dal 1944 al 2014",
+     "Con il nuovo scheletro, dal 2014 a oggi"
+    ],
+    "read": "Come si legge: le ossa sono esistite per {alive} anni. Il vuoto dopo è lungo più del doppio.",
+    "note": "La linea del tempo nel video è in scala, dal 1912 al 2026 [OBSERVED]."
+   },
+   "m_h2": "Su cosa si discute <em>ancora</em>",
+   "m_p": [
+    "Nel 2020 la coda si rivela alta e piatta, come una pinna [OBSERVED]. Un gruppo la legge come quella di un nuotatore che inseguiva i pesci sott'acqua [HYPOTHESIS].",
+    "Un altro gruppo vede un animale che stava in acqua bassa e tendeva agguati ai grandi pesci [HYPOTHESIS]. Noi non scegliamo: le due idee sono aperte.",
+    "La storia del direttore che rifiutò di spostare i fossili viene da un libro di storia, non da un articolo scientifico."
+   ],
+   "v_h2": "Trovato, battezzato, <em>perso</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> il primo Spinosauro è uscito dal deserto nel 1912, ha avuto un nome nel 1915 ed è bruciato nel 1944.",
+    "<b>Cosa significa:</b> per {gap} anni la specie è vissuta su disegni e due fotografie. Oggi parla per lei un nuovo scheletro, e gli scienziati discutono ancora di come cacciava."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Ossa scavate nel 1912 all'oasi di Bahariya, in Egitto, da Richard Markgraf per Ernst Stromer.",
+    "C2": "Stromer descrive e battezza Spinosaurus aegyptiacus nel 1915.",
+    "C3": "La spina più alta è alta circa quanto una persona (fonti secondarie).",
+    "C4": "Lo scheletro originale va distrutto in un raid britannico su Monaco, notte tra il 24 e il 25 aprile 1944.",
+    "C4b": "Il raid della RAF dell'aprile 1944 sul museo di Monaco.",
+    "C5": "Stromer chiede al direttore di spostare la collezione, e lui rifiuta (libro di storia).",
+    "C6": "Due fotografie dell'originale ritrovate nel 2000 negli archivi di Monaco, pubblicate nel 2006.",
+    "C8": "2014: un nuovo scheletro dal Marocco diventa l'esemplare di riferimento.",
+    "C9": "2020: la coda, alta e a forma di pinna.",
+    "C10": "Ipotesi: un nuotatore che inseguiva le prede sott'acqua.",
+    "C11": "Ipotesi: un animale d'acqua bassa che tendeva agguati ai grandi pesci.",
+    "BG": "Le perdite di Monaco del 1944 e il materiale di Stromer da Bahariya.",
+    "T1": "La nostra linea del tempo: in scala dal 1912 al 2026, anni dalle fonti qui sopra."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du den ersten Spinosaurus fändest?",
+   "title_html": "Was wäre, wenn du den ersten <em>Spinosaurus</em> fändest?",
+   "seo_title": "Was wäre, wenn du den ersten Spinosaurus fändest? | Fall 072 | Pandas Lab",
+   "description": "Ägypten, ein riesiger Räuber aus der Wüste, ein Museum in München und eine Bombennacht. Die Geschichte des ersten Spinosaurus Jahr für Jahr, mit den Beweisen und allen Quellen.",
+   "lede": "Du holst einen Riesen aus der ägyptischen Wüste und gibst ihm einen Namen. Dann nimmt ihn dir ein Krieg, und jahrzehntelang existiert er nur auf Papier.",
+   "q_h2": "Ein Riese aus der <em>Wüste</em>",
+   "q_p": [
+    "Im Jahr 1912 kommen in der Oase Bahariya in Ägypten riesige Knochen aus dem Sand [OBSERVED]. Manche Dornfortsätze sind fast so hoch wie ein Mensch [ESTIMATE].",
+    "Hier bist du der Forscher, der ihm den Namen gibt [SCENARIO]. Wir sind den Knochen Jahr für Jahr gefolgt, von der Wüste bis heute."
+   ],
+   "q_note": "und was wurde aus ihnen? →",
+   "e_h2": "Fünf <em>Daten</em>",
+   "ex": [
+    {
+     "big": "1915",
+     "text": "Ernst Stromer beschreibt das Tier und nennt es Spinosaurus aegyptiacus [OBSERVED].",
+     "alt": "Forscher aus Filz gräbt riesige Knochen mit Dornen aus dem Wüstensand"
+    },
+    {
+     "big": "1944",
+     "text": "In der Nacht vom 24. auf den 25. April 1944 trifft ein britischer Luftangriff die Münchner Sammlung. Das Originalskelett wird zerstört [OBSERVED].",
+     "alt": "Münchner Museum aus Filz im Feuerschein eines nächtlichen Bombenangriffs"
+    },
+    {
+     "big": "{photos} <small>Fotos</small>",
+     "text": "Was bleibt: Zeichnungen, Notizen und zwei Fotografien der Knochen, im Jahr 2000 in Münchner Archiven gefunden [OBSERVED].",
+     "alt": "Archivschublade aus Filz mit zwei alten Fotos des Fossils"
+    },
+    {
+     "big": "2014",
+     "text": "Ein neues Skelett aus Marokko wird zum neuen Referenzexemplar der Art [OBSERVED].",
+     "alt": "Paläontologen aus Filz legen in der marokkanischen Wüste ein neues Skelett frei"
+    }
+   ],
+   "chart_e": {
+    "title": "Die Jahre auf Papier",
+    "sub": "Jahre · im Code aus den Daten der Quellen berechnet",
+    "rows": [
+     "Mit den Knochen, 1912 bis 1944",
+     "Nur auf Papier, 1944 bis 2014",
+     "Mit dem neuen Skelett, 2014 bis heute"
+    ],
+    "read": "So liest du es: Die Knochen existierten {alive} Jahre. Die Lücke danach ist mehr als doppelt so lang.",
+    "note": "Die Zeitleiste im Video ist maßstabsgetreu, von 1912 bis 2026 [OBSERVED]."
+   },
+   "m_h2": "Worüber man <em>noch</em> streitet",
+   "m_p": [
+    "Im Jahr 2020 zeigt sich der Schwanz hoch und flach, wie eine Flosse [OBSERVED]. Ein Team deutet ihn als Schwimmer, der Fische unter Wasser jagte [HYPOTHESIS].",
+    "Ein anderes Team sieht einen Watvogel-Jäger, der im Flachwasser großen Fischen auflauerte [HYPOTHESIS]. Wir ergreifen keine Partei: Beide Ideen sind offen.",
+    "Die Geschichte vom Direktor, der die Fossilien nicht verlegen wollte, stammt aus einem Geschichtsbuch, nicht aus einem Fachartikel."
+   ],
+   "v_h2": "Gefunden, benannt, <em>verloren</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Der erste Spinosaurus kam 1912 aus der Wüste, bekam 1915 seinen Namen und verbrannte 1944.",
+    "<b>Was es bedeutet:</b> {gap} Jahre lang lebte die Art auf Zeichnungen und zwei Fotos. Heute spricht ein neues Skelett für sie, und Forscher streiten noch, wie sie jagte."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Knochen 1912 in der Oase Bahariya, Ägypten, von Richard Markgraf für Ernst Stromer ausgegraben.",
+    "C2": "Stromer beschreibt und benennt Spinosaurus aegyptiacus im Jahr 1915.",
+    "C3": "Der höchste Dornfortsatz ist etwa so hoch wie ein Mensch (Sekundärquellen).",
+    "C4": "Das Originalskelett wird bei einem britischen Angriff auf München zerstört, Nacht vom 24. auf den 25. April 1944.",
+    "C4b": "Der RAF-Angriff vom April 1944 auf das Münchner Museum.",
+    "C5": "Stromer bittet den Direktor, die Sammlung zu verlegen, und er lehnt ab (Geschichtsbuch).",
+    "C6": "Zwei Fotos des Originals im Jahr 2000 in Münchner Archiven gefunden, veröffentlicht 2006.",
+    "C8": "2014: Ein neues Skelett aus Marokko wird zum Referenzexemplar.",
+    "C9": "2020: Der Schwanz, hoch und flossenförmig.",
+    "C10": "Hypothese: ein Schwimmer, der Beute unter Wasser jagte.",
+    "C11": "Hypothese: ein Jäger im Flachwasser, der großen Fischen auflauerte.",
+    "BG": "Die Münchner Verluste von 1944 und Stromers Material aus Bahariya.",
+    "T1": "Unsere Zeitleiste: maßstabsgetreu von 1912 bis 2026, Jahre aus den Quellen oben."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si encontraras el primer Spinosaurus?",
+   "title_html": "¿Y si encontraras el primer <em>Spinosaurus</em>?",
+   "seo_title": "¿Y si encontraras el primer Spinosaurus? | Caso 072 | Pandas Lab",
+   "description": "Egipto, un depredador gigante salido del desierto, un museo en Múnich y una noche de bombas. La historia del primer Spinosaurus año a año, con las pruebas y todas las fuentes.",
+   "lede": "Sacas un gigante del desierto egipcio y le pones nombre. Luego una guerra te lo quita, y durante décadas solo existe en papel.",
+   "q_h2": "Un gigante del <em>desierto</em>",
+   "q_p": [
+    "En 1912 salen de la arena del oasis de Bahariya, en Egipto, unos huesos enormes [OBSERVED]. Algunas espinas son casi tan altas como una persona [ESTIMATE].",
+    "Aquí tú eres el científico que le pone nombre [SCENARIO]. Seguimos los huesos año a año, del desierto a hoy."
+   ],
+   "q_note": "¿y qué fue de ellos? →",
+   "e_h2": "Cinco <em>fechas</em>",
+   "ex": [
+    {
+     "big": "1915",
+     "text": "Ernst Stromer describe el animal y lo llama Spinosaurus aegyptiacus [OBSERVED].",
+     "alt": "Científico de fieltro desenterrando enormes huesos con espinas de la arena"
+    },
+    {
+     "big": "1944",
+     "text": "En la noche del 24 al 25 de abril de 1944 un ataque británico alcanza la colección de Múnich. El esqueleto original queda destruido [OBSERVED].",
+     "alt": "Museo de Múnich de fieltro iluminado por el fuego durante un bombardeo nocturno"
+    },
+    {
+     "big": "{photos} <small>fotos</small>",
+     "text": "Lo que sobrevive: dibujos, notas y dos fotografías de los huesos, halladas en los archivos de Múnich en 2000 [OBSERVED].",
+     "alt": "Cajón de archivo de fieltro con dos fotos antiguas del fósil"
+    },
+    {
+     "big": "2014",
+     "text": "Un nuevo esqueleto de Marruecos se convierte en el nuevo ejemplar de referencia de la especie [OBSERVED].",
+     "alt": "Paleontólogos de fieltro descubriendo un nuevo esqueleto en el desierto de Marruecos"
+    }
+   ],
+   "chart_e": {
+    "title": "Los años en papel",
+    "sub": "años · calculados en código a partir de las fechas de las fuentes",
+    "rows": [
+     "Con los huesos, de 1912 a 1944",
+     "Solo en papel, de 1944 a 2014",
+     "Con el nuevo esqueleto, de 2014 a hoy"
+    ],
+    "read": "Cómo leerlo: los huesos existieron {alive} años. El vacío posterior es más del doble de largo.",
+    "note": "La línea del tiempo del vídeo está a escala, de 1912 a 2026 [OBSERVED]."
+   },
+   "m_h2": "Lo que <em>aún</em> se discute",
+   "m_p": [
+    "En 2020 la cola resulta alta y plana, como una aleta [OBSERVED]. Un equipo la interpreta como la de un nadador que perseguía peces bajo el agua [HYPOTHESIS].",
+    "Otro equipo ve un animal que vadeaba aguas poco profundas y emboscaba peces grandes [HYPOTHESIS]. No tomamos partido: las dos ideas siguen abiertas.",
+    "La historia del director que se negó a mover los fósiles viene de un libro de historia, no de un artículo científico."
+   ],
+   "v_h2": "Hallado, bautizado, <em>perdido</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el primer Spinosaurus salió del desierto en 1912, recibió su nombre en 1915 y ardió en 1944.",
+    "<b>Lo que significa:</b> durante {gap} años la especie vivió en dibujos y dos fotografías. Hoy habla por ella un nuevo esqueleto, y los científicos aún discuten cómo cazaba."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Huesos excavados en 1912 en el oasis de Bahariya, Egipto, por Richard Markgraf para Ernst Stromer.",
+    "C2": "Stromer describe y bautiza Spinosaurus aegyptiacus en 1915.",
+    "C3": "La espina más alta mide más o menos lo que una persona (fuentes secundarias).",
+    "C4": "El esqueleto original queda destruido en un ataque británico sobre Múnich, noche del 24 al 25 de abril de 1944.",
+    "C4b": "El ataque de la RAF de abril de 1944 sobre el museo de Múnich.",
+    "C5": "Stromer pide al director que traslade la colección, y él se niega (libro de historia).",
+    "C6": "Dos fotografías del original halladas en 2000 en los archivos de Múnich, publicadas en 2006.",
+    "C8": "2014: un nuevo esqueleto de Marruecos se convierte en el ejemplar de referencia.",
+    "C9": "2020: la cola, alta y con forma de aleta.",
+    "C10": "Hipótesis: un nadador que perseguía presas bajo el agua.",
+    "C11": "Hipótesis: un animal de aguas someras que emboscaba peces grandes.",
+    "BG": "Las pérdidas de Múnich de 1944 y el material de Stromer de Bahariya.",
+    "T1": "Nuestra línea del tiempo: a escala de 1912 a 2026, años de las fuentes de arriba."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu trouvais le premier Spinosaure ?",
+   "title_html": "Et si tu trouvais le premier <em>Spinosaure</em> ?",
+   "seo_title": "Et si tu trouvais le premier Spinosaure ? | Cas 072 | Pandas Lab",
+   "description": "L'Égypte, un prédateur géant sorti du désert, un musée à Munich et une nuit de bombes. L'histoire du premier Spinosaure année après année, avec les preuves et toutes les sources.",
+   "lede": "Tu sors un géant du désert égyptien et tu lui donnes un nom. Puis une guerre te le prend, et pendant des décennies il n'existe que sur le papier.",
+   "q_h2": "Un géant du <em>désert</em>",
+   "q_p": [
+    "En 1912, d'énormes os sortent du sable de l'oasis de Bahariya, en Égypte [OBSERVED]. Certaines épines sont presque aussi hautes qu'une personne [ESTIMATE].",
+    "Ici, c'est toi le scientifique qui lui donne son nom [SCENARIO]. Nous avons suivi les os année après année, du désert à aujourd'hui."
+   ],
+   "q_note": "et que sont-ils devenus ? →",
+   "e_h2": "Cinq <em>dates</em>",
+   "ex": [
+    {
+     "big": "1915",
+     "text": "Ernst Stromer décrit l'animal et le nomme Spinosaurus aegyptiacus [OBSERVED].",
+     "alt": "Scientifique en feutre dégageant d'énormes os à épines du sable"
+    },
+    {
+     "big": "1944",
+     "text": "Dans la nuit du 24 au 25 avril 1944, un raid britannique frappe la collection de Munich. Le squelette original est détruit [OBSERVED].",
+     "alt": "Musée de Munich en feutre éclairé par le feu pendant un bombardement nocturne"
+    },
+    {
+     "big": "{photos} <small>photos</small>",
+     "text": "Ce qui survit : des dessins, des notes et deux photographies des os, retrouvées dans les archives de Munich en 2000 [OBSERVED].",
+     "alt": "Tiroir d'archives en feutre avec deux vieilles photos du fossile"
+    },
+    {
+     "big": "2014",
+     "text": "Un nouveau squelette venu du Maroc devient le nouveau spécimen de référence de l'espèce [OBSERVED].",
+     "alt": "Paléontologues en feutre dégageant un nouveau squelette dans le désert marocain"
+    }
+   ],
+   "chart_e": {
+    "title": "Les années sur papier",
+    "sub": "années · calculées dans le code à partir des dates des sources",
+    "rows": [
+     "Avec les os, de 1912 à 1944",
+     "Seulement sur papier, de 1944 à 2014",
+     "Avec le nouveau squelette, de 2014 à aujourd'hui"
+    ],
+    "read": "Comment le lire : les os ont existé {alive} ans. Le vide qui suit est plus de deux fois plus long.",
+    "note": "La frise du vidéo est à l'échelle, de 1912 à 2026 [OBSERVED]."
+   },
+   "m_h2": "Ce dont on débat <em>encore</em>",
+   "m_p": [
+    "En 2020, la queue se révèle haute et plate, comme une nageoire [OBSERVED]. Une équipe y voit un nageur qui chassait les poissons sous l'eau [HYPOTHESIS].",
+    "Une autre équipe y voit un animal qui se tenait en eau peu profonde et tendait des embuscades aux gros poissons [HYPOTHESIS]. Nous ne tranchons pas : les deux idées restent ouvertes.",
+    "L'histoire du directeur qui refusa de déplacer les fossiles vient d'un livre d'histoire, pas d'un article scientifique."
+   ],
+   "v_h2": "Trouvé, baptisé, <em>perdu</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> le premier Spinosaure est sorti du désert en 1912, a reçu son nom en 1915 et a brûlé en 1944.",
+    "<b>Ce que cela signifie :</b> pendant {gap} ans, l'espèce a vécu sur des dessins et deux photos. Aujourd'hui un nouveau squelette parle pour elle, et les scientifiques débattent encore de sa façon de chasser."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Os mis au jour en 1912 dans l'oasis de Bahariya, en Égypte, par Richard Markgraf pour Ernst Stromer.",
+    "C2": "Stromer décrit et nomme Spinosaurus aegyptiacus en 1915.",
+    "C3": "L'épine la plus haute est à peu près aussi haute qu'une personne (sources secondaires).",
+    "C4": "Le squelette original est détruit lors d'un raid britannique sur Munich, nuit du 24 au 25 avril 1944.",
+    "C4b": "Le raid de la RAF d'avril 1944 sur le musée de Munich.",
+    "C5": "Stromer demande au directeur de déplacer la collection, et il refuse (livre d'histoire).",
+    "C6": "Deux photographies de l'original retrouvées en 2000 dans les archives de Munich, publiées en 2006.",
+    "C8": "2014 : un nouveau squelette du Maroc devient le spécimen de référence.",
+    "C9": "2020 : la queue, haute et en forme de nageoire.",
+    "C10": "Hypothèse : un nageur qui chassait ses proies sous l'eau.",
+    "C11": "Hypothèse : un animal d'eau peu profonde qui guettait les gros poissons.",
+    "BG": "Les pertes de Munich en 1944 et le matériel de Stromer venu de Bahariya.",
+    "T1": "Notre frise : à l'échelle de 1912 à 2026, années tirées des sources ci-dessus."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}

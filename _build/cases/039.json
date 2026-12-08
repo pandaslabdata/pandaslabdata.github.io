@@ -1,0 +1,490 @@
+{
+ "_comment": [
+  "Site page of Case 039. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case039.json and SCRIPT_EN.md."
+ ],
+ "case": "039",
+ "engine_case": "Motore Vox/cases/case039.json",
+ "world": "space",
+ "status": "UNSOLVED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_039/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_rooftop.jpg",
+  "src_dir": "../Motore Vox/assets/case_039",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 039 - WHAT IF YOU SAW THE STAR OF BETHLEHEM/039_COVER_v4.png",
+   "p_rooftop.jpg": "raw/039_A_ROOFTOP.png",
+   "p_babylon.jpg": "raw/039_C_BABYLON.png",
+   "p_twolights.jpg": "raw/039_E1_TWO_LIGHTS.png",
+   "p_china.jpg": "raw/039_D_CHINA.png",
+   "p_legend.jpg": "raw/039_F_LEGEND.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "073",
+  "070"
+ ],
+ "numbers": {
+  "sep7": {
+   "v": 58,
+   "d": 0,
+   "u": "′"
+  },
+  "sep7b": {
+   "v": 63,
+   "d": 0,
+   "u": "′"
+  },
+  "sep2": {
+   "v": 0.6,
+   "d": 1,
+   "u": "′"
+  },
+  "days": {
+   "v": 70,
+   "d": 0
+  },
+  "three": {
+   "v": 3,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_babylon.jpg"
+  },
+  {
+   "claim": "C3",
+   "img": "p_twolights.jpg"
+  },
+  {
+   "claim": "C4",
+   "img": "p_china.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_legend.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C3",
+    "C5",
+    "C3b"
+   ],
+   "axis_max": 60,
+   "axis": [
+    0,
+    15,
+    30,
+    45,
+    60
+   ],
+   "axis_u": "′",
+   "rows": [
+    {
+     "val": "sep7",
+     "width": 58,
+     "color": "gold"
+    },
+    {
+     "val": "sep2",
+     "width": 0.6,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C7",
+  "C8",
+  "C8b",
+  "C3b"
+ ],
+ "source_names": {
+  "C1": "Gospel of Matthew 2:1-12 (NRSVUE)",
+  "C2": "Rob van Gent · Stella Magorum, the birth of Jesus",
+  "C3": "P. C. van der Kruit · The Star of Bethlehem",
+  "C4": "Humphreys 1992 · Tyndale Bulletin",
+  "C5": "P. C. van der Kruit · The Star of Bethlehem",
+  "C7": "P. C. van der Kruit · The Star of Bethlehem",
+  "C8": "Astronomy Magazine · The Star of Bethlehem",
+  "C8b": "Royal Museums Greenwich · What was the Christmas star?",
+  "C3b": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C3": "full",
+  "C4": "full",
+  "C5": "full",
+  "C7": "full",
+  "C8": "full",
+  "C8b": "full",
+  "C3b": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you saw the Star of Bethlehem?",
+   "title_html": "What if you saw the <em>Star of Bethlehem</em>?",
+   "seo_title": "What If You Saw the Star of Bethlehem? | Case 039 | Pandas Lab",
+   "description": "One text, one clue and three suspects in the sky between 7 and 2 BC. We recomputed the planets to see which one fits. The evidence and every source.",
+   "lede": "You go back two thousand years with your phone and a single clue. Three lights in the sky could be the star. None of them fits perfectly.",
+   "q_h2": "One <em>clue</em>, three suspects",
+   "q_p": [
+    "Only one text describes the star: the Gospel of Matthew, chapter 2. Wise men from the east saw it at its rising [OBSERVED].",
+    "King Herod is still alive in the story, and he probably died around 4 BC [ESTIMATE]. So you search the sky from 7 to 2 BC [SCENARIO]."
+   ],
+   "q_note": "so which light was it? →",
+   "e_h2": "Four <em>clues</em>",
+   "ex": [
+    {
+     "big": "Matthew 2",
+     "text": "The only account. The Greek words mean in the east, or at its rising [OBSERVED].",
+     "alt": "Felt Babylonian astronomer studying the night sky with a clay tablet"
+    },
+    {
+     "big": "{sep7}",
+     "text": "Suspect one, 7 BC: Jupiter and Saturn meet {three} times in Pisces, but never closer than about one degree. Two lights, never one [OBSERVED].",
+     "alt": "Two bright felt points of light low over a desert at dusk"
+    },
+    {
+     "big": "{days} <small>days</small>",
+     "text": "Suspect two, 5 BC: Chinese astronomers record a broom star for more than {days} days. A comet or a new star, still debated [OBSERVED].",
+     "alt": "Felt Chinese astronomer pointing at a comet over a watchtower"
+    },
+    {
+     "big": "Stop",
+     "text": "No star can stop over a house: the whole sky turns. Only a planet seems to stand still, like Jupiter on December 28, 2 BC [OBSERVED].",
+     "alt": "Felt star with a beam of light shining down on a stone house in Bethlehem"
+    }
+   ],
+   "chart_e": {
+    "title": "Two lights or one?",
+    "sub": "closest distance between the planets, in arcminutes · computed with JPL ephemerides",
+    "rows": [
+     "Jupiter and Saturn, 7 BC",
+     "Venus and Jupiter, June 17, 2 BC"
+    ],
+    "read": "How to read it: in 7 BC the two planets always stay about a degree apart. In 2 BC they almost touch, at {sep2} [OBSERVED].",
+    "note": "Our chart is computed with Skyfield and the JPL ephemerides, in the Julian calendar [OBSERVED]."
+   },
+   "m_h2": "Why the case stays <em>open</em>",
+   "m_p": [
+    "Suspect three, June 2 BC, is the most spectacular: Venus and Jupiter merge into one blazing light [OBSERVED]. But by then Herod may already be dead [ESTIMATE].",
+    "Kepler linked the star to the meeting of Jupiter and Saturn [HYPOTHESIS]. The broom star of 5 BC could be a comet or a nova [HYPOTHESIS].",
+    "Astronomers do not agree, and some scholars read the star as theology rather than astronomy [OBSERVED]."
+   ],
+   "v_h2": "Three suspects, <em>no</em> confession.",
+   "v_p": [
+    "<b>What we know:</b> the sky between 7 and 2 BC really offered a double planet, a broom star and a near-perfect merging of Venus and Jupiter.",
+    "<b>What it means:</b> each suspect fits part of the clue, none fits all of it. The case stays unsolved."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Matthew 2 is the only account; the Greek means in the east, or at its rising.",
+    "C2": "Herod died around 4 BC, after a lunar eclipse; a minority argues for 1 BC.",
+    "C3": "7 BC: {three} meetings of Jupiter and Saturn in Pisces, from {sep7} to {sep7b} apart (computed).",
+    "C4": "5 BC: a broom star in the Han annals for more than {days} days; comet or nova is debated.",
+    "C5": "June 17, 2 BC: Venus and Jupiter {sep2} apart (computed).",
+    "C7": "The sky turns; a planet only seems to stop: Jupiter, December 28, 2 BC (computed).",
+    "C8": "No consensus among astronomers; some scholars read the star as theology.",
+    "C8b": "Royal Museums Greenwich on the Christmas star.",
+    "C3b": "Our chart: separations computed with Skyfield and the JPL ephemerides, Julian calendar."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se vedessi la stella di Betlemme?",
+   "title_html": "E se vedessi la <em>stella di Betlemme</em>?",
+   "seo_title": "E se vedessi la stella di Betlemme? | Caso 039 | Pandas Lab",
+   "description": "Un solo testo, un indizio e tre sospettati nel cielo tra il 7 e il 2 a.C. Abbiamo ricalcolato i pianeti per vedere quale torna. Le prove e tutte le fonti.",
+   "lede": "Torni indietro di duemila anni con il telefono e un solo indizio. Tre luci nel cielo potrebbero essere la stella. Nessuna torna del tutto.",
+   "q_h2": "Un <em>indizio</em>, tre sospettati",
+   "q_p": [
+    "Un solo testo descrive la stella: il Vangelo di Matteo, capitolo 2. I magi d'oriente la videro al suo sorgere [OBSERVED].",
+    "Nel racconto re Erode è ancora vivo, e probabilmente morì intorno al 4 a.C. [ESTIMATE]. Così cerchi nel cielo dal 7 al 2 a.C. [SCENARIO]."
+   ],
+   "q_note": "e quale luce era? →",
+   "e_h2": "Quattro <em>indizi</em>",
+   "ex": [
+    {
+     "big": "Matteo 2",
+     "text": "L'unico racconto. Le parole greche vogliono dire a oriente, oppure al suo sorgere [OBSERVED].",
+     "alt": "Astronomo babilonese in feltro che studia il cielo notturno con una tavoletta"
+    },
+    {
+     "big": "{sep7}",
+     "text": "Sospettato uno, 7 a.C.: Giove e Saturno si incontrano {three} volte nei Pesci, ma mai più vicini di circa un grado. Due luci, mai una [OBSERVED].",
+     "alt": "Due punti di luce in feltro bassi sul deserto al tramonto"
+    },
+    {
+     "big": "{days} <small>giorni</small>",
+     "text": "Sospettato due, 5 a.C.: gli astronomi cinesi registrano una stella scopa per più di {days} giorni. Cometa o stella nuova, si discute ancora [OBSERVED].",
+     "alt": "Astronomo cinese in feltro che indica una cometa sopra una torre"
+    },
+    {
+     "big": "Ferma",
+     "text": "Nessuna stella può fermarsi sopra una casa: tutto il cielo gira. Solo un pianeta sembra fermarsi, come Giove il 28 dicembre del 2 a.C. [OBSERVED].",
+     "alt": "Stella in feltro con un raggio di luce su una casa di pietra a Betlemme"
+    }
+   ],
+   "chart_e": {
+    "title": "Due luci o una?",
+    "sub": "distanza minima tra i pianeti, in primi d'arco · calcolata con le effemeridi JPL",
+    "rows": [
+     "Giove e Saturno, 7 a.C.",
+     "Venere e Giove, 17 giugno del 2 a.C."
+    ],
+    "read": "Come si legge: nel 7 a.C. i due pianeti restano sempre a circa un grado. Nel 2 a.C. quasi si toccano, a {sep2} [OBSERVED].",
+    "note": "Il nostro grafico è calcolato con Skyfield e le effemeridi JPL, nel calendario giuliano [OBSERVED]."
+   },
+   "m_h2": "Perché il caso resta <em>aperto</em>",
+   "m_p": [
+    "Il sospettato tre, giugno del 2 a.C., è il più spettacolare: Venere e Giove si fondono in un'unica luce accecante [OBSERVED]. Ma a quel punto Erode potrebbe essere già morto [ESTIMATE].",
+    "Keplero collegò la stella all'incontro di Giove e Saturno [HYPOTHESIS]. La stella scopa del 5 a.C. potrebbe essere una cometa o una nova [HYPOTHESIS].",
+    "Gli astronomi non sono d'accordo, e alcuni studiosi leggono la stella come teologia più che astronomia [OBSERVED]."
+   ],
+   "v_h2": "Tre sospettati, <em>nessuna</em> confessione.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> il cielo tra il 7 e il 2 a.C. offrì davvero un pianeta doppio, una stella scopa e una fusione quasi perfetta di Venere e Giove.",
+    "<b>Cosa significa:</b> ogni sospettato spiega una parte dell'indizio, nessuno lo spiega tutto. Il caso resta irrisolto."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Matteo 2 è l'unico racconto; il greco vuol dire a oriente, oppure al suo sorgere.",
+    "C2": "Erode morì intorno al 4 a.C., dopo un'eclissi di Luna; una minoranza propone l'1 a.C.",
+    "C3": "7 a.C.: {three} incontri di Giove e Saturno nei Pesci, da {sep7} a {sep7b} di distanza (calcolato).",
+    "C4": "5 a.C.: una stella scopa negli annali Han per più di {days} giorni; cometa o nova, si discute.",
+    "C5": "17 giugno del 2 a.C.: Venere e Giove a {sep2} (calcolato).",
+    "C7": "Il cielo gira; solo un pianeta sembra fermarsi: Giove, 28 dicembre del 2 a.C. (calcolato).",
+    "C8": "Nessun consenso tra gli astronomi; alcuni studiosi leggono la stella come teologia.",
+    "C8b": "Royal Museums Greenwich sulla stella di Natale.",
+    "C3b": "Il nostro grafico: distanze calcolate con Skyfield e le effemeridi JPL, calendario giuliano."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du den Stern von Bethlehem sähest?",
+   "title_html": "Was wäre, wenn du den <em>Stern von Bethlehem</em> sähest?",
+   "seo_title": "Was wäre, wenn du den Stern von Bethlehem sähest? | Fall 039 | Pandas Lab",
+   "description": "Ein einziger Text, ein Hinweis und drei Verdächtige am Himmel zwischen 7 und 2 v. Chr. Wir haben die Planeten nachgerechnet. Die Beweise und alle Quellen.",
+   "lede": "Du reist mit deinem Handy und einem einzigen Hinweis zweitausend Jahre zurück. Drei Lichter am Himmel könnten der Stern sein. Keines passt ganz.",
+   "q_h2": "Ein <em>Hinweis</em>, drei Verdächtige",
+   "q_p": [
+    "Nur ein Text beschreibt den Stern: das Matthäusevangelium, Kapitel 2. Weise aus dem Osten sahen ihn bei seinem Aufgang [OBSERVED].",
+    "König Herodes lebt in der Erzählung noch, und er starb wohl um 4 v. Chr. [ESTIMATE]. Also suchst du den Himmel von 7 bis 2 v. Chr. ab [SCENARIO]."
+   ],
+   "q_note": "und welches Licht war es? →",
+   "e_h2": "Vier <em>Hinweise</em>",
+   "ex": [
+    {
+     "big": "Matthäus 2",
+     "text": "Der einzige Bericht. Die griechischen Worte bedeuten im Osten oder bei seinem Aufgang [OBSERVED].",
+     "alt": "Babylonischer Astronom aus Filz studiert den Nachthimmel mit einer Tontafel"
+    },
+    {
+     "big": "{sep7}",
+     "text": "Verdächtiger eins, 7 v. Chr.: Jupiter und Saturn treffen sich {three}-mal in den Fischen, aber nie näher als etwa ein Grad. Zwei Lichter, nie eines [OBSERVED].",
+     "alt": "Zwei helle Lichtpunkte aus Filz tief über der Wüste in der Dämmerung"
+    },
+    {
+     "big": "{days} <small>Tage</small>",
+     "text": "Verdächtiger zwei, 5 v. Chr.: Chinesische Astronomen verzeichnen einen Besenstern über mehr als {days} Tage. Komet oder neuer Stern, das ist umstritten [OBSERVED].",
+     "alt": "Chinesischer Astronom aus Filz zeigt auf einen Kometen über einem Turm"
+    },
+    {
+     "big": "Stopp",
+     "text": "Kein Stern kann über einem Haus stehen bleiben: Der ganze Himmel dreht sich. Nur ein Planet scheint stillzustehen, wie Jupiter am 28. Dezember 2 v. Chr. [OBSERVED].",
+     "alt": "Stern aus Filz mit einem Lichtstrahl über einem Steinhaus in Bethlehem"
+    }
+   ],
+   "chart_e": {
+    "title": "Zwei Lichter oder eines?",
+    "sub": "geringster Abstand der Planeten, in Bogenminuten · berechnet mit JPL-Ephemeriden",
+    "rows": [
+     "Jupiter und Saturn, 7 v. Chr.",
+     "Venus und Jupiter, 17. Juni 2 v. Chr."
+    ],
+    "read": "So liest du es: 7 v. Chr. bleiben die beiden Planeten immer etwa ein Grad auseinander. 2 v. Chr. berühren sie sich fast, mit {sep2} [OBSERVED].",
+    "note": "Unser Diagramm ist mit Skyfield und den JPL-Ephemeriden berechnet, im julianischen Kalender [OBSERVED]."
+   },
+   "m_h2": "Warum der Fall <em>offen</em> bleibt",
+   "m_p": [
+    "Verdächtiger drei, Juni 2 v. Chr., ist der spektakulärste: Venus und Jupiter verschmelzen zu einem einzigen gleißenden Licht [OBSERVED]. Doch da könnte Herodes schon tot sein [ESTIMATE].",
+    "Kepler verband den Stern mit dem Treffen von Jupiter und Saturn [HYPOTHESIS]. Der Besenstern von 5 v. Chr. könnte ein Komet oder eine Nova sein [HYPOTHESIS].",
+    "Die Astronomen sind sich nicht einig, und manche Gelehrte lesen den Stern eher als Theologie denn als Astronomie [OBSERVED]."
+   ],
+   "v_h2": "Drei Verdächtige, <em>kein</em> Geständnis.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Der Himmel zwischen 7 und 2 v. Chr. bot wirklich einen Doppelplaneten, einen Besenstern und eine fast perfekte Verschmelzung von Venus und Jupiter.",
+    "<b>Was es bedeutet:</b> Jeder Verdächtige passt zu einem Teil des Hinweises, keiner zu allem. Der Fall bleibt ungelöst."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Matthäus 2 ist der einzige Bericht; das Griechische bedeutet im Osten oder bei seinem Aufgang.",
+    "C2": "Herodes starb um 4 v. Chr., nach einer Mondfinsternis; eine Minderheit spricht für 1 v. Chr.",
+    "C3": "7 v. Chr.: {three} Treffen von Jupiter und Saturn in den Fischen, {sep7} bis {sep7b} Abstand (berechnet).",
+    "C4": "5 v. Chr.: ein Besenstern in den Han-Annalen über mehr als {days} Tage; Komet oder Nova ist umstritten.",
+    "C5": "17. Juni 2 v. Chr.: Venus und Jupiter {sep2} voneinander entfernt (berechnet).",
+    "C7": "Der Himmel dreht sich; nur ein Planet scheint stillzustehen: Jupiter, 28. Dezember 2 v. Chr. (berechnet).",
+    "C8": "Kein Konsens unter Astronomen; manche Gelehrte lesen den Stern als Theologie.",
+    "C8b": "Royal Museums Greenwich über den Weihnachtsstern.",
+    "C3b": "Unser Diagramm: Abstände berechnet mit Skyfield und den JPL-Ephemeriden, julianischer Kalender."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si vieras la estrella de Belén?",
+   "title_html": "¿Y si vieras la <em>estrella de Belén</em>?",
+   "seo_title": "¿Y si vieras la estrella de Belén? | Caso 039 | Pandas Lab",
+   "description": "Un solo texto, una pista y tres sospechosos en el cielo entre el 7 y el 2 a. C. Recalculamos los planetas para ver cuál encaja. Las pruebas y todas las fuentes.",
+   "lede": "Viajas dos mil años atrás con tu móvil y una sola pista. Tres luces en el cielo podrían ser la estrella. Ninguna encaja del todo.",
+   "q_h2": "Una <em>pista</em>, tres sospechosos",
+   "q_p": [
+    "Un solo texto describe la estrella: el Evangelio de Mateo, capítulo 2. Unos magos de oriente la vieron en su orto [OBSERVED].",
+    "En el relato el rey Herodes sigue vivo, y probablemente murió hacia el 4 a. C. [ESTIMATE]. Así que buscas en el cielo del 7 al 2 a. C. [SCENARIO]."
+   ],
+   "q_note": "¿y qué luz era? →",
+   "e_h2": "Cuatro <em>pistas</em>",
+   "ex": [
+    {
+     "big": "Mateo 2",
+     "text": "El único relato. Las palabras griegas significan en oriente, o en su orto [OBSERVED].",
+     "alt": "Astrónomo babilonio de fieltro estudiando el cielo nocturno con una tablilla"
+    },
+    {
+     "big": "{sep7}",
+     "text": "Sospechoso uno, 7 a. C.: Júpiter y Saturno se encuentran {three} veces en Piscis, pero nunca a menos de un grado. Dos luces, nunca una [OBSERVED].",
+     "alt": "Dos puntos de luz de fieltro bajos sobre el desierto al atardecer"
+    },
+    {
+     "big": "{days} <small>días</small>",
+     "text": "Sospechoso dos, 5 a. C.: astrónomos chinos registran una estrella escoba durante más de {days} días. Cometa o estrella nueva, aún se discute [OBSERVED].",
+     "alt": "Astrónomo chino de fieltro señalando un cometa sobre una torre"
+    },
+    {
+     "big": "Alto",
+     "text": "Ninguna estrella puede detenerse sobre una casa: todo el cielo gira. Solo un planeta parece pararse, como Júpiter el 28 de diciembre del 2 a. C. [OBSERVED].",
+     "alt": "Estrella de fieltro con un haz de luz sobre una casa de piedra en Belén"
+    }
+   ],
+   "chart_e": {
+    "title": "¿Dos luces o una?",
+    "sub": "distancia mínima entre los planetas, en minutos de arco · calculada con efemérides del JPL",
+    "rows": [
+     "Júpiter y Saturno, 7 a. C.",
+     "Venus y Júpiter, 17 de junio del 2 a. C."
+    ],
+    "read": "Cómo leerlo: en el 7 a. C. los dos planetas siempre quedan a un grado. En el 2 a. C. casi se tocan, a {sep2} [OBSERVED].",
+    "note": "Nuestro gráfico se calcula con Skyfield y las efemérides del JPL, en el calendario juliano [OBSERVED]."
+   },
+   "m_h2": "Por qué el caso sigue <em>abierto</em>",
+   "m_p": [
+    "El sospechoso tres, junio del 2 a. C., es el más espectacular: Venus y Júpiter se funden en una sola luz deslumbrante [OBSERVED]. Pero para entonces Herodes quizá ya había muerto [ESTIMATE].",
+    "Kepler relacionó la estrella con el encuentro de Júpiter y Saturno [HYPOTHESIS]. La estrella escoba del 5 a. C. podría ser un cometa o una nova [HYPOTHESIS].",
+    "Los astrónomos no se ponen de acuerdo, y algunos estudiosos leen la estrella como teología más que como astronomía [OBSERVED]."
+   ],
+   "v_h2": "Tres sospechosos, <em>ninguna</em> confesión.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el cielo entre el 7 y el 2 a. C. ofreció de verdad un planeta doble, una estrella escoba y una fusión casi perfecta de Venus y Júpiter.",
+    "<b>Lo que significa:</b> cada sospechoso encaja con parte de la pista, ninguno con toda. El caso sigue sin resolver."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Mateo 2 es el único relato; el griego significa en oriente, o en su orto.",
+    "C2": "Herodes murió hacia el 4 a. C., tras un eclipse de Luna; una minoría propone el 1 a. C.",
+    "C3": "7 a. C.: {three} encuentros de Júpiter y Saturno en Piscis, de {sep7} a {sep7b} de separación (calculado).",
+    "C4": "5 a. C.: una estrella escoba en los anales Han durante más de {days} días; cometa o nova, se discute.",
+    "C5": "17 de junio del 2 a. C.: Venus y Júpiter a {sep2} (calculado).",
+    "C7": "El cielo gira; solo un planeta parece detenerse: Júpiter, 28 de diciembre del 2 a. C. (calculado).",
+    "C8": "No hay consenso entre astrónomos; algunos estudiosos leen la estrella como teología.",
+    "C8b": "Royal Museums Greenwich sobre la estrella de Navidad.",
+    "C3b": "Nuestro gráfico: separaciones calculadas con Skyfield y las efemérides del JPL, calendario juliano."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu voyais l'étoile de Bethléem ?",
+   "title_html": "Et si tu voyais l'<em>étoile de Bethléem</em> ?",
+   "seo_title": "Et si tu voyais l'étoile de Bethléem ? | Cas 039 | Pandas Lab",
+   "description": "Un seul texte, un indice et trois suspects dans le ciel entre 7 et 2 av. J.-C. Nous avons recalculé les planètes pour voir laquelle colle. Les preuves et toutes les sources.",
+   "lede": "Tu remontes deux mille ans avec ton téléphone et un seul indice. Trois lumières dans le ciel pourraient être l'étoile. Aucune ne colle parfaitement.",
+   "q_h2": "Un <em>indice</em>, trois suspects",
+   "q_p": [
+    "Un seul texte décrit l'étoile : l'Évangile de Matthieu, chapitre 2. Des mages venus d'orient l'ont vue à son lever [OBSERVED].",
+    "Dans le récit, le roi Hérode est encore en vie, et il est sans doute mort vers 4 av. J.-C. [ESTIMATE]. Tu fouilles donc le ciel de 7 à 2 av. J.-C. [SCENARIO]."
+   ],
+   "q_note": "et c'était quelle lumière ? →",
+   "e_h2": "Quatre <em>indices</em>",
+   "ex": [
+    {
+     "big": "Matthieu 2",
+     "text": "Le seul récit. Les mots grecs veulent dire en orient, ou à son lever [OBSERVED].",
+     "alt": "Astronome babylonien en feutre étudiant le ciel nocturne avec une tablette"
+    },
+    {
+     "big": "{sep7}",
+     "text": "Suspect numéro un, 7 av. J.-C. : Jupiter et Saturne se rencontrent {three} fois dans les Poissons, mais jamais à moins d'environ un degré. Deux lumières, jamais une [OBSERVED].",
+     "alt": "Deux points lumineux en feutre bas au-dessus du désert au crépuscule"
+    },
+    {
+     "big": "{days} <small>jours</small>",
+     "text": "Suspect numéro deux, 5 av. J.-C. : des astronomes chinois notent une étoile balai pendant plus de {days} jours. Comète ou étoile nouvelle, on en débat encore [OBSERVED].",
+     "alt": "Astronome chinois en feutre montrant une comète au-dessus d'une tour"
+    },
+    {
+     "big": "Stop",
+     "text": "Aucune étoile ne peut s'arrêter au-dessus d'une maison : tout le ciel tourne. Seule une planète semble s'arrêter, comme Jupiter le 28 décembre 2 av. J.-C. [OBSERVED].",
+     "alt": "Étoile en feutre avec un rayon de lumière sur une maison de pierre à Bethléem"
+    }
+   ],
+   "chart_e": {
+    "title": "Deux lumières ou une ?",
+    "sub": "distance minimale entre les planètes, en minutes d'arc · calculée avec les éphémérides du JPL",
+    "rows": [
+     "Jupiter et Saturne, 7 av. J.-C.",
+     "Vénus et Jupiter, 17 juin 2 av. J.-C."
+    ],
+    "read": "Comment le lire : en 7 av. J.-C., les deux planètes restent toujours à environ un degré. En 2 av. J.-C., elles se touchent presque, à {sep2} [OBSERVED].",
+    "note": "Notre graphique est calculé avec Skyfield et les éphémérides du JPL, dans le calendrier julien [OBSERVED]."
+   },
+   "m_h2": "Pourquoi l'affaire reste <em>ouverte</em>",
+   "m_p": [
+    "Le suspect numéro trois, juin 2 av. J.-C., est le plus spectaculaire : Vénus et Jupiter fusionnent en une seule lumière éclatante [OBSERVED]. Mais Hérode est peut-être déjà mort [ESTIMATE].",
+    "Kepler reliait l'étoile à la rencontre de Jupiter et Saturne [HYPOTHESIS]. L'étoile balai de 5 av. J.-C. pourrait être une comète ou une nova [HYPOTHESIS].",
+    "Les astronomes ne sont pas d'accord, et certains chercheurs lisent l'étoile comme de la théologie plutôt que de l'astronomie [OBSERVED]."
+   ],
+   "v_h2": "Trois suspects, <em>aucun</em> aveu.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> le ciel entre 7 et 2 av. J.-C. a vraiment offert une planète double, une étoile balai et une fusion presque parfaite de Vénus et Jupiter.",
+    "<b>Ce que cela signifie :</b> chaque suspect colle à une partie de l'indice, aucun à tout l'indice. L'affaire reste non résolue."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Matthieu 2 est le seul récit ; le grec veut dire en orient, ou à son lever.",
+    "C2": "Hérode est mort vers 4 av. J.-C., après une éclipse de Lune ; une minorité propose 1 av. J.-C.",
+    "C3": "7 av. J.-C. : {three} rencontres de Jupiter et Saturne dans les Poissons, de {sep7} à {sep7b} d'écart (calculé).",
+    "C4": "5 av. J.-C. : une étoile balai dans les annales Han pendant plus de {days} jours ; comète ou nova, on en débat.",
+    "C5": "17 juin 2 av. J.-C. : Vénus et Jupiter à {sep2} (calculé).",
+    "C7": "Le ciel tourne ; seule une planète semble s'arrêter : Jupiter, 28 décembre 2 av. J.-C. (calculé).",
+    "C8": "Pas de consensus chez les astronomes ; certains chercheurs lisent l'étoile comme de la théologie.",
+    "C8b": "Royal Museums Greenwich sur l'étoile de Noël.",
+    "C3b": "Notre graphique : écarts calculés avec Skyfield et les éphémérides du JPL, calendrier julien."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}
