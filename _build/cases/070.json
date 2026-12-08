@@ -15,7 +15,7 @@
   "poster": "p_dome.jpg",
   "src_dir": "../Motore Vox/assets/case_070",
   "copy": {
-   "cover.jpg": "raw/070_16_COPERTINA.png",
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 070 - WHAT IF YOU WERE BORN ON MARS/070_COVER_v3.png",
    "p_dome.jpg": "raw/070_11_CUPOLA.png",
    "p_jump.jpg": "raw/070_18_SALTO.png",
    "p_glass.jpg": "raw/070_17_BICCHIERE.png",

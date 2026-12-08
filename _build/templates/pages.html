@@ -36,6 +36,8 @@
       <span class="stamp anim">{{ p.stamp }}</span>
     </article>{% endfor %}
   </div>
+  <h2 class="slab sub-h">{{ ab.trailer_t }}</h2>
+  <div class="ab-trailer rv"><div class="phone"><iframe src="https://www.youtube-nocookie.com/embed/yMPxESw6uUw" title="{{ ab.trailer_t }}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div><p class="hand">{{ ab.trailer_p }}</p></div>
   <h2 class="slab sub-h">{{ ab.focus_t }}</h2>
   <div class="cards3">
     {% for m in ab.focus %}<div class="icard rv"><img class="bgimg" src="/assets/board/card.webp" alt="" width="520" height="352" loading="lazy"><img class="pin-c" src="/assets/board/pin2.webp" alt="" width="73" height="157"><div class="itxt"><b>{{ m[0] }}</b><span>{{ m[1] }}</span></div></div>{% endfor %}

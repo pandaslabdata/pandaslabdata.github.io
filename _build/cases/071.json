@@ -17,7 +17,7 @@
   "poster": "p_awake.jpg",
   "src_dir": "../Motore Vox/assets/case_071",
   "copy": {
-   "cover.jpg": "raw/071_E_COVER.png",
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 071 - WHAT IF YOU WOKE UP AT POINT NEMO/071_COVER_v3.png",
    "p_awake.jpg": "raw/071_A_AWAKE.png",
    "p_night.jpg": "raw/071_B_NIGHT.png",
    "p_falling.jpg": "raw/071_C_FALLING.png",
