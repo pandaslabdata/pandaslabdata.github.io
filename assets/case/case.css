@@ -273,9 +273,10 @@ footer a{color:var(--gold);text-decoration:none}
 .socials a{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--navy);border:2px dashed rgba(212,147,24,.7);box-shadow:0 0 0 4px var(--navy)}
 .socials svg{width:22px;height:22px;fill:var(--cream)}
 .mind{position:relative;display:block;max-width:1100px;margin:0 auto;text-decoration:none;border-radius:10px;overflow:hidden;border:2px dashed rgba(212,147,24,.55)}
-.mind img{width:100%;max-height:360px;object-fit:cover;object-position:28% center;filter:brightness(.7)}
-.mind .slab{position:absolute;left:5%;bottom:30%;font-size:clamp(22px,3vw,40px);color:var(--cream);text-shadow:0 2px 8px #000}
-.mind .btn{position:absolute;left:5%;bottom:10%}
+.mind img{width:100%;height:auto;display:block}
+.mind-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;padding:16px 5%;background:#1d2a44}
+.mind .slab{font-size:clamp(22px,3vw,36px);color:var(--cream)}
+.mind .btn{flex:none}
 
 /* =================== STORIES (dossiers), ABOUT (personnel files), SHOP (evidence locker) =================== */
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 26px}
@@ -473,7 +474,7 @@ footer a{color:var(--gold);text-decoration:none}
   .method{--card:72%;margin:0 -20px;padding-left:20px;padding-right:20px}
   .drawer .d-desc{display:none}
   .drawer .d-lab{font-size:calc(var(--fit,1) * 12.5px)}
-  .mind img{max-height:none;height:42vh}
+
   .arch-head{padding:24px 0 6px}
   .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -20px 20px;padding:6px 20px}
   .ftab{flex:0 0 auto}
