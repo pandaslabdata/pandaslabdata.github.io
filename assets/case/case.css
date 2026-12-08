@@ -82,7 +82,7 @@ nav.main a:hover,nav.main a.on{color:var(--gold);opacity:1}
 .exhibits{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:26px}
 .ex{position:relative;background:rgba(255,255,255,.35);padding:14px 16px 16px;border:1px solid rgba(33,28,26,.15);box-shadow:0 6px 14px rgba(0,0,0,.18)}
 .ex:nth-child(odd){transform:rotate(-.8deg)}.ex:nth-child(even){transform:rotate(.7deg)}
-.ex img{width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:12px}
+.ex img{width:100%;aspect-ratio:2/3;object-fit:contain;background:#1d2a44;margin-bottom:12px}
 .ex .big{font:34px "Lilita One";color:var(--navy);line-height:1}
 .ex .big small{font-size:18px}
 .ex p{font-size:15px;line-height:1.5;margin:8px 0 10px}
@@ -246,12 +246,12 @@ footer a{color:var(--gold);text-decoration:none}
 .folder-card{position:relative;flex:0 0 250px;scroll-snap-align:start;text-decoration:none;color:var(--ink);transition:transform .25s}
 .folder-card:hover{transform:translateY(-6px) rotate(-1deg)}
 .folder-card .bgimg{width:100%;filter:drop-shadow(0 10px 14px rgba(0,0,0,.5))}
-.f-photo{position:absolute;left:14%;top:17%;width:54%;aspect-ratio:3/4;overflow:hidden;background:#111;border:5px solid #f1e8d4;box-shadow:0 4px 8px rgba(0,0,0,.35);transform:rotate(-3deg)}
+.f-photo{position:absolute;left:30%;top:11%;width:40%;aspect-ratio:9/16;overflow:hidden;background:#111;border:5px solid #f1e8d4;box-shadow:0 4px 8px rgba(0,0,0,.35);transform:rotate(-3deg)}
 .f-photo.wide{width:72%;aspect-ratio:16/9;top:20%;left:10%}
-.f-photo img{width:100%;height:100%;object-fit:cover;object-position:top}
-.f-clip{position:absolute;left:18%;top:9%;width:12%;z-index:2}
+.f-photo img{width:100%;height:100%;object-fit:contain}
+.f-clip{position:absolute;left:31%;top:5%;width:12%;z-index:2}
 .f-photo.wide~.f-clip{left:30%;top:13%;width:40%}
-.f-label{position:absolute;left:8%;right:8%;bottom:7%;background:#f3ead6;padding:6px 8px;font:12px/1.25 "Special Elite";box-shadow:0 2px 4px rgba(0,0,0,.25);transform:rotate(1deg);
+.f-label{position:relative;display:block;margin:10px 4% 0;background:#f3ead6;padding:6px 8px;font:12px/1.25 "Special Elite";box-shadow:0 2px 4px rgba(0,0,0,.25);transform:rotate(1deg);
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .f-label b{display:block;color:var(--red);letter-spacing:.1em}
 .folder-card .stamp{position:absolute;right:5%;top:6%;font-size:12px;padding:3px 8px;background:rgba(236,222,190,.9);z-index:3}
@@ -600,7 +600,8 @@ footer a{color:var(--gold);text-decoration:none}
 .exp b{display:block;font:400 19px "Lilita One";color:#9c1c14;letter-spacing:.5px}
 .exp .q{display:block;font:600 24px/1.1 Caveat,cursive;margin-top:8px}
 .exp .lbl{display:inline-block;margin-top:10px;font:12px "Special Elite";letter-spacing:2px;color:#2c4f8a;border:2px solid #2c4f8a;padding:2px 7px;transform:rotate(-3deg)}
-.exp-ph{margin-top:12px;aspect-ratio:16/10;border:3px solid #fff;box-shadow:0 3px 6px #0005}
+.exp-ph{margin-top:12px;aspect-ratio:2/3;border:3px solid #fff;box-shadow:0 3px 6px #0005}
+.exp-ph img{object-fit:contain!important;transform:none!important;background:#1d2a44}
 .exp.next{background-color:#d9c69c;opacity:.88;outline:none}
 
 @media (max-width:820px){
@@ -666,7 +667,7 @@ footer a{color:var(--gold);text-decoration:none}
 .steve.blink .lid{transform:translate(-50%,-50%) scaleY(1)}
 .bubble{left:150px;top:-6px}
 .exp{min-height:0;padding:20px 16px 14px}
-.exp-ph{aspect-ratio:16/9}
+.exp-ph{aspect-ratio:2/3}
 #worlds .band,#method .band{margin:46px auto 26px;padding:14px 26px}
 .sec{padding-top:10px;padding-bottom:10px}
 @media (max-width:820px){
