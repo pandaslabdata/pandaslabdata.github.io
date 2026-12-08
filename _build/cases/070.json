@@ -1,0 +1,600 @@
+{
+ "_comment": [
+  "Site page of Case 070. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case070.json and SCRIPT_EN.md (Science QA v1)."
+ ],
+ "case": "070",
+ "engine_case": "Motore Vox/cases/case070.json",
+ "world": "space",
+ "status": "UNSOLVED",
+ "updated": "2026-12-08",
+ "dominant_label": "HYPOTHESIS",
+ "images": {
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_dome.jpg",
+  "src_dir": "../Motore Vox/assets/case_070",
+  "copy": {
+   "cover.jpg": "raw/070_16_COPERTINA.png",
+   "p_dome.jpg": "raw/070_11_CUPOLA.png",
+   "p_jump.jpg": "raw/070_18_SALTO.png",
+   "p_glass.jpg": "raw/070_17_BICCHIERE.png",
+   "p_sun.jpg": "raw/070_22_SOLE_PICCOLO.png",
+   "p_monster.jpg": "raw/070_10_MOSTRO.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "068",
+  "067"
+ ],
+ "numbers": {
+  "g_pct": {
+   "v": 38,
+   "d": 0,
+   "u": "%"
+  },
+  "g_ms": {
+   "v": 3.73,
+   "d": 2,
+   "u": " m/s²"
+  },
+  "jump": {
+   "v": 2.6,
+   "d": 1,
+   "u": "×"
+  },
+  "taller": {
+   "v": 3,
+   "d": 0,
+   "u": "%"
+  },
+  "bone": {
+   "r": [
+    1,
+    1.5
+   ],
+   "d": [
+    0,
+    1
+   ],
+   "u": "%"
+  },
+  "p_pct": {
+   "v": 0.63,
+   "d": 2,
+   "u": "%"
+  },
+  "p_mb": {
+   "v": 6.36,
+   "d": 2,
+   "u": " mb"
+  },
+  "e_mb": {
+   "v": 1013,
+   "d": 0,
+   "u": " mb"
+  },
+  "co2": {
+   "v": 95.1,
+   "d": 1,
+   "u": "%"
+  },
+  "boil_c": {
+   "v": 0.6,
+   "d": 1,
+   "u": " °C"
+  },
+  "boil_f": {
+   "v": 33,
+   "d": 0,
+   "u": " °F"
+  },
+  "light_pct": {
+   "v": 43,
+   "d": 0,
+   "u": "%"
+  },
+  "w_mars": {
+   "v": 586.2,
+   "d": 1,
+   "u": " W/m²"
+  },
+  "office": {
+   "r": [
+    300,
+    500
+   ],
+   "d": 0,
+   "u": " lux"
+  },
+  "rad_day": {
+   "v": 0.67,
+   "d": 2,
+   "u": " mSv"
+  },
+  "rad_us": {
+   "v": 3.1,
+   "d": 1,
+   "u": " mSv"
+  },
+  "rad_days": {
+   "v": 79,
+   "d": 0
+  },
+  "earth100": {
+   "v": 100,
+   "d": 0,
+   "u": "%"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C2",
+   "img": "p_jump.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_glass.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_sun.jpg"
+  },
+  {
+   "claim": "C10",
+   "img": "p_monster.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C2",
+    "C8",
+    "C6"
+   ],
+   "axis_max": 100,
+   "axis": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "axis_u": "%",
+   "rows": [
+    {
+     "val": "g_pct",
+     "width": 38,
+     "color": "gold"
+    },
+    {
+     "val": "light_pct",
+     "width": 43,
+     "color": "fern"
+    },
+    {
+     "val": "p_pct",
+     "width": 0.63,
+     "color": "red"
+    },
+    {
+     "val": "earth100",
+     "width": 100,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C10b",
+  "C11"
+ ],
+ "source_names": {
+  "C2": "NASA NSSDC · Mars Fact Sheet",
+  "C3": "NASA · Spinal ultrasound investigation",
+  "C4": "NASA · The human body in space",
+  "C5": "npj Microgravity (2018) · Martian gravity knowledge gap",
+  "C6": "NASA NSSDC · Mars Fact Sheet",
+  "C7": "NIST Chemistry WebBook · Pandas Lab calculation",
+  "C8": "NASA NSSDC · Mars Fact Sheet",
+  "C9": "Swedish Work Environment Authority · Office lighting",
+  "C10": "SwRI · Curiosity RAD · Pandas Lab calculation",
+  "C10b": "U.S. NRC · Biological effects of radiation",
+  "C11": "NASA · Protecting astronauts from radiation on Mars"
+ },
+ "read_override": {
+  "C2": "full",
+  "C3": "full",
+  "C4": "full",
+  "C5": "full",
+  "C6": "full",
+  "C7": "calc",
+  "C8": "full",
+  "C9": "calc",
+  "C10": "calc",
+  "C10b": "full",
+  "C11": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were born on Mars?",
+   "title_html": "What if you were born on <em>Mars</em>?",
+   "seo_title": "What If You Were Born on Mars? | Case 070 | Pandas Lab",
+   "description": "The internet says a Mars-born human would turn into a monster. We tested it one body part at a time against measured data: gravity, air, light and radiation. The evidence and every source.",
+   "lede": "The internet says a Mars-born human would turn into a monster. We tested the claim on Steve, one body part at a time, against measured data.",
+   "q_h2": "The internet's <em>Martian</em>",
+   "q_p": [
+    "Nobody has ever been born on Mars: this case is a [SCENARIO]. Online, the answer is always the same: long limbs, a barrel chest, huge eyes, scaly skin. A monster.",
+    "We took each feature of that monster and checked it against what has actually been measured on Mars, and in astronauts."
+   ],
+   "q_note": "so what would really change? →",
+   "e_h2": "Four <em>tests</em>",
+   "ex": [
+    {
+     "big": "{g_pct}",
+     "text": "Mars gravity is {g_ms}, {g_pct} of Earth's [OBSERVED]. A jump would go about {jump} higher. In orbit, astronauts grow up to {taller} taller, and get back their height on Earth: inches, not feet [OBSERVED].",
+     "alt": "Felt X-ray Steve jumping high above the red Martian ground"
+    },
+    {
+     "big": "{p_pct}",
+     "text": "Mars air presses at {p_mb}, {p_pct} of Earth's {e_mb}, and it is {co2} carbon dioxide [OBSERVED]. At that pressure water boils at about {boil_c} ({boil_f}): bigger lungs would not help [ESTIMATE].",
+     "alt": "A glass of water standing on the Martian ground"
+    },
+    {
+     "big": "{light_pct}",
+     "text": "Mars gets {w_mars} of sunlight, {light_pct} of what reaches Earth [OBSERVED]. Offices are lit at {office}: on a clear Martian day there is still far more light than that [ESTIMATE]. No need for owl eyes.",
+     "alt": "A small, pale Sun over an orange Martian plain"
+    },
+    {
+     "big": "{rad_days} <small>days</small>",
+     "text": "On the surface, Curiosity measured {rad_day} a day; the U.S. natural average is {rad_us} a year [OBSERVED]. One day on Mars is about {rad_days} days of natural background here [ESTIMATE]. And the particles pass right through skin, scaly or not [OBSERVED].",
+     "alt": "The internet's monster: a felt creature with scaly orange skin"
+    }
+   ],
+   "chart_e": {
+    "title": "Mars vs Earth",
+    "sub": "Mars as a share of Earth (Earth = {earth100}) · NASA fact sheet values",
+    "rows": [
+     "Gravity",
+     "Sunlight (top of atmosphere)",
+     "Air pressure",
+     "Earth"
+    ],
+    "read": "How to read it: each bar is Mars as a share of Earth. Gravity and light are less than half; the air is almost nothing.",
+    "note": "Sunlight is measured above the atmosphere; in a dust storm much less reaches the ground [ESTIMATE]."
+   },
+   "m_h2": "What the <em>bones</em> would do",
+   "m_p": [
+    "Jump height grows as gravity shrinks: with the same legs, a jump on Mars goes about {jump} higher [SIMULATION].",
+    "In weightlessness, weight-bearing bones lose on average {bone} of their mineral density a month [OBSERVED]. At Mars gravity nobody knows: the effects of partial gravity on the human body are an open question [OBSERVED].",
+    "So taller and thinner-boned is an extrapolation from adults in zero g, not a measurement."
+   ],
+   "v_h2": "The monster is <em>the planet</em>.",
+   "v_p": [
+    "<b>What we know:</b> less gravity, almost no air, less light and much more radiation. None of it turns a body into a monster.",
+    "<b>What we don't:</b> how a child would grow at {g_pct} gravity. Our best guess: slightly taller, thinner-boned, and never able to step outside without a pressure suit [HYPOTHESIS]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C2": "Mars surface gravity: {g_ms}, {g_pct} of Earth's.",
+    "C3": "In microgravity, crew members grow up to {taller} taller and return to normal height on Earth.",
+    "C4": "Weight-bearing bones lose on average {bone} of mineral density a month in spaceflight.",
+    "C5": "The effects of Martian gravity on human physiology are a stated knowledge gap.",
+    "C6": "Mars mean surface pressure {p_mb}, {p_pct} of Earth's; {co2} carbon dioxide.",
+    "C7": "Our calculation from NIST parameters: at {p_mb} water boils at about {boil_c}.",
+    "C8": "Sunlight at Mars: {w_mars}, {light_pct} of Earth's, at the top of the atmosphere.",
+    "C9": "Office lighting {office}; a clear Martian day is far brighter (our estimate).",
+    "C10": "Our calculation: {rad_day} a day on Mars against {rad_us} a year here, about {rad_days} days.",
+    "C10b": "The U.S. average dose from natural sources, about {rad_us} a year.",
+    "C11": "Energetic particles pass right through the skin."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se fossi nato su Marte?",
+   "title_html": "E se fossi nato su <em>Marte</em>?",
+   "seo_title": "E se fossi nato su Marte? | Caso 070 | Pandas Lab",
+   "description": "Internet dice che chi nasce su Marte diventerebbe un mostro. Lo abbiamo messo alla prova una parte del corpo alla volta, contro dati misurati: gravità, aria, luce e radiazioni. Le prove e tutte le fonti.",
+   "lede": "Internet dice che chi nasce su Marte diventerebbe un mostro. Abbiamo messo alla prova l'accusa su Steve, una parte del corpo alla volta, contro dati misurati.",
+   "q_h2": "Il <em>Marziano</em> di internet",
+   "q_p": [
+    "Nessuno è mai nato su Marte: questo caso è uno [SCENARIO]. Online la risposta è sempre la stessa: arti lunghi, torace a botte, occhi enormi, pelle a scaglie. Un mostro.",
+    "Abbiamo preso ogni tratto di quel mostro e lo abbiamo confrontato con ciò che è stato davvero misurato su Marte, e sugli astronauti."
+   ],
+   "q_note": "e allora cosa cambierebbe davvero? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "{g_pct}",
+     "text": "La gravità di Marte è {g_ms}, il {g_pct} di quella terrestre [OBSERVED]. Un salto andrebbe circa {jump} più in alto. In orbita gli astronauti si allungano fino al {taller}, e tornano alla loro altezza sulla Terra: centimetri, non metri [OBSERVED].",
+     "alt": "Steve di feltro ai raggi X che salta in alto sul suolo rosso di Marte"
+    },
+    {
+     "big": "{p_pct}",
+     "text": "L'aria di Marte preme a {p_mb}, lo {p_pct} dei {e_mb} terrestri, ed è anidride carbonica al {co2} [OBSERVED]. A quella pressione l'acqua bolle a circa {boil_c} ({boil_f}): polmoni più grandi non servirebbero [ESTIMATE].",
+     "alt": "Un bicchiere d'acqua appoggiato sul suolo di Marte"
+    },
+    {
+     "big": "{light_pct}",
+     "text": "Su Marte arrivano {w_mars} di luce solare, il {light_pct} di quella che arriva sulla Terra [OBSERVED]. Gli uffici sono illuminati a {office}: in una giornata limpida su Marte c'è comunque molta più luce [ESTIMATE]. Niente occhi da gufo.",
+     "alt": "Un Sole piccolo e pallido sopra una pianura arancione di Marte"
+    },
+    {
+     "big": "{rad_days} <small>giorni</small>",
+     "text": "In superficie Curiosity ha misurato {rad_day} al giorno; la media naturale negli Stati Uniti è {rad_us} all'anno [OBSERVED]. Un giorno su Marte vale circa {rad_days} giorni di fondo naturale qui [ESTIMATE]. E le particelle attraversano la pelle, a scaglie o no [OBSERVED].",
+     "alt": "Il mostro di internet: una creatura di feltro con la pelle arancione a scaglie"
+    }
+   ],
+   "chart_e": {
+    "title": "Marte contro Terra",
+    "sub": "Marte in percentuale della Terra (Terra = {earth100}) · valori della scheda NASA",
+    "rows": [
+     "Gravità",
+     "Luce solare (sopra l'atmosfera)",
+     "Pressione dell'aria",
+     "Terra"
+    ],
+    "read": "Come si legge: ogni barra è Marte in percentuale della Terra. Gravità e luce sono meno della metà; l'aria è quasi niente.",
+    "note": "La luce solare è misurata sopra l'atmosfera; durante una tempesta di polvere al suolo ne arriva molta meno [ESTIMATE]."
+   },
+   "m_h2": "Cosa farebbero le <em>ossa</em>",
+   "m_p": [
+    "L'altezza del salto cresce quando la gravità cala: con le stesse gambe, un salto su Marte va circa {jump} più in alto [SIMULATION].",
+    "In assenza di peso le ossa che reggono il corpo perdono in media l'{bone} della densità minerale al mese [OBSERVED]. Alla gravità di Marte nessuno lo sa: gli effetti della gravità parziale sul corpo umano sono una domanda aperta [OBSERVED].",
+    "Quindi più alto e con ossa più sottili è un'estrapolazione da adulti a gravità zero, non una misura."
+   ],
+   "v_h2": "Il mostro è <em>il pianeta</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> meno gravità, quasi niente aria, meno luce e molte più radiazioni. Niente di tutto questo trasforma un corpo in un mostro.",
+    "<b>Cosa non sappiamo:</b> come crescerebbe un bambino al {g_pct} della gravità. La nostra ipotesi migliore: un po' più alto, ossa più sottili, e mai fuori senza una tuta pressurizzata [HYPOTHESIS]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C2": "La gravità alla superficie di Marte: {g_ms}, il {g_pct} di quella terrestre.",
+    "C3": "In microgravità l'equipaggio si allunga fino al {taller} e torna all'altezza normale sulla Terra.",
+    "C4": "Le ossa portanti perdono in media l'{bone} della densità minerale al mese nei voli spaziali.",
+    "C5": "Gli effetti della gravità marziana sulla fisiologia umana sono una lacuna dichiarata.",
+    "C6": "La pressione media al suolo di Marte è {p_mb}, lo {p_pct} di quella terrestre; anidride carbonica al {co2}.",
+    "C7": "Nostro calcolo con i parametri NIST: a {p_mb} l'acqua bolle a circa {boil_c}.",
+    "C8": "La luce solare su Marte: {w_mars}, il {light_pct} di quella terrestre, sopra l'atmosfera.",
+    "C9": "Illuminazione degli uffici {office}; una giornata limpida su Marte è molto più luminosa (nostra stima).",
+    "C10": "Nostro calcolo: {rad_day} al giorno su Marte contro {rad_us} all'anno qui, circa {rad_days} giorni.",
+    "C10b": "La dose media da fonti naturali negli Stati Uniti, circa {rad_us} all'anno.",
+    "C11": "Le particelle energetiche attraversano la pelle."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du auf dem Mars geboren wärst?",
+   "title_html": "Was wäre, wenn du auf dem <em>Mars</em> geboren wärst?",
+   "seo_title": "Was wäre, wenn du auf dem Mars geboren wärst? | Fall 070 | Pandas Lab",
+   "description": "Im Internet heißt es, ein auf dem Mars geborener Mensch würde zum Monster. Wir haben das Körperteil für Körperteil an Messdaten geprüft: Schwerkraft, Luft, Licht und Strahlung. Die Beweise und alle Quellen.",
+   "lede": "Im Internet heißt es, ein auf dem Mars geborener Mensch würde zum Monster. Wir haben die Behauptung an Steve geprüft, Körperteil für Körperteil, mit Messdaten.",
+   "q_h2": "Der <em>Marsmensch</em> aus dem Internet",
+   "q_p": [
+    "Noch nie wurde jemand auf dem Mars geboren: Dieser Fall ist ein [SCENARIO]. Online ist die Antwort immer gleich: lange Glieder, ein Fassbrustkorb, riesige Augen, schuppige Haut. Ein Monster.",
+    "Wir haben jedes Merkmal dieses Monsters mit dem verglichen, was auf dem Mars und an Astronauten tatsächlich gemessen wurde."
+   ],
+   "q_note": "was würde sich also wirklich ändern? →",
+   "e_h2": "Vier <em>Tests</em>",
+   "ex": [
+    {
+     "big": "{g_pct}",
+     "text": "Die Schwerkraft auf dem Mars beträgt {g_ms}, {g_pct} der irdischen [OBSERVED]. Ein Sprung ginge etwa {jump} höher. Im Orbit werden Astronauten bis zu {taller} größer und bekommen auf der Erde ihre Größe zurück: Zentimeter, nicht Meter [OBSERVED].",
+     "alt": "Röntgen-Steve aus Filz springt hoch über den roten Marsboden"
+    },
+    {
+     "big": "{p_pct}",
+     "text": "Die Marsluft drückt mit {p_mb}, {p_pct} der irdischen {e_mb}, und besteht zu {co2} aus Kohlendioxid [OBSERVED]. Bei diesem Druck siedet Wasser bei etwa {boil_c} ({boil_f}): Größere Lungen würden nicht helfen [ESTIMATE].",
+     "alt": "Ein Glas Wasser auf dem Marsboden"
+    },
+    {
+     "big": "{light_pct}",
+     "text": "Auf dem Mars kommen {w_mars} Sonnenlicht an, {light_pct} dessen, was die Erde erreicht [OBSERVED]. Büros sind mit {office} beleuchtet: An einem klaren Marstag gibt es immer noch weit mehr Licht [ESTIMATE]. Eulenaugen sind unnötig.",
+     "alt": "Eine kleine, blasse Sonne über einer orangen Marsebene"
+    },
+    {
+     "big": "{rad_days} <small>Tage</small>",
+     "text": "An der Oberfläche maß Curiosity {rad_day} pro Tag; der natürliche Durchschnitt in den USA liegt bei {rad_us} pro Jahr [OBSERVED]. Ein Tag auf dem Mars entspricht etwa {rad_days} Tagen natürlicher Hintergrundstrahlung hier [ESTIMATE]. Und die Teilchen gehen glatt durch die Haut, ob schuppig oder nicht [OBSERVED].",
+     "alt": "Das Internet-Monster: ein Filzwesen mit schuppiger oranger Haut"
+    }
+   ],
+   "chart_e": {
+    "title": "Mars gegen Erde",
+    "sub": "Mars als Anteil der Erde (Erde = {earth100}) · Werte aus dem NASA-Datenblatt",
+    "rows": [
+     "Schwerkraft",
+     "Sonnenlicht (über der Atmosphäre)",
+     "Luftdruck",
+     "Erde"
+    ],
+    "read": "So liest man es: Jeder Balken ist der Mars als Anteil der Erde. Schwerkraft und Licht liegen unter der Hälfte; die Luft ist fast nichts.",
+    "note": "Das Sonnenlicht ist über der Atmosphäre gemessen; bei einem Staubsturm kommt am Boden viel weniger an [ESTIMATE]."
+   },
+   "m_h2": "Was die <em>Knochen</em> tun würden",
+   "m_p": [
+    "Die Sprunghöhe wächst, wenn die Schwerkraft sinkt: Mit denselben Beinen geht ein Sprung auf dem Mars etwa {jump} höher [SIMULATION].",
+    "In der Schwerelosigkeit verlieren tragende Knochen im Schnitt {bone} ihrer Mineraldichte pro Monat [OBSERVED]. Bei Mars-Schwerkraft weiß es niemand: Die Wirkung von Teilschwerkraft auf den menschlichen Körper ist eine offene Frage [OBSERVED].",
+    "Größer und mit dünneren Knochen ist also eine Hochrechnung von Erwachsenen in Schwerelosigkeit, keine Messung."
+   ],
+   "v_h2": "Das Monster ist <em>der Planet</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> weniger Schwerkraft, fast keine Luft, weniger Licht und viel mehr Strahlung. Nichts davon macht aus einem Körper ein Monster.",
+    "<b>Was wir nicht wissen:</b> wie ein Kind bei {g_pct} Schwerkraft wachsen würde. Unsere beste Vermutung: etwas größer, dünnere Knochen, und nie ohne Druckanzug nach draußen [HYPOTHESIS]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C2": "Die Schwerkraft an der Marsoberfläche: {g_ms}, {g_pct} der irdischen.",
+    "C3": "In Mikrogravitation wird die Crew bis zu {taller} größer und erreicht auf der Erde wieder die normale Größe.",
+    "C4": "Tragende Knochen verlieren in der Raumfahrt im Schnitt {bone} Mineraldichte pro Monat.",
+    "C5": "Die Wirkung der Mars-Schwerkraft auf die menschliche Physiologie ist eine benannte Wissenslücke.",
+    "C6": "Mittlerer Bodendruck auf dem Mars {p_mb}, {p_pct} des irdischen; {co2} Kohlendioxid.",
+    "C7": "Unsere Berechnung mit NIST-Parametern: Bei {p_mb} siedet Wasser bei etwa {boil_c}.",
+    "C8": "Sonnenlicht am Mars: {w_mars}, {light_pct} des irdischen, über der Atmosphäre.",
+    "C9": "Bürobeleuchtung {office}; ein klarer Marstag ist weit heller (unsere Schätzung).",
+    "C10": "Unsere Berechnung: {rad_day} pro Tag auf dem Mars gegen {rad_us} pro Jahr hier, etwa {rad_days} Tage.",
+    "C10b": "Die durchschnittliche Dosis aus natürlichen Quellen in den USA, etwa {rad_us} pro Jahr.",
+    "C11": "Energiereiche Teilchen gehen glatt durch die Haut."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si hubieras nacido en Marte?",
+   "title_html": "¿Y si hubieras nacido en <em>Marte</em>?",
+   "seo_title": "¿Y si hubieras nacido en Marte? | Caso 070 | Pandas Lab",
+   "description": "Internet dice que un humano nacido en Marte se convertiría en un monstruo. Lo pusimos a prueba parte por parte con datos medidos: gravedad, aire, luz y radiación. Las pruebas y todas las fuentes.",
+   "lede": "Internet dice que un humano nacido en Marte se convertiría en un monstruo. Pusimos a prueba la afirmación con Steve, parte por parte, con datos medidos.",
+   "q_h2": "El <em>marciano</em> de internet",
+   "q_p": [
+    "Nadie ha nacido nunca en Marte: este caso es un [SCENARIO]. En internet la respuesta es siempre la misma: extremidades largas, pecho de barril, ojos enormes, piel escamosa. Un monstruo.",
+    "Tomamos cada rasgo de ese monstruo y lo comparamos con lo que se ha medido de verdad en Marte, y en los astronautas."
+   ],
+   "q_note": "¿y qué cambiaría de verdad? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{g_pct}",
+     "text": "La gravedad de Marte es {g_ms}, el {g_pct} de la terrestre [OBSERVED]. Un salto llegaría unas {jump} más alto. En órbita, los astronautas crecen hasta un {taller} y recuperan su estatura en la Tierra: centímetros, no metros [OBSERVED].",
+     "alt": "Steve de fieltro en rayos X saltando alto sobre el suelo rojo de Marte"
+    },
+    {
+     "big": "{p_pct}",
+     "text": "El aire de Marte presiona a {p_mb}, el {p_pct} de los {e_mb} terrestres, y es dióxido de carbono en un {co2} [OBSERVED]. A esa presión el agua hierve a unos {boil_c} ({boil_f}): unos pulmones más grandes no servirían [ESTIMATE].",
+     "alt": "Un vaso de agua sobre el suelo de Marte"
+    },
+    {
+     "big": "{light_pct}",
+     "text": "A Marte llegan {w_mars} de luz solar, el {light_pct} de lo que llega a la Tierra [OBSERVED]. Las oficinas se iluminan con {office}: en un día despejado en Marte sigue habiendo mucha más luz [ESTIMATE]. No hacen falta ojos de búho.",
+     "alt": "Un Sol pequeño y pálido sobre una llanura naranja de Marte"
+    },
+    {
+     "big": "{rad_days} <small>días</small>",
+     "text": "En la superficie, Curiosity midió {rad_day} al día; la media natural en Estados Unidos es de {rad_us} al año [OBSERVED]. Un día en Marte equivale a unos {rad_days} días de fondo natural aquí [ESTIMATE]. Y las partículas atraviesan la piel, escamosa o no [OBSERVED].",
+     "alt": "El monstruo de internet: una criatura de fieltro con piel naranja escamosa"
+    }
+   ],
+   "chart_e": {
+    "title": "Marte contra la Tierra",
+    "sub": "Marte como porcentaje de la Tierra (Tierra = {earth100}) · valores de la ficha de la NASA",
+    "rows": [
+     "Gravedad",
+     "Luz solar (sobre la atmósfera)",
+     "Presión del aire",
+     "Tierra"
+    ],
+    "read": "Cómo leerlo: cada barra es Marte como porcentaje de la Tierra. La gravedad y la luz no llegan a la mitad; el aire es casi nada.",
+    "note": "La luz solar se mide sobre la atmósfera; en una tormenta de polvo llega mucha menos al suelo [ESTIMATE]."
+   },
+   "m_h2": "Qué harían los <em>huesos</em>",
+   "m_p": [
+    "La altura del salto crece cuando la gravedad baja: con las mismas piernas, un salto en Marte llega unas {jump} más alto [SIMULATION].",
+    "En ingravidez, los huesos que soportan el peso pierden de media un {bone} de su densidad mineral al mes [OBSERVED]. Con la gravedad de Marte nadie lo sabe: los efectos de la gravedad parcial en el cuerpo humano son una pregunta abierta [OBSERVED].",
+    "Así que más alto y con huesos más finos es una extrapolación a partir de adultos en gravedad cero, no una medida."
+   ],
+   "v_h2": "El monstruo es <em>el planeta</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> menos gravedad, casi nada de aire, menos luz y mucha más radiación. Nada de eso convierte un cuerpo en un monstruo.",
+    "<b>Lo que no sabemos:</b> cómo crecería un niño con el {g_pct} de la gravedad. Nuestra mejor hipótesis: algo más alto, huesos más finos, y sin poder salir nunca sin un traje presurizado [HYPOTHESIS]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C2": "La gravedad en la superficie de Marte: {g_ms}, el {g_pct} de la terrestre.",
+    "C3": "En microgravedad, la tripulación crece hasta un {taller} y recupera su estatura normal en la Tierra.",
+    "C4": "Los huesos que soportan peso pierden de media un {bone} de densidad mineral al mes en vuelos espaciales.",
+    "C5": "Los efectos de la gravedad marciana en la fisiología humana son una laguna declarada.",
+    "C6": "Presión media en la superficie de Marte {p_mb}, el {p_pct} de la terrestre; dióxido de carbono en un {co2}.",
+    "C7": "Nuestro cálculo con parámetros del NIST: a {p_mb} el agua hierve a unos {boil_c}.",
+    "C8": "Luz solar en Marte: {w_mars}, el {light_pct} de la terrestre, sobre la atmósfera.",
+    "C9": "Iluminación de oficinas {office}; un día despejado en Marte es mucho más luminoso (nuestra estimación).",
+    "C10": "Nuestro cálculo: {rad_day} al día en Marte frente a {rad_us} al año aquí, unos {rad_days} días.",
+    "C10b": "La dosis media de fuentes naturales en Estados Unidos, unos {rad_us} al año.",
+    "C11": "Las partículas energéticas atraviesan la piel."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu étais né sur Mars ?",
+   "title_html": "Et si tu étais né sur <em>Mars</em> ?",
+   "seo_title": "Et si tu étais né sur Mars ? | Affaire 070 | Pandas Lab",
+   "description": "Internet dit qu'un humain né sur Mars deviendrait un monstre. Nous l'avons vérifié partie du corps par partie du corps, avec des données mesurées : gravité, air, lumière et rayonnement. Les preuves et toutes les sources.",
+   "lede": "Internet dit qu'un humain né sur Mars deviendrait un monstre. Nous avons testé l'affirmation sur Steve, une partie du corps à la fois, avec des données mesurées.",
+   "q_h2": "Le <em>Martien</em> d'internet",
+   "q_p": [
+    "Personne n'est jamais né sur Mars : cette affaire est un [SCENARIO]. En ligne, la réponse est toujours la même : membres longs, thorax en tonneau, yeux immenses, peau écailleuse. Un monstre.",
+    "Nous avons pris chaque trait de ce monstre et l'avons comparé à ce qui a vraiment été mesuré sur Mars, et chez les astronautes."
+   ],
+   "q_note": "alors, qu'est-ce qui changerait vraiment ? →",
+   "e_h2": "Quatre <em>tests</em>",
+   "ex": [
+    {
+     "big": "{g_pct}",
+     "text": "La gravité de Mars est de {g_ms}, soit {g_pct} de celle de la Terre [OBSERVED]. Un saut irait environ {jump} plus haut. En orbite, les astronautes grandissent jusqu'à {taller} et retrouvent leur taille sur Terre : des centimètres, pas des mètres [OBSERVED].",
+     "alt": "Steve en feutre aux rayons X qui saute haut au-dessus du sol rouge de Mars"
+    },
+    {
+     "big": "{p_pct}",
+     "text": "L'air de Mars presse à {p_mb}, soit {p_pct} des {e_mb} terrestres, et c'est du dioxyde de carbone à {co2} [OBSERVED]. À cette pression, l'eau bout vers {boil_c} ({boil_f}) : de plus gros poumons n'aideraient pas [ESTIMATE].",
+     "alt": "Un verre d'eau posé sur le sol de Mars"
+    },
+    {
+     "big": "{light_pct}",
+     "text": "Mars reçoit {w_mars} de lumière solaire, soit {light_pct} de ce qui atteint la Terre [OBSERVED]. Les bureaux sont éclairés à {office} : par un jour clair sur Mars, il y a encore bien plus de lumière [ESTIMATE]. Pas besoin d'yeux de hibou.",
+     "alt": "Un petit Soleil pâle au-dessus d'une plaine orange de Mars"
+    },
+    {
+     "big": "{rad_days} <small>jours</small>",
+     "text": "En surface, Curiosity a mesuré {rad_day} par jour ; la moyenne naturelle aux États-Unis est de {rad_us} par an [OBSERVED]. Un jour sur Mars vaut environ {rad_days} jours de fond naturel ici [ESTIMATE]. Et les particules traversent la peau, écailleuse ou non [OBSERVED].",
+     "alt": "Le monstre d'internet : une créature en feutre à la peau orange écailleuse"
+    }
+   ],
+   "chart_e": {
+    "title": "Mars contre la Terre",
+    "sub": "Mars en part de la Terre (Terre = {earth100}) · valeurs de la fiche de la NASA",
+    "rows": [
+     "Gravité",
+     "Lumière solaire (au-dessus de l'atmosphère)",
+     "Pression de l'air",
+     "Terre"
+    ],
+    "read": "Comment le lire : chaque barre est Mars en part de la Terre. La gravité et la lumière font moins de la moitié ; l'air, presque rien.",
+    "note": "La lumière solaire est mesurée au-dessus de l'atmosphère ; pendant une tempête de poussière, bien moins atteint le sol [ESTIMATE]."
+   },
+   "m_h2": "Ce que feraient les <em>os</em>",
+   "m_p": [
+    "La hauteur d'un saut augmente quand la gravité diminue : avec les mêmes jambes, un saut sur Mars va environ {jump} plus haut [SIMULATION].",
+    "En apesanteur, les os porteurs perdent en moyenne {bone} de leur densité minérale par mois [OBSERVED]. À la gravité de Mars, personne ne sait : les effets d'une gravité partielle sur le corps humain sont une question ouverte [OBSERVED].",
+    "Plus grand et avec des os plus fins, c'est donc une extrapolation à partir d'adultes en apesanteur, pas une mesure."
+   ],
+   "v_h2": "Le monstre, c'est <em>la planète</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> moins de gravité, presque pas d'air, moins de lumière et beaucoup plus de rayonnement. Rien de tout cela ne change un corps en monstre.",
+    "<b>Ce que l'on ne sait pas :</b> comment un enfant grandirait à {g_pct} de gravité. Notre meilleure hypothèse : un peu plus grand, des os plus fins, et jamais dehors sans combinaison pressurisée [HYPOTHESIS]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C2": "La gravité à la surface de Mars : {g_ms}, soit {g_pct} de celle de la Terre.",
+    "C3": "En microgravité, l'équipage grandit jusqu'à {taller} et retrouve sa taille normale sur Terre.",
+    "C4": "Les os porteurs perdent en moyenne {bone} de densité minérale par mois en vol spatial.",
+    "C5": "Les effets de la gravité martienne sur la physiologie humaine sont une lacune déclarée.",
+    "C6": "Pression moyenne au sol de Mars {p_mb}, soit {p_pct} de celle de la Terre ; {co2} de dioxyde de carbone.",
+    "C7": "Notre calcul avec les paramètres du NIST : à {p_mb}, l'eau bout vers {boil_c}.",
+    "C8": "Lumière solaire sur Mars : {w_mars}, soit {light_pct} de celle de la Terre, au-dessus de l'atmosphère.",
+    "C9": "Éclairage des bureaux {office} ; un jour clair sur Mars est bien plus lumineux (notre estimation).",
+    "C10": "Notre calcul : {rad_day} par jour sur Mars contre {rad_us} par an ici, environ {rad_days} jours.",
+    "C10b": "La dose moyenne d'origine naturelle aux États-Unis, environ {rad_us} par an.",
+    "C11": "Les particules énergétiques traversent la peau."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}
