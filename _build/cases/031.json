@@ -1,0 +1,509 @@
+{
+ "_comment": [
+  "Site page of Case 031. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case031.json and SCRIPT_EN.md (Science QA v1). km/h converted from the engine's mph and m/s values."
+ ],
+ "case": "031",
+ "engine_case": "Motore Vox/cases/case031.json",
+ "world": "earth",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_031/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_ocean.jpg",
+  "src_dir": "../Motore Vox/assets/case_031",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 031 - WHAT IF EARTH STOPPED SPINNING/031_COVER.jpg",
+   "p_ocean.jpg": "raw/031_D_OCEAN.png",
+   "p_equator.jpg": "raw/031_A_FULL.png",
+   "p_wind.jpg": "raw/031_C_WIND.png",
+   "p_daynight.jpg": "raw/031_F_DAYNIGHT.png",
+   "p_tide.jpg": "raw/031_I_TIDE.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "067",
+  "073"
+ ],
+ "numbers": {
+  "eq_mph": {
+   "v": 1040,
+   "d": 0,
+   "u": " mph"
+  },
+  "eq_kmh": {
+   "v": 1674,
+   "d": 0,
+   "u": " km/h"
+  },
+  "snd_mph": {
+   "v": 761,
+   "d": 0,
+   "u": " mph"
+  },
+  "snd_kmh": {
+   "v": 1225,
+   "d": 0,
+   "u": " km/h"
+  },
+  "gust_mph": {
+   "v": 253,
+   "d": 0,
+   "u": " mph"
+  },
+  "gust_kmh": {
+   "v": 407,
+   "d": 0,
+   "u": " km/h"
+  },
+  "x4": {
+   "v": 4,
+   "d": 0,
+   "u": "×"
+  },
+  "ms": {
+   "v": 1.8,
+   "d": 1,
+   "u": " ms"
+  },
+  "ms2": {
+   "v": 1.78,
+   "d": 2,
+   "u": " ms"
+  },
+  "myr": {
+   "v": 200,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_equator.jpg"
+  },
+  {
+   "claim": "C3",
+   "img": "p_wind.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_daynight.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_tide.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C3",
+    "C2",
+    "C1"
+   ],
+   "axis_max": 1800,
+   "axis": [
+    0,
+    600,
+    1200,
+    1800
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "gust_kmh",
+     "width": 407,
+     "color": "blue"
+    },
+    {
+     "val": "snd_kmh",
+     "width": 1225,
+     "color": "fern"
+    },
+    {
+     "val": "eq_kmh",
+     "width": 1674,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C5",
+  "C6",
+  "C8",
+  "C9"
+ ],
+ "source_names": {
+  "C1": "NASA NSSDC · Earth Fact Sheet · Pandas Lab calculation",
+  "C2": "NASA Glenn · Speed of sound",
+  "C3": "WMO · Highest recorded wind gust",
+  "C5": "Science Norway (2026) · What would happen if the Earth stops rotating?",
+  "C6": "Esri ArcUser (Fraczek, 2010) · What would happen if Earth stopped spinning",
+  "C8": "Stephenson, Morrison & Hohenkerk (2016) · Proc. R. Soc. A",
+  "C9": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "calc",
+  "C2": "full",
+  "C3": "full",
+  "C5": "full",
+  "C6": "full",
+  "C8": "full",
+  "C9": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if Earth stopped spinning?",
+   "title_html": "What if Earth <em>stopped spinning</em>?",
+   "seo_title": "What If Earth Stopped Spinning? | Case 031 | Pandas Lab",
+   "description": "At the equator you move faster than sound and can't feel it. If the planet stopped, you wouldn't. That's the viral version: the real physics is stranger. The evidence and every source.",
+   "lede": "At the equator you are moving faster than sound, and you can't feel it. If the planet stopped, you wouldn't. That's the viral version. The real physics is stranger.",
+   "q_h2": "The speed you <em>can't feel</em>",
+   "q_p": [
+    "At the equator the ground under your feet moves at {eq_kmh} ({eq_mph}), computed from NASA's radius and rotation [OBSERVED]. Toward the poles it drops to almost nothing.",
+    "A planet that stops at once is a [SCENARIO]. We took the viral version and checked it, step by step."
+   ],
+   "q_note": "so what would really happen? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{eq_kmh}",
+     "text": "That is how fast the equator turns [OBSERVED]. If the solid Earth stopped, you would keep that speed and fly east, faster than sound: {snd_kmh} at sea level [OBSERVED].",
+     "alt": "Felt traveller standing on a yellow equator line in a sunny square"
+    },
+    {
+     "big": "{x4}",
+     "text": "The air would keep going too: a wind about {x4} faster than the fastest gust ever recorded, {gust_kmh} ({gust_mph}) on Barrow Island [OBSERVED].",
+     "alt": "Felt town street with palm trees bent by a violent wind"
+    },
+    {
+     "big": "½ <small>light, ½ night</small>",
+     "text": "A slow stop is different. Without rotation, a single day would last a whole year: six months of light, six months of night. Oceans would drain toward the poles and a giant continent would rise at the equator [SIMULATION].",
+     "alt": "Felt landscape split between a sunny half and a snowy night half"
+    },
+    {
+     "big": "+{ms}",
+     "text": "And Earth really is slowing down. Every century, the day gets about {ms} longer, measured over more than two thousand years [OBSERVED].",
+     "alt": "Felt shore at low tide under a full Moon, with a tide post"
+    }
+   ],
+   "chart_e": {
+    "title": "How fast is that?",
+    "sub": "speed in km/h · NASA, WMO",
+    "rows": [
+     "Fastest wind gust ever recorded",
+     "Speed of sound at sea level",
+     "The ground at the equator"
+    ],
+    "read": "How to read it: the bottom bar is how fast you are already moving. It is longer than the speed of sound and about {x4} the strongest gust ever measured.",
+    "note": "Speed, not force: a sudden stop is impossible, so this wind never blows [SCENARIO]."
+   },
+   "m_h2": "Why it <em>can't</em> stop",
+   "m_p": [
+    "Scientists say a sudden stop is impossible: Earth is not a solid lump, and it would tear itself apart [OBSERVED].",
+    "The slow version comes from a GIS model: the oceans follow gravity toward the poles once the spin no longer bulges them at the equator [SIMULATION].",
+    "The real slowdown is tiny. At about {ms2} per century, adding one hour to the day would take some {myr} million years, if the rate stayed the same [ESTIMATE]."
+   ],
+   "v_h2": "Not a crash. <em>A slow brake.</em>",
+   "v_p": [
+    "<b>What we know:</b> you move at {eq_kmh} without feeling it, and the day grows longer every century.",
+    "<b>What we don't:</b> whether the rate stays constant. It changes over time, so the {myr} million years is a projection, not a forecast [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Earth's radius and rotation: {eq_mph} at the equator (our calculation).",
+    "C2": "The speed of sound at sea level: about {snd_mph}.",
+    "C3": "The fastest gust ever recorded: {gust_mph}, Barrow Island.",
+    "C5": "A sudden stop is inconceivable: Earth would break apart.",
+    "C6": "Without rotation: a day as long as a year, oceans at the poles, an equatorial megacontinent.",
+    "C8": "The day lengthens by about {ms2} per century.",
+    "C9": "Our calculation: about {myr} million years for one extra hour, at today's rate."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se la Terra smettesse di girare?",
+   "title_html": "E se la Terra <em>smettesse di girare</em>?",
+   "seo_title": "E se la Terra smettesse di girare? | Caso 031 | Pandas Lab",
+   "description": "All'equatore ti muovi più veloce del suono e non te ne accorgi. Se il pianeta si fermasse, tu no. Questa è la versione virale: la fisica vera è più strana. Le prove e tutte le fonti.",
+   "lede": "All'equatore ti muovi più veloce del suono, e non te ne accorgi. Se il pianeta si fermasse, tu no. Questa è la versione virale. La fisica vera è più strana.",
+   "q_h2": "La velocità che <em>non senti</em>",
+   "q_p": [
+    "All'equatore il suolo sotto i tuoi piedi si muove a {eq_kmh} ({eq_mph}), calcolati dal raggio e dalla rotazione della NASA [OBSERVED]. Verso i poli scende quasi a zero.",
+    "Un pianeta che si ferma di colpo è uno [SCENARIO]. Abbiamo preso la versione virale e l'abbiamo controllata, passo dopo passo."
+   ],
+   "q_note": "e allora cosa succederebbe davvero? →",
+   "e_h2": "Quattro <em>reperti</em>",
+   "ex": [
+    {
+     "big": "{eq_kmh}",
+     "text": "È la velocità con cui gira l'equatore [OBSERVED]. Se la Terra solida si fermasse, tu manterresti quella velocità e voleresti verso est, più veloce del suono: {snd_kmh} al livello del mare [OBSERVED].",
+     "alt": "Viaggiatore di feltro in piedi sulla linea gialla dell'equatore in una piazza soleggiata"
+    },
+    {
+     "big": "{x4}",
+     "text": "Anche l'aria continuerebbe a muoversi: un vento circa {x4} più veloce della raffica più forte mai registrata, {gust_kmh} ({gust_mph}) a Barrow Island [OBSERVED].",
+     "alt": "Strada di un paese di feltro con le palme piegate da un vento violento"
+    },
+    {
+     "big": "½ <small>luce, ½ notte</small>",
+     "text": "Un arresto lento è diverso. Senza rotazione un solo giorno durerebbe un anno intero: sei mesi di luce e sei mesi di notte. Gli oceani scivolerebbero verso i poli e all'equatore emergerebbe un continente gigante [SIMULATION].",
+     "alt": "Paesaggio di feltro diviso tra una metà al sole e una metà innevata di notte"
+    },
+    {
+     "big": "+{ms}",
+     "text": "E la Terra sta davvero rallentando. Ogni secolo il giorno si allunga di circa {ms}, misurati su più di duemila anni [OBSERVED].",
+     "alt": "Riva di feltro con la bassa marea sotto la luna piena e un palo delle maree"
+    }
+   ],
+   "chart_e": {
+    "title": "Quanto è veloce?",
+    "sub": "velocità in km/h · NASA, WMO",
+    "rows": [
+     "La raffica di vento più forte mai registrata",
+     "La velocità del suono al livello del mare",
+     "Il suolo all'equatore"
+    ],
+    "read": "Come si legge: la barra in basso è la velocità a cui ti muovi già. È più lunga di quella del suono e circa {x4} la raffica più forte mai misurata.",
+    "note": "Velocità, non forza: un arresto improvviso è impossibile, quindi questo vento non soffia mai [SCENARIO]."
+   },
+   "m_h2": "Perché <em>non può</em> fermarsi",
+   "m_p": [
+    "Gli scienziati dicono che un arresto improvviso è impossibile: la Terra non è un blocco unico, e si farebbe a pezzi [OBSERVED].",
+    "La versione lenta viene da un modello GIS: senza la rotazione che li gonfia all'equatore, gli oceani seguono la gravità verso i poli [SIMULATION].",
+    "Il rallentamento vero è minuscolo. A circa {ms2} per secolo, per aggiungere un'ora al giorno servirebbero circa {myr} milioni di anni, se il ritmo restasse lo stesso [ESTIMATE]."
+   ],
+   "v_h2": "Non uno schianto. <em>Una frenata lenta.</em>",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> ti muovi a {eq_kmh} senza accorgertene, e il giorno si allunga ogni secolo.",
+    "<b>Cosa non sappiamo:</b> se il ritmo resterà costante. Cambia nel tempo, quindi i {myr} milioni di anni sono una proiezione, non una previsione [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Raggio e rotazione della Terra: {eq_mph} all'equatore (nostro calcolo).",
+    "C2": "La velocità del suono al livello del mare: circa {snd_mph}.",
+    "C3": "La raffica più forte mai registrata: {gust_mph}, Barrow Island.",
+    "C5": "Un arresto improvviso è inconcepibile: la Terra andrebbe in pezzi.",
+    "C6": "Senza rotazione: un giorno lungo un anno, oceani ai poli, un megacontinente all'equatore.",
+    "C8": "Il giorno si allunga di circa {ms2} per secolo.",
+    "C9": "Nostro calcolo: circa {myr} milioni di anni per un'ora in più, al ritmo di oggi."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn die Erde aufhören würde, sich zu drehen?",
+   "title_html": "Was wäre, wenn die Erde aufhören würde, <em>sich zu drehen</em>?",
+   "seo_title": "Was wäre, wenn die Erde aufhören würde, sich zu drehen? | Fall 031 | Pandas Lab",
+   "description": "Am Äquator bist du schneller als der Schall und spürst es nicht. Würde der Planet anhalten, würdest du es nicht. Das ist die virale Version: Die echte Physik ist seltsamer. Die Beweise und alle Quellen.",
+   "lede": "Am Äquator bist du schneller als der Schall, und du spürst es nicht. Würde der Planet anhalten, würdest du es nicht. Das ist die virale Version. Die echte Physik ist seltsamer.",
+   "q_h2": "Das Tempo, das du <em>nicht spürst</em>",
+   "q_p": [
+    "Am Äquator bewegt sich der Boden unter deinen Füßen mit {eq_kmh} ({eq_mph}), berechnet aus Radius und Rotation der NASA [OBSERVED]. Zu den Polen hin sinkt das fast auf null.",
+    "Ein Planet, der schlagartig anhält, ist ein [SCENARIO]. Wir haben die virale Version genommen und Schritt für Schritt geprüft."
+   ],
+   "q_note": "was würde also wirklich passieren? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{eq_kmh}",
+     "text": "So schnell dreht sich der Äquator [OBSERVED]. Hielte die feste Erde an, würdest du dieses Tempo behalten und nach Osten fliegen, schneller als der Schall: {snd_kmh} auf Meereshöhe [OBSERVED].",
+     "alt": "Reisender aus Filz steht auf einer gelben Äquatorlinie auf einem sonnigen Platz"
+    },
+    {
+     "big": "{x4}",
+     "text": "Auch die Luft würde weiterziehen: ein Wind etwa {x4} so schnell wie die stärkste je gemessene Böe, {gust_kmh} ({gust_mph}) auf Barrow Island [OBSERVED].",
+     "alt": "Straße einer Filzstadt mit Palmen, die ein heftiger Wind biegt"
+    },
+    {
+     "big": "½ <small>Licht, ½ Nacht</small>",
+     "text": "Ein langsamer Stopp ist anders. Ohne Rotation würde ein einziger Tag ein ganzes Jahr dauern: sechs Monate Licht, sechs Monate Nacht. Die Ozeane würden zu den Polen fließen und am Äquator ein riesiger Kontinent auftauchen [SIMULATION].",
+     "alt": "Filzlandschaft, geteilt in eine sonnige Hälfte und eine verschneite Nachthälfte"
+    },
+    {
+     "big": "+{ms}",
+     "text": "Und die Erde wird tatsächlich langsamer. Jedes Jahrhundert wird der Tag um etwa {ms} länger, gemessen über mehr als zweitausend Jahre [OBSERVED].",
+     "alt": "Filzküste bei Ebbe unter dem Vollmond, mit einem Gezeitenpfahl"
+    }
+   ],
+   "chart_e": {
+    "title": "Wie schnell ist das?",
+    "sub": "Geschwindigkeit in km/h · NASA, WMO",
+    "rows": [
+     "Stärkste je gemessene Windböe",
+     "Schallgeschwindigkeit auf Meereshöhe",
+     "Der Boden am Äquator"
+    ],
+    "read": "So liest man es: Der unterste Balken ist das Tempo, mit dem du dich schon bewegst. Er ist länger als der Schall und etwa {x4} so lang wie die stärkste je gemessene Böe.",
+    "note": "Geschwindigkeit, nicht Kraft: Ein plötzlicher Stopp ist unmöglich, also weht dieser Wind nie [SCENARIO]."
+   },
+   "m_h2": "Warum sie <em>nicht</em> anhalten kann",
+   "m_p": [
+    "Wissenschaftler sagen, ein plötzlicher Stopp ist unmöglich: Die Erde ist kein fester Klotz und würde sich selbst zerreißen [OBSERVED].",
+    "Die langsame Version stammt aus einem GIS-Modell: Ohne die Drehung, die sie am Äquator aufwölbt, folgen die Ozeane der Schwerkraft zu den Polen [SIMULATION].",
+    "Das echte Abbremsen ist winzig. Mit etwa {ms2} pro Jahrhundert würde es rund {myr} Millionen Jahre dauern, bis der Tag eine Stunde länger ist, wenn das Tempo gleich bliebe [ESTIMATE]."
+   ],
+   "v_h2": "Kein Aufprall. <em>Eine langsame Bremse.</em>",
+   "v_p": [
+    "<b>Was wir wissen:</b> Du bewegst dich mit {eq_kmh}, ohne es zu spüren, und der Tag wird jedes Jahrhundert länger.",
+    "<b>Was wir nicht wissen:</b> ob das Tempo konstant bleibt. Es ändert sich mit der Zeit, also sind die {myr} Millionen Jahre eine Hochrechnung, keine Vorhersage [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Radius und Rotation der Erde: {eq_mph} am Äquator (unsere Berechnung).",
+    "C2": "Die Schallgeschwindigkeit auf Meereshöhe: etwa {snd_mph}.",
+    "C3": "Die stärkste je gemessene Böe: {gust_mph}, Barrow Island.",
+    "C5": "Ein plötzlicher Stopp ist undenkbar: Die Erde würde zerbrechen.",
+    "C6": "Ohne Rotation: ein Tag so lang wie ein Jahr, Ozeane an den Polen, ein Riesenkontinent am Äquator.",
+    "C8": "Der Tag wird pro Jahrhundert um etwa {ms2} länger.",
+    "C9": "Unsere Berechnung: etwa {myr} Millionen Jahre für eine Stunde mehr, beim heutigen Tempo."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si la Tierra dejara de girar?",
+   "title_html": "¿Y si la Tierra <em>dejara de girar</em>?",
+   "seo_title": "¿Y si la Tierra dejara de girar? | Caso 031 | Pandas Lab",
+   "description": "En el ecuador te mueves más rápido que el sonido y no lo notas. Si el planeta se detuviera, tú no. Esa es la versión viral: la física real es más extraña. Las pruebas y todas las fuentes.",
+   "lede": "En el ecuador te mueves más rápido que el sonido, y no lo notas. Si el planeta se detuviera, tú no. Esa es la versión viral. La física real es más extraña.",
+   "q_h2": "La velocidad que <em>no notas</em>",
+   "q_p": [
+    "En el ecuador el suelo bajo tus pies se mueve a {eq_kmh} ({eq_mph}), calculados con el radio y la rotación de la NASA [OBSERVED]. Hacia los polos baja casi a cero.",
+    "Un planeta que se detiene de golpe es un [SCENARIO]. Tomamos la versión viral y la comprobamos, paso a paso."
+   ],
+   "q_note": "¿y qué pasaría de verdad? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{eq_kmh}",
+     "text": "Es la velocidad a la que gira el ecuador [OBSERVED]. Si la Tierra sólida se detuviera, conservarías esa velocidad y saldrías volando hacia el este, más rápido que el sonido: {snd_kmh} al nivel del mar [OBSERVED].",
+     "alt": "Viajero de fieltro de pie sobre la línea amarilla del ecuador en una plaza soleada"
+    },
+    {
+     "big": "{x4}",
+     "text": "El aire también seguiría: un viento unas {x4} más rápido que la ráfaga más fuerte jamás registrada, {gust_kmh} ({gust_mph}) en la isla de Barrow [OBSERVED].",
+     "alt": "Calle de un pueblo de fieltro con palmeras dobladas por un viento violento"
+    },
+    {
+     "big": "½ <small>luz, ½ noche</small>",
+     "text": "Una parada lenta es distinta. Sin rotación, un solo día duraría un año entero: seis meses de luz y seis meses de noche. Los océanos se irían hacia los polos y en el ecuador surgiría un continente gigante [SIMULATION].",
+     "alt": "Paisaje de fieltro dividido entre una mitad soleada y otra nevada de noche"
+    },
+    {
+     "big": "+{ms}",
+     "text": "Y la Tierra de verdad se está frenando. Cada siglo, el día se alarga unos {ms}, medidos a lo largo de más de dos mil años [OBSERVED].",
+     "alt": "Orilla de fieltro en marea baja bajo la luna llena, con un poste de mareas"
+    }
+   ],
+   "chart_e": {
+    "title": "¿Cuánto es eso?",
+    "sub": "velocidad en km/h · NASA, OMM",
+    "rows": [
+     "La ráfaga de viento más fuerte jamás registrada",
+     "La velocidad del sonido al nivel del mar",
+     "El suelo en el ecuador"
+    ],
+    "read": "Cómo leerlo: la barra de abajo es la velocidad a la que ya te mueves. Es más larga que la del sonido y unas {x4} la ráfaga más fuerte jamás medida.",
+    "note": "Velocidad, no fuerza: una parada repentina es imposible, así que este viento nunca sopla [SCENARIO]."
+   },
+   "m_h2": "Por qué <em>no puede</em> detenerse",
+   "m_p": [
+    "Los científicos dicen que una parada repentina es imposible: la Tierra no es un bloque sólido y se haría pedazos [OBSERVED].",
+    "La versión lenta viene de un modelo SIG: sin el giro que los abomba en el ecuador, los océanos siguen la gravedad hacia los polos [SIMULATION].",
+    "El frenado real es diminuto. A unos {ms2} por siglo, añadir una hora al día llevaría unos {myr} millones de años, si el ritmo no cambiara [ESTIMATE]."
+   ],
+   "v_h2": "No es un choque. <em>Es un freno lento.</em>",
+   "v_p": [
+    "<b>Lo que sabemos:</b> te mueves a {eq_kmh} sin notarlo, y el día se alarga cada siglo.",
+    "<b>Lo que no sabemos:</b> si el ritmo se mantendrá. Cambia con el tiempo, así que los {myr} millones de años son una proyección, no un pronóstico [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Radio y rotación de la Tierra: {eq_mph} en el ecuador (nuestro cálculo).",
+    "C2": "La velocidad del sonido al nivel del mar: unas {snd_mph}.",
+    "C3": "La ráfaga más fuerte jamás registrada: {gust_mph}, isla de Barrow.",
+    "C5": "Una parada repentina es inconcebible: la Tierra se rompería.",
+    "C6": "Sin rotación: un día tan largo como un año, océanos en los polos, un megacontinente en el ecuador.",
+    "C8": "El día se alarga unos {ms2} por siglo.",
+    "C9": "Nuestro cálculo: unos {myr} millones de años para una hora más, al ritmo actual."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si la Terre arrêtait de tourner ?",
+   "title_html": "Et si la Terre <em>arrêtait de tourner</em> ?",
+   "seo_title": "Et si la Terre arrêtait de tourner ? | Affaire 031 | Pandas Lab",
+   "description": "À l'équateur, tu vas plus vite que le son sans le sentir. Si la planète s'arrêtait, toi non. Ça, c'est la version virale : la vraie physique est plus étrange. Les preuves et toutes les sources.",
+   "lede": "À l'équateur, tu vas plus vite que le son, et tu ne le sens pas. Si la planète s'arrêtait, toi non. Ça, c'est la version virale. La vraie physique est plus étrange.",
+   "q_h2": "La vitesse que tu <em>ne sens pas</em>",
+   "q_p": [
+    "À l'équateur, le sol sous tes pieds avance à {eq_kmh} ({eq_mph}), calculés à partir du rayon et de la rotation donnés par la NASA [OBSERVED]. Vers les pôles, cela tombe presque à zéro.",
+    "Une planète qui s'arrête d'un coup est un [SCENARIO]. Nous avons pris la version virale et l'avons vérifiée, étape par étape."
+   ],
+   "q_note": "alors, que se passerait-il vraiment ? →",
+   "e_h2": "Quatre <em>pièces à conviction</em>",
+   "ex": [
+    {
+     "big": "{eq_kmh}",
+     "text": "C'est la vitesse à laquelle tourne l'équateur [OBSERVED]. Si la Terre solide s'arrêtait, tu garderais cette vitesse et tu filerais vers l'est, plus vite que le son : {snd_kmh} au niveau de la mer [OBSERVED].",
+     "alt": "Voyageur en feutre debout sur la ligne jaune de l'équateur, sur une place ensoleillée"
+    },
+    {
+     "big": "{x4}",
+     "text": "L'air continuerait aussi : un vent environ {x4} plus rapide que la plus forte rafale jamais enregistrée, {gust_kmh} ({gust_mph}) sur l'île Barrow [OBSERVED].",
+     "alt": "Rue d'un village en feutre aux palmiers pliés par un vent violent"
+    },
+    {
+     "big": "½ <small>jour, ½ nuit</small>",
+     "text": "Un arrêt lent, c'est autre chose. Sans rotation, une seule journée durerait une année entière : six mois de lumière, six mois de nuit. Les océans glisseraient vers les pôles et un continent géant émergerait à l'équateur [SIMULATION].",
+     "alt": "Paysage en feutre partagé entre une moitié ensoleillée et une moitié enneigée la nuit"
+    },
+    {
+     "big": "+{ms}",
+     "text": "Et la Terre ralentit vraiment. À chaque siècle, la journée s'allonge d'environ {ms}, mesurés sur plus de deux mille ans [OBSERVED].",
+     "alt": "Rivage en feutre à marée basse sous la pleine lune, avec un poteau de marée"
+    }
+   ],
+   "chart_e": {
+    "title": "C'est rapide comment ?",
+    "sub": "vitesse en km/h · NASA, OMM",
+    "rows": [
+     "La plus forte rafale de vent jamais enregistrée",
+     "La vitesse du son au niveau de la mer",
+     "Le sol à l'équateur"
+    ],
+    "read": "Comment le lire : la barre du bas, c'est la vitesse à laquelle tu vas déjà. Elle dépasse celle du son et fait environ {x4} la plus forte rafale jamais mesurée.",
+    "note": "Vitesse, pas force : un arrêt soudain est impossible, donc ce vent ne souffle jamais [SCENARIO]."
+   },
+   "m_h2": "Pourquoi elle <em>ne peut pas</em> s'arrêter",
+   "m_p": [
+    "Les scientifiques disent qu'un arrêt soudain est impossible : la Terre n'est pas un bloc solide, elle se déchirerait [OBSERVED].",
+    "La version lente vient d'un modèle SIG : sans la rotation qui les renfle à l'équateur, les océans suivent la gravité vers les pôles [SIMULATION].",
+    "Le vrai ralentissement est minuscule. À environ {ms2} par siècle, ajouter une heure à la journée prendrait quelque {myr} millions d'années, si le rythme restait le même [ESTIMATE]."
+   ],
+   "v_h2": "Pas un choc. <em>Un lent freinage.</em>",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> tu te déplaces à {eq_kmh} sans le sentir, et la journée s'allonge à chaque siècle.",
+    "<b>Ce que l'on ne sait pas :</b> si le rythme restera constant. Il varie dans le temps : les {myr} millions d'années sont une projection, pas une prévision [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Rayon et rotation de la Terre : {eq_mph} à l'équateur (notre calcul).",
+    "C2": "La vitesse du son au niveau de la mer : environ {snd_mph}.",
+    "C3": "La plus forte rafale jamais enregistrée : {gust_mph}, île Barrow.",
+    "C5": "Un arrêt soudain est inconcevable : la Terre se briserait.",
+    "C6": "Sans rotation : une journée longue d'un an, des océans aux pôles, un mégacontinent à l'équateur.",
+    "C8": "La journée s'allonge d'environ {ms2} par siècle.",
+    "C9": "Notre calcul : environ {myr} millions d'années pour une heure de plus, au rythme actuel."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}

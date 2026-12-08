@@ -441,13 +441,34 @@
         var em=f.email.value.trim(), ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);
         if(!ok||!f.consent.checked){ msg.textContent=msg.dataset.need; return; }
         msg.textContent=''; var b=f.querySelector('button'); b.disabled=true;
-        var show=function(){ f.hidden=true; done.hidden=false; };
+        var show=function(){ f.hidden=true; done.hidden=false; try{localStorage.setItem('pl_sub','1');}catch(_){} if(window.plUnlock) window.plUnlock(); };
         if(!act){ show(); return; }   // local preview only: the build hides the box when no form is configured
         var fd=new FormData(); fd.append('fields[email]',em); fd.append('fields[case]',box.dataset.case); fd.append('fields[lang]',box.dataset.lang);
         fd.append('ml-submit','1'); fd.append('anticsrf','true');
         fetch(act,{method:'POST',body:fd}).then(function(r){ return r.json(); }).then(function(j){ if(j&&j.success) show(); else { msg.textContent=msg.dataset.err; b.disabled=false; } })
           .catch(function(){ msg.textContent=msg.dataset.err; b.disabled=false; });
       });
+    });
+  })();
+
+  // 4p) early video: the reel before it goes public, for whoever leaves their email (remembered on this browser)
+  (function(){
+    var box=document.querySelector('[data-early]'); if(!box) return;
+    var f=box.querySelector('[data-early-form]'), msg=box.querySelector('.pk-msg'), okm=box.querySelector('.early-ok'), act=box.dataset.action;
+    var scr=document.querySelector('[data-early-screen]'), v=document.querySelector('.early-video');
+    var unlock=function(play){ if(!v) return; if(!v.src) v.src=v.dataset.src; scr.hidden=true; v.hidden=false; f.hidden=true; okm.hidden=false; if(play){ var p=v.play(); if(p&&p.catch) p.catch(function(){}); } };
+    window.plUnlock=function(){ unlock(false); };
+    try{ if(localStorage.getItem('pl_sub')==='1') unlock(false); }catch(_){}
+    f.addEventListener('submit',function(e){ e.preventDefault();
+      var em=f.email.value.trim(), ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em);
+      if(!ok||!f.consent.checked){ msg.textContent=msg.dataset.need; return; }
+      msg.textContent=''; var b=f.querySelector('button'); b.disabled=true;
+      var show=function(){ try{localStorage.setItem('pl_sub','1');}catch(_){} unlock(true); };
+      if(!act){ show(); return; }
+      var fd=new FormData(); fd.append('fields[email]',em); fd.append('fields[case]',box.dataset.case); fd.append('fields[lang]',box.dataset.lang);
+      fd.append('ml-submit','1'); fd.append('anticsrf','true');
+      fetch(act,{method:'POST',body:fd}).then(function(r){ return r.json(); }).then(function(j){ if(j&&j.success) show(); else { msg.textContent=msg.dataset.err; b.disabled=false; } })
+        .catch(function(){ msg.textContent=msg.dataset.err; b.disabled=false; });
     });
   })();
 

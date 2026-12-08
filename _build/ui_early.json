@@ -1,0 +1,62 @@
+{
+  "en": {
+    "tag": "Coming soon",
+    "h": "Watch it before everyone else",
+    "p": "This reel isn't out on social media yet. Leave your email and watch it right here, now.",
+    "ph": "you@email.com",
+    "btn": "Show me the video",
+    "ok": "Thanks! Enjoy the case.",
+    "need": "Enter a valid email and tick the box.",
+    "err": "Something went wrong. Try again in a moment.",
+    "consent": "I agree to receive Pandas Lab emails about new cases. I can unsubscribe at any time.",
+    "privacy": "Privacy policy"
+  },
+  "it": {
+    "tag": "In anteprima",
+    "h": "Guardalo prima di tutti",
+    "p": "Questo reel non è ancora uscito sui social. Lascia la tua email e guardalo qui, subito.",
+    "ph": "tua@email.it",
+    "btn": "Fammi vedere il video",
+    "ok": "Grazie! Buona visione.",
+    "need": "Inserisci un'email valida e spunta la casella.",
+    "err": "Qualcosa non ha funzionato. Riprova tra un momento.",
+    "consent": "Accetto di ricevere le email di Pandas Lab sui nuovi casi. Posso disiscrivermi quando voglio.",
+    "privacy": "Informativa privacy"
+  },
+  "de": {
+    "tag": "Vorpremiere",
+    "h": "Sieh es vor allen anderen",
+    "p": "Dieses Reel ist noch nicht in den sozialen Medien erschienen. Hinterlass deine E-Mail und sieh es dir gleich hier an.",
+    "ph": "du@email.de",
+    "btn": "Zeig mir das Video",
+    "ok": "Danke! Viel Spaß mit dem Fall.",
+    "need": "Gib eine gültige E-Mail ein und setz das Häkchen.",
+    "err": "Etwas ist schiefgelaufen. Versuch es gleich noch einmal.",
+    "consent": "Ich möchte E-Mails von Pandas Lab zu neuen Fällen erhalten. Ich kann mich jederzeit abmelden.",
+    "privacy": "Datenschutzerklärung"
+  },
+  "es": {
+    "tag": "En primicia",
+    "h": "Míralo antes que nadie",
+    "p": "Este reel aún no ha salido en redes. Deja tu email y míralo aquí, ahora.",
+    "ph": "tu@email.es",
+    "btn": "Quiero ver el vídeo",
+    "ok": "¡Gracias! Disfruta del caso.",
+    "need": "Escribe un email válido y marca la casilla.",
+    "err": "Algo ha fallado. Inténtalo de nuevo en un momento.",
+    "consent": "Acepto recibir los emails de Pandas Lab sobre nuevos casos. Puedo darme de baja cuando quiera.",
+    "privacy": "Política de privacidad"
+  },
+  "fr": {
+    "tag": "En avant-première",
+    "h": "Regarde-le avant tout le monde",
+    "p": "Ce reel n'est pas encore sorti sur les réseaux. Laisse ton email et regarde-le ici, tout de suite.",
+    "ph": "toi@email.fr",
+    "btn": "Montre-moi la vidéo",
+    "ok": "Merci ! Bon visionnage.",
+    "need": "Saisis un email valide et coche la case.",
+    "err": "Un problème est survenu. Réessaie dans un instant.",
+    "consent": "J'accepte de recevoir les emails de Pandas Lab sur les nouveaux cas. Je peux me désabonner à tout moment.",
+    "privacy": "Politique de confidentialité"
+  }
+}

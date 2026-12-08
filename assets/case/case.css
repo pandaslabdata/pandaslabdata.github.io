@@ -890,3 +890,9 @@ footer a{color:var(--gold);text-decoration:none}
 .ab-trailer{max-width:300px;margin:0 auto 26px;text-align:center}
 .ab-trailer .phone iframe{width:100%;height:100%;border:0;display:block}
 .ab-trailer .hand{margin-top:12px;color:#f1e8d4}
+.early-lock{position:relative;width:100%;height:100%}
+.early-lock img{width:100%;height:100%;object-fit:cover;filter:blur(3px) brightness(.75)}
+.early-tag{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-6deg);font:400 20px "Lilita One";color:#fffaf0;border:3px solid #fffaf0;padding:4px 10px;white-space:nowrap;background:rgba(156,28,20,.85)}
+.early-video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.early-box{margin-bottom:20px}.early-box .pk-form{margin-top:10px}.early-ok b{font:400 22px "Lilita One";color:#1d2a44}
+.watch>div{min-width:0}

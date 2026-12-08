@@ -260,6 +260,8 @@ def build_case(c, engine, ui_all, env, ver, write=True, pool=None):
             pkui=json.loads((BUILD / "ui_pack.json").read_text(encoding="utf-8"))[lang] if (SITE / "packs" / f"pandaslab-case-{num}-{lang}.zip").exists()
                  and (json.loads((BUILD / "mailer.json").read_text(encoding="utf-8"))["action"] or __import__("os").environ.get("PL_PREVIEW")) else None,
             mailer=json.loads((BUILD / "mailer.json").read_text(encoding="utf-8")),
+            early=(json.loads((BUILD / "ui_early.json").read_text(encoding="utf-8"))[lang] if not c.get("yt") and (SITE / "video" / f"case-{num}.mp4").exists()
+                   and (json.loads((BUILD / "mailer.json").read_text(encoding="utf-8"))["action"] or __import__("os").environ.get("PL_PREVIEW")) else None),
             sec_m=ui["sec_m"][c["dominant_label"]], toc=toc, img=img, claims_line=claims_line,
             updated=date_str(c["updated"], ui), posts=[p for p in c.get("posts", []) if "youtube.com" in p["url"]], channels=[ch for ch in CHANNELS if ch["name"] == "YouTube"],
             related=[{"href": case_paths(o["case"])[lang], "title": o["i18n"][lang]["title"], "case": o["case"],

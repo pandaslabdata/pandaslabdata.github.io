@@ -1,0 +1,596 @@
+{
+ "_comment": [
+  "Site page of Case 033. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case033.json and SCRIPT_EN.md (Science QA v1)."
+ ],
+ "case": "033",
+ "engine_case": "Motore Vox/cases/case033.json",
+ "world": "earth",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_033/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_stranded.jpg",
+  "src_dir": "../Motore Vox/assets/case_033",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 033 - WHAT IF YOU WERE STRANDED IN ANTARCTICA/033_COVER_v3.png",
+   "p_stranded.jpg": "raw/033_A_STRANDED.png",
+   "p_cold.jpg": "raw/033_B_COLD.png",
+   "p_melt.jpg": "raw/033_C_MELT.png",
+   "p_night.jpg": "raw/033_D_NIGHT.png",
+   "p_island.jpg": "raw/033_G_ISLAND.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "071",
+  "031"
+ ],
+ "numbers": {
+  "frz": {
+   "v": -18,
+   "d": 0,
+   "u": " °C"
+  },
+  "pole": {
+   "v": -60,
+   "d": 0,
+   "u": " °C"
+  },
+  "pole_y": {
+   "v": -49,
+   "d": 0,
+   "u": " °C"
+  },
+  "vostok": {
+   "v": -89.2,
+   "d": 1,
+   "u": " °C"
+  },
+  "rain": {
+   "v": 50,
+   "d": 0,
+   "u": " mm"
+  },
+  "months9": {
+   "v": 9,
+   "d": 0
+  },
+  "men22": {
+   "v": 22,
+   "d": 0
+  },
+  "m45": {
+   "v": 4.5,
+   "d": 1
+  },
+  "miles": {
+   "v": 800,
+   "d": 0,
+   "u": " miles"
+  },
+  "km": {
+   "v": 1300,
+   "d": 0,
+   "u": " km",
+   "pre": "~"
+  },
+  "men6": {
+   "v": 6,
+   "d": 0
+  },
+  "men28": {
+   "v": 28,
+   "d": 0
+  },
+  "lost3": {
+   "v": 3,
+   "d": 0
+  },
+  "frz_p": {
+   "v": 18,
+   "d": 0
+  },
+  "pole_p": {
+   "v": 60,
+   "d": 0
+  },
+  "vostok_p": {
+   "v": 89.2,
+   "d": 1
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C3",
+   "img": "p_cold.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_melt.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_night.jpg"
+  },
+  {
+   "claim": "C9",
+   "img": "p_island.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C2",
+    "C3",
+    "C3b"
+   ],
+   "axis_max": 90,
+   "axis": [
+    0,
+    30,
+    60,
+    90
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "frz_p",
+     "width": 18,
+     "color": "blue"
+    },
+    {
+     "val": "pole_p",
+     "width": 60,
+     "color": "fern"
+    },
+    {
+     "val": "vostok_p",
+     "width": 89.2,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C2",
+  "C3",
+  "C3b",
+  "C1-C3b",
+  "C4",
+  "C5",
+  "C5b",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "C13"
+ ],
+ "source_names": {
+  "C1-C3b": "Pandas Lab calculation",
+  "C2": "USDA FSIS · Freezing and food safety",
+  "C3": "NSF · Amundsen-Scott South Pole Station",
+  "C3b": "WMO · Lowest recorded temperature, Vostok",
+  "C4": "U.S. National Weather Service · Wind chill chart",
+  "C5": "Discovering Antarctica (RGS-IBG with BAS)",
+  "C5b": "Berkeley Lab · South Pole Rodwell",
+  "C6": "NOAA Global Monitoring Lab · South Pole sunset",
+  "C7": "NOAA · Sunset at South Pole signals 6 months of darkness",
+  "C8": "Scott Polar Research Institute · Endurance expedition",
+  "C9": "Ernest Shackleton · South (1919)",
+  "C10": "Ernest Shackleton · South (1919)",
+  "C11": "Scott Polar Research Institute · Endurance expedition",
+  "C12": "Scott Polar Research Institute · Endurance expedition",
+  "C13": "AMNH · Race to the South Pole"
+ },
+ "read_override": {
+  "C2": "full",
+  "C3": "full",
+  "C3b": "full",
+  "C1-C3b": "calc",
+  "C4": "full",
+  "C5": "full",
+  "C5b": "full",
+  "C6": "full",
+  "C7": "full",
+  "C8": "full",
+  "C9": "full",
+  "C10": "full",
+  "C11": "full",
+  "C12": "full",
+  "C13": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were stranded in Antarctica?",
+   "title_html": "What if you were stranded in <em>Antarctica</em>?",
+   "seo_title": "What If You Were Stranded in Antarctica? | Case 033 | Pandas Lab",
+   "description": "The cold is only the first problem. The water is frozen, the sun leaves for months and the planes stop coming. Then a real crew from 1916 shows it can be survived. The evidence and every source.",
+   "lede": "The cold is only the first problem. Then the water, the dark, and the planes that stop coming. And a real crew that made it home.",
+   "q_h2": "Alone on the <em>ice</em>",
+   "q_p": [
+    "You alone at the South Pole is a [SCENARIO]. Every obstacle you meet is real: the climate and the logistics of the Pole station.",
+    "One problem at a time, each one solved opens a worse one. The answer comes from a story that happened."
+   ],
+   "q_note": "so can it be survived? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{pole}",
+     "text": "A South Pole winter averages about {pole} in July; the yearly mean is about {pole_y} [OBSERVED]. Bare skin can freeze in minutes [ESTIMATE].",
+     "alt": "Felt explorer kneeling in a snowstorm, breathing on her gloves"
+    },
+    {
+     "big": "&lt; {rain}",
+     "text": "The interior is a desert: under {rain} of water a year [OBSERVED]. At the Pole station, drinking water is melted from the ice with heat from fuel-burning generators [OBSERVED].",
+     "alt": "Felt explorer melting snow on a stove inside an orange tent"
+    },
+    {
+     "big": "MAR → SEP",
+     "text": "At the Pole the sun sets in March and does not rise again until September [OBSERVED]. For {months9} months no planes fly in: hydraulics freeze [OBSERVED].",
+     "alt": "Felt explorer under the southern lights next to a tent in the polar night"
+    },
+    {
+     "big": "{men22}",
+     "text": "In 1915 the ice crushed Shackleton's ship, the Endurance [OBSERVED]. {men22} of his men waited about {m45} months on Elephant Island, under two upturned boats [OBSERVED].",
+     "alt": "Felt sailors sheltering under upturned boats on a frozen island"
+    }
+   ],
+   "chart_e": {
+    "title": "How cold is that?",
+    "sub": "degrees below zero, °C · USDA, NSF, WMO",
+    "rows": [
+     "Home freezer",
+     "South Pole, winter month average",
+     "Coldest ever recorded: Vostok, 1983"
+    ],
+    "read": "How to read it: each bar is how far below zero. A Pole winter is more than three times colder than your freezer.",
+    "note": "The record is {vostok}, measured at Vostok station on July 21, 1983 [OBSERVED]."
+   },
+   "m_h2": "The <em>boat</em> that went for help",
+   "m_p": [
+    "Shackleton and five men sailed the lifeboat James Caird over {miles} to South Georgia, in April 1916 [OBSERVED].",
+    "On August 30, 1916, the men on Elephant Island were rescued. All {men28} men of the Endurance party survived; the separate Ross Sea party lost {lost3} [OBSERVED].",
+    "Amundsen had reached the Pole on December 14, 1911 [OBSERVED]."
+   ],
+   "v_h2": "It can be <em>survived</em>.",
+   "v_p": [
+    "<b>What we know:</b> extreme cold, almost no water, months of night and no rescue flights. And a crew that survived all of it, together.",
+    "<b>What it isn't:</b> a promise. It is a documented precedent [OBSERVED]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C2": "A home freezer at {frz}.",
+    "C3": "South Pole winter: about {pole} in July, {pole_y} over the year.",
+    "C3b": "The lowest station temperature: {vostok}, Vostok, July 21, 1983.",
+    "C1-C3b": "Our thermometer: a linear scale, marks computed in code.",
+    "C4": "Wind chill chart: bare skin can freeze in minutes (extrapolated).",
+    "C5": "The interior is a desert: under {rain} of water a year.",
+    "C5b": "At the Pole, water is melted from the ice with heat from the generators.",
+    "C6": "At the Pole the sun sets in March and rises in September.",
+    "C7": "For {months9} months no flights go in or out.",
+    "C8": "Endurance beset in January 1915, crushed on October 27, sunk on November 21, 1915.",
+    "C9": "{men22} men waited about {m45} months on Elephant Island.",
+    "C10": "Shackleton and {men6} men in all sailed over {miles} to South Georgia.",
+    "C11": "All {men28} men of the Endurance party survived; rescued August 30, 1916.",
+    "C12": "Antarctica can be survived: a documented precedent.",
+    "C13": "Amundsen reached the South Pole on December 14, 1911."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se restassi bloccato in Antartide?",
+   "title_html": "E se restassi bloccato in <em>Antartide</em>?",
+   "seo_title": "E se restassi bloccato in Antartide? | Caso 033 | Pandas Lab",
+   "description": "Il freddo è solo il primo problema. L'acqua è ghiacciata, il sole sparisce per mesi e gli aerei smettono di arrivare. Poi un equipaggio vero del 1916 mostra che si può sopravvivere. Le prove e tutte le fonti.",
+   "lede": "Il freddo è solo il primo problema. Poi l'acqua, il buio e gli aerei che smettono di arrivare. E un equipaggio vero che è tornato a casa.",
+   "q_h2": "Soli sul <em>ghiaccio</em>",
+   "q_p": [
+    "Tu da solo al Polo Sud è uno [SCENARIO]. Ogni ostacolo che incontri è reale: il clima e la logistica della stazione del Polo.",
+    "Un problema alla volta, e ognuno risolto ne apre uno peggiore. La risposta viene da una storia successa davvero."
+   ],
+   "q_note": "e allora si può sopravvivere? →",
+   "e_h2": "Quattro <em>reperti</em>",
+   "ex": [
+    {
+     "big": "{pole}",
+     "text": "L'inverno al Polo Sud ha una media di circa {pole} a luglio; la media annua è circa {pole_y} [OBSERVED]. La pelle scoperta può congelare in pochi minuti [ESTIMATE].",
+     "alt": "Esploratrice di feltro inginocchiata nella tormenta che si scalda i guanti col fiato"
+    },
+    {
+     "big": "&lt; {rain}",
+     "text": "L'interno è un deserto: meno di {rain} d'acqua all'anno [OBSERVED]. Alla stazione del Polo l'acqua da bere si ottiene sciogliendo il ghiaccio con il calore dei generatori a combustibile [OBSERVED].",
+     "alt": "Esploratrice di feltro che scioglie la neve su un fornello dentro una tenda arancione"
+    },
+    {
+     "big": "MAR → SET",
+     "text": "Al Polo il sole tramonta a marzo e non risorge fino a settembre [OBSERVED]. Per {months9} mesi non arriva nessun aereo: gli impianti idraulici congelano [OBSERVED].",
+     "alt": "Esploratrice di feltro sotto l'aurora australe accanto a una tenda nella notte polare"
+    },
+    {
+     "big": "{men22}",
+     "text": "Nel 1915 il ghiaccio stritolò la nave di Shackleton, l'Endurance [OBSERVED]. {men22} dei suoi uomini aspettarono circa {m45} mesi sull'isola Elephant, sotto due barche capovolte [OBSERVED].",
+     "alt": "Marinai di feltro al riparo sotto barche capovolte su un'isola ghiacciata"
+    }
+   ],
+   "chart_e": {
+    "title": "Quanto freddo fa?",
+    "sub": "gradi sotto zero, °C · USDA, NSF, OMM",
+    "rows": [
+     "Congelatore di casa",
+     "Polo Sud, media di un mese d'inverno",
+     "Il più freddo mai registrato: Vostok, 1983"
+    ],
+    "read": "Come si legge: ogni barra indica quanto si scende sotto zero. Un inverno al Polo è più di tre volte più freddo del tuo congelatore.",
+    "note": "Il record è {vostok}, misurato alla stazione Vostok il 21 luglio 1983 [OBSERVED]."
+   },
+   "m_h2": "La <em>barca</em> che andò a chiedere aiuto",
+   "m_p": [
+    "Shackleton e cinque uomini navigarono sulla scialuppa James Caird per oltre {miles} fino alla Georgia del Sud, nell'aprile 1916 [OBSERVED].",
+    "Il 30 agosto 1916 gli uomini dell'isola Elephant furono salvati. Tutti i {men28} uomini del gruppo dell'Endurance sopravvissero; il gruppo separato del mare di Ross ne perse {lost3} [OBSERVED].",
+    "Amundsen aveva raggiunto il Polo il 14 dicembre 1911 [OBSERVED]."
+   ],
+   "v_h2": "Si può <em>sopravvivere</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> freddo estremo, quasi niente acqua, mesi di notte e nessun volo di soccorso. E un equipaggio che è sopravvissuto a tutto questo, insieme.",
+    "<b>Cosa non è:</b> una promessa. È un precedente documentato [OBSERVED]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C2": "Un congelatore di casa a {frz}.",
+    "C3": "Inverno al Polo Sud: circa {pole} a luglio, {pole_y} nell'arco dell'anno.",
+    "C3b": "La temperatura più bassa misurata in una stazione: {vostok}, Vostok, 21 luglio 1983.",
+    "C1-C3b": "Il nostro termometro: una scala lineare, tacche calcolate nel codice.",
+    "C4": "Tabella del vento freddo: la pelle scoperta può congelare in pochi minuti (estrapolato).",
+    "C5": "L'interno è un deserto: meno di {rain} d'acqua all'anno.",
+    "C5b": "Al Polo l'acqua si ottiene sciogliendo il ghiaccio con il calore dei generatori.",
+    "C6": "Al Polo il sole tramonta a marzo e sorge a settembre.",
+    "C7": "Per {months9} mesi nessun volo entra o esce.",
+    "C8": "Endurance bloccata nel gennaio 1915, stritolata il 27 ottobre, affondata il 21 novembre 1915.",
+    "C9": "{men22} uomini aspettarono circa {m45} mesi sull'isola Elephant.",
+    "C10": "Shackleton e altri uomini, {men6} in tutto, navigarono per oltre {miles} fino alla Georgia del Sud.",
+    "C11": "Tutti i {men28} uomini del gruppo dell'Endurance sopravvissero; salvati il 30 agosto 1916.",
+    "C12": "All'Antartide si può sopravvivere: un precedente documentato.",
+    "C13": "Amundsen raggiunse il Polo Sud il 14 dicembre 1911."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du in der Antarktis gestrandet wärst?",
+   "title_html": "Was wäre, wenn du in der <em>Antarktis</em> gestrandet wärst?",
+   "seo_title": "Was wäre, wenn du in der Antarktis gestrandet wärst? | Fall 033 | Pandas Lab",
+   "description": "Die Kälte ist nur das erste Problem. Das Wasser ist gefroren, die Sonne verschwindet für Monate und die Flugzeuge kommen nicht mehr. Dann zeigt eine echte Mannschaft von 1916, dass man überleben kann. Die Beweise und alle Quellen.",
+   "lede": "Die Kälte ist nur das erste Problem. Dann das Wasser, die Dunkelheit und die Flugzeuge, die nicht mehr kommen. Und eine echte Mannschaft, die es nach Hause geschafft hat.",
+   "q_h2": "Allein auf dem <em>Eis</em>",
+   "q_p": [
+    "Du allein am Südpol ist ein [SCENARIO]. Jedes Hindernis, auf das du triffst, ist echt: das Klima und die Logistik der Polstation.",
+    "Ein Problem nach dem anderen, und jedes gelöste öffnet ein schlimmeres. Die Antwort kommt aus einer Geschichte, die wirklich passiert ist."
+   ],
+   "q_note": "kann man also überleben? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{pole}",
+     "text": "Ein Winter am Südpol hat im Juli im Schnitt etwa {pole}; das Jahresmittel liegt bei etwa {pole_y} [OBSERVED]. Nackte Haut kann in Minuten erfrieren [ESTIMATE].",
+     "alt": "Forscherin aus Filz kniet im Schneesturm und haucht in ihre Handschuhe"
+    },
+    {
+     "big": "&lt; {rain}",
+     "text": "Das Innere ist eine Wüste: weniger als {rain} Wasser pro Jahr [OBSERVED]. An der Polstation wird Trinkwasser aus dem Eis geschmolzen, mit der Wärme von Generatoren, die Treibstoff verbrennen [OBSERVED].",
+     "alt": "Forscherin aus Filz schmilzt Schnee auf einem Kocher in einem orangen Zelt"
+    },
+    {
+     "big": "MÄR → SEP",
+     "text": "Am Pol geht die Sonne im März unter und erst im September wieder auf [OBSERVED]. {months9} Monate lang landet kein Flugzeug: Die Hydraulik friert ein [OBSERVED].",
+     "alt": "Forscherin aus Filz unter dem Südlicht neben einem Zelt in der Polarnacht"
+    },
+    {
+     "big": "{men22}",
+     "text": "1915 zerdrückte das Eis Shackletons Schiff, die Endurance [OBSERVED]. {men22} seiner Männer warteten etwa {m45} Monate auf Elephant Island, unter zwei umgedrehten Booten [OBSERVED].",
+     "alt": "Seeleute aus Filz unter umgedrehten Booten auf einer vereisten Insel"
+    }
+   ],
+   "chart_e": {
+    "title": "Wie kalt ist das?",
+    "sub": "Grad unter null, °C · USDA, NSF, WMO",
+    "rows": [
+     "Gefrierschrank zu Hause",
+     "Südpol, Durchschnitt eines Wintermonats",
+     "Kälteste je gemessene Temperatur: Wostok, 1983"
+    ],
+    "read": "So liest man es: Jeder Balken zeigt, wie weit es unter null geht. Ein Winter am Pol ist mehr als dreimal so kalt wie dein Gefrierschrank.",
+    "note": "Der Rekord liegt bei {vostok}, gemessen an der Station Wostok am 21. Juli 1983 [OBSERVED]."
+   },
+   "m_h2": "Das <em>Boot</em>, das Hilfe holte",
+   "m_p": [
+    "Shackleton und fünf Männer segelten im April 1916 mit dem Rettungsboot James Caird über {miles} nach Südgeorgien [OBSERVED].",
+    "Am 30. August 1916 wurden die Männer auf Elephant Island gerettet. Alle {men28} Männer der Endurance-Gruppe überlebten; die getrennte Rossmeer-Gruppe verlor {lost3} [OBSERVED].",
+    "Amundsen hatte den Pol am 14. Dezember 1911 erreicht [OBSERVED]."
+   ],
+   "v_h2": "Man kann <em>überleben</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> extreme Kälte, fast kein Wasser, monatelange Nacht und keine Rettungsflüge. Und eine Mannschaft, die all das überlebt hat, gemeinsam.",
+    "<b>Was es nicht ist:</b> ein Versprechen. Es ist ein belegter Präzedenzfall [OBSERVED]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C2": "Ein Gefrierschrank zu Hause bei {frz}.",
+    "C3": "Winter am Südpol: etwa {pole} im Juli, {pole_y} übers Jahr.",
+    "C3b": "Die tiefste je an einer Station gemessene Temperatur: {vostok}, Wostok, 21. Juli 1983.",
+    "C1-C3b": "Unser Thermometer: eine lineare Skala, Markierungen im Code berechnet.",
+    "C4": "Windchill-Tabelle: Nackte Haut kann in Minuten erfrieren (hochgerechnet).",
+    "C5": "Das Innere ist eine Wüste: weniger als {rain} Wasser pro Jahr.",
+    "C5b": "Am Pol wird Wasser mit der Wärme der Generatoren aus dem Eis geschmolzen.",
+    "C6": "Am Pol geht die Sonne im März unter und im September auf.",
+    "C7": "{months9} Monate lang fliegt nichts hin oder weg.",
+    "C8": "Endurance im Januar 1915 eingeschlossen, am 27. Oktober zerdrückt, am 21. November 1915 gesunken.",
+    "C9": "{men22} Männer warteten etwa {m45} Monate auf Elephant Island.",
+    "C10": "Shackleton und weitere Männer, {men6} insgesamt, segelten über {miles} nach Südgeorgien.",
+    "C11": "Alle {men28} Männer der Endurance-Gruppe überlebten; gerettet am 30. August 1916.",
+    "C12": "Die Antarktis ist überlebbar: ein belegter Präzedenzfall.",
+    "C13": "Amundsen erreichte den Südpol am 14. Dezember 1911."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si te quedaras atrapado en la Antártida?",
+   "title_html": "¿Y si te quedaras atrapado en la <em>Antártida</em>?",
+   "seo_title": "¿Y si te quedaras atrapado en la Antártida? | Caso 033 | Pandas Lab",
+   "description": "El frío es solo el primer problema. El agua está congelada, el sol se va durante meses y los aviones dejan de llegar. Luego una tripulación real de 1916 demuestra que se puede sobrevivir. Las pruebas y todas las fuentes.",
+   "lede": "El frío es solo el primer problema. Luego el agua, la oscuridad y los aviones que dejan de llegar. Y una tripulación real que volvió a casa.",
+   "q_h2": "Solo sobre el <em>hielo</em>",
+   "q_p": [
+    "Tú solo en el Polo Sur es un [SCENARIO]. Cada obstáculo que encuentras es real: el clima y la logística de la estación del Polo.",
+    "Un problema tras otro, y cada uno resuelto abre otro peor. La respuesta viene de una historia que pasó de verdad."
+   ],
+   "q_note": "¿y se puede sobrevivir? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{pole}",
+     "text": "Un invierno en el Polo Sur promedia unos {pole} en julio; la media anual ronda los {pole_y} [OBSERVED]. La piel descubierta puede congelarse en minutos [ESTIMATE].",
+     "alt": "Exploradora de fieltro arrodillada en la ventisca, echándose el aliento en los guantes"
+    },
+    {
+     "big": "&lt; {rain}",
+     "text": "El interior es un desierto: menos de {rain} de agua al año [OBSERVED]. En la estación del Polo, el agua potable se obtiene fundiendo el hielo con el calor de generadores de combustible [OBSERVED].",
+     "alt": "Exploradora de fieltro derritiendo nieve en un hornillo dentro de una tienda naranja"
+    },
+    {
+     "big": "MAR → SEP",
+     "text": "En el Polo el sol se pone en marzo y no vuelve a salir hasta septiembre [OBSERVED]. Durante {months9} meses no llega ningún avión: la hidráulica se congela [OBSERVED].",
+     "alt": "Exploradora de fieltro bajo la aurora austral junto a una tienda en la noche polar"
+    },
+    {
+     "big": "{men22}",
+     "text": "En 1915 el hielo aplastó el barco de Shackleton, el Endurance [OBSERVED]. {men22} de sus hombres esperaron unos {m45} meses en la isla Elefante, bajo dos botes volcados [OBSERVED].",
+     "alt": "Marineros de fieltro refugiados bajo botes volcados en una isla helada"
+    }
+   ],
+   "chart_e": {
+    "title": "¿Cuánto frío es eso?",
+    "sub": "grados bajo cero, °C · USDA, NSF, OMM",
+    "rows": [
+     "Congelador de casa",
+     "Polo Sur, media de un mes de invierno",
+     "Lo más frío jamás registrado: Vostok, 1983"
+    ],
+    "read": "Cómo leerlo: cada barra indica cuánto se baja de cero. Un invierno en el Polo es más de tres veces más frío que tu congelador.",
+    "note": "El récord es {vostok}, medido en la estación Vostok el 21 de julio de 1983 [OBSERVED]."
+   },
+   "m_h2": "El <em>bote</em> que fue a pedir ayuda",
+   "m_p": [
+    "Shackleton y cinco hombres navegaron en el bote salvavidas James Caird más de {miles} hasta Georgia del Sur, en abril de 1916 [OBSERVED].",
+    "El 30 de agosto de 1916 rescataron a los hombres de la isla Elefante. Los {men28} hombres del grupo del Endurance sobrevivieron; el grupo separado del mar de Ross perdió {lost3} [OBSERVED].",
+    "Amundsen había llegado al Polo el 14 de diciembre de 1911 [OBSERVED]."
+   ],
+   "v_h2": "Se puede <em>sobrevivir</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> frío extremo, casi nada de agua, meses de noche y ningún vuelo de rescate. Y una tripulación que sobrevivió a todo eso, unida.",
+    "<b>Lo que no es:</b> una promesa. Es un precedente documentado [OBSERVED]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C2": "Un congelador doméstico a {frz}.",
+    "C3": "Invierno en el Polo Sur: unos {pole} en julio, {pole_y} en el conjunto del año.",
+    "C3b": "La temperatura más baja medida en una estación: {vostok}, Vostok, 21 de julio de 1983.",
+    "C1-C3b": "Nuestro termómetro: una escala lineal, marcas calculadas en código.",
+    "C4": "Tabla de sensación térmica: la piel descubierta puede congelarse en minutos (extrapolado).",
+    "C5": "El interior es un desierto: menos de {rain} de agua al año.",
+    "C5b": "En el Polo, el agua se obtiene fundiendo el hielo con el calor de los generadores.",
+    "C6": "En el Polo el sol se pone en marzo y sale en septiembre.",
+    "C7": "Durante {months9} meses no entra ni sale ningún vuelo.",
+    "C8": "Endurance atrapado en enero de 1915, aplastado el 27 de octubre, hundido el 21 de noviembre de 1915.",
+    "C9": "{men22} hombres esperaron unos {m45} meses en la isla Elefante.",
+    "C10": "Shackleton y otros hombres, {men6} en total, navegaron más de {miles} hasta Georgia del Sur.",
+    "C11": "Los {men28} hombres del grupo del Endurance sobrevivieron; rescatados el 30 de agosto de 1916.",
+    "C12": "En la Antártida se puede sobrevivir: un precedente documentado.",
+    "C13": "Amundsen llegó al Polo Sur el 14 de diciembre de 1911."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu étais bloqué en Antarctique ?",
+   "title_html": "Et si tu étais bloqué en <em>Antarctique</em> ?",
+   "seo_title": "Et si tu étais bloqué en Antarctique ? | Affaire 033 | Pandas Lab",
+   "description": "Le froid n'est que le premier problème. L'eau est gelée, le soleil disparaît pendant des mois et les avions ne viennent plus. Puis un véritable équipage de 1916 montre qu'on peut survivre. Les preuves et toutes les sources.",
+   "lede": "Le froid n'est que le premier problème. Puis l'eau, la nuit, et les avions qui ne viennent plus. Et un véritable équipage qui est rentré chez lui.",
+   "q_h2": "Seul sur la <em>glace</em>",
+   "q_p": [
+    "Toi seul au pôle Sud, c'est un [SCENARIO]. Chaque obstacle que tu rencontres est réel : le climat et la logistique de la station du Pôle.",
+    "Un problème après l'autre, et chaque problème résolu en ouvre un pire. La réponse vient d'une histoire qui s'est vraiment passée."
+   ],
+   "q_note": "alors, peut-on survivre ? →",
+   "e_h2": "Quatre <em>pièces à conviction</em>",
+   "ex": [
+    {
+     "big": "{pole}",
+     "text": "Un hiver au pôle Sud tourne autour de {pole} en juillet ; la moyenne annuelle est d'environ {pole_y} [OBSERVED]. La peau nue peut geler en quelques minutes [ESTIMATE].",
+     "alt": "Exploratrice en feutre agenouillée dans le blizzard, soufflant sur ses gants"
+    },
+    {
+     "big": "&lt; {rain}",
+     "text": "L'intérieur est un désert : moins de {rain} d'eau par an [OBSERVED]. À la station du Pôle, l'eau potable est obtenue en faisant fondre la glace avec la chaleur de générateurs au carburant [OBSERVED].",
+     "alt": "Exploratrice en feutre faisant fondre de la neige sur un réchaud dans une tente orange"
+    },
+    {
+     "big": "MARS → SEPT",
+     "text": "Au Pôle, le soleil se couche en mars et ne se lève plus avant septembre [OBSERVED]. Pendant {months9} mois, aucun avion n'arrive : l'hydraulique gèle [OBSERVED].",
+     "alt": "Exploratrice en feutre sous l'aurore australe près d'une tente dans la nuit polaire"
+    },
+    {
+     "big": "{men22}",
+     "text": "En 1915, la glace broya le navire de Shackleton, l'Endurance [OBSERVED]. {men22} de ses hommes attendirent environ {m45} mois sur l'île de l'Éléphant, sous deux canots retournés [OBSERVED].",
+     "alt": "Marins en feutre abrités sous des canots retournés sur une île gelée"
+    }
+   ],
+   "chart_e": {
+    "title": "Il fait froid comment ?",
+    "sub": "degrés sous zéro, °C · USDA, NSF, OMM",
+    "rows": [
+     "Congélateur de la maison",
+     "Pôle Sud, moyenne d'un mois d'hiver",
+     "Le plus froid jamais mesuré : Vostok, 1983"
+    ],
+    "read": "Comment le lire : chaque barre montre jusqu'où l'on descend sous zéro. Un hiver au Pôle est plus de trois fois plus froid que ton congélateur.",
+    "note": "Le record est de {vostok}, mesuré à la station Vostok le 21 juillet 1983 [OBSERVED]."
+   },
+   "m_h2": "Le <em>canot</em> parti chercher de l'aide",
+   "m_p": [
+    "Shackleton et cinq hommes ont navigué sur le canot de sauvetage James Caird sur plus de {miles} jusqu'à la Géorgie du Sud, en avril 1916 [OBSERVED].",
+    "Le 30 août 1916, les hommes de l'île de l'Éléphant furent secourus. Les {men28} hommes du groupe de l'Endurance ont survécu ; le groupe distinct de la mer de Ross en a perdu {lost3} [OBSERVED].",
+    "Amundsen avait atteint le Pôle le 14 décembre 1911 [OBSERVED]."
+   ],
+   "v_h2": "On peut <em>survivre</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> un froid extrême, presque pas d'eau, des mois de nuit et aucun vol de secours. Et un équipage qui a survécu à tout cela, ensemble.",
+    "<b>Ce que ce n'est pas :</b> une promesse. C'est un précédent documenté [OBSERVED]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C2": "Un congélateur domestique à {frz}.",
+    "C3": "Hiver au pôle Sud : environ {pole} en juillet, {pole_y} sur l'année.",
+    "C3b": "La température la plus basse mesurée dans une station : {vostok}, Vostok, 21 juillet 1983.",
+    "C1-C3b": "Notre thermomètre : une échelle linéaire, graduations calculées dans le code.",
+    "C4": "Tableau du refroidissement éolien : la peau nue peut geler en quelques minutes (extrapolé).",
+    "C5": "L'intérieur est un désert : moins de {rain} d'eau par an.",
+    "C5b": "Au Pôle, l'eau est obtenue en faisant fondre la glace avec la chaleur des générateurs.",
+    "C6": "Au Pôle, le soleil se couche en mars et se lève en septembre.",
+    "C7": "Pendant {months9} mois, aucun vol n'arrive ni ne part.",
+    "C8": "Endurance pris dans les glaces en janvier 1915, broyé le 27 octobre, coulé le 21 novembre 1915.",
+    "C9": "{men22} hommes ont attendu environ {m45} mois sur l'île de l'Éléphant.",
+    "C10": "Shackleton et d'autres hommes, {men6} au total, ont navigué sur plus de {miles} jusqu'à la Géorgie du Sud.",
+    "C11": "Les {men28} hommes du groupe de l'Endurance ont survécu ; secourus le 30 août 1916.",
+    "C12": "On peut survivre en Antarctique : un précédent documenté.",
+    "C13": "Amundsen a atteint le pôle Sud le 14 décembre 1911."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}
