@@ -200,6 +200,19 @@ PACK_TXT = {
 }
 
 
+
+def rel_key(c):
+    """Rule (Michele, 8/12/2026): the case that came out last always goes first, on every page.
+    Released cases newest first, then the ones still to come, soonest first."""
+    import datetime
+    d = c.get("released", "9999-12-31")
+    n = int(d.replace("-", ""))
+    return (0, -n) if d <= datetime.date.today().isoformat() else (1, n)
+
+
+def by_release(cases):
+    return sorted(cases, key=lambda ce: rel_key(ce[0]))
+
 def build_case(c, engine, ui_all, env, ver, write=True, pool=None):
     num, nums = c["case"], c["numbers"]
     src = {s["claim"]: s for s in engine["sources"]}
@@ -295,7 +308,8 @@ def build_archive(cases, ui_all, env, ver):
             labels = [c["dominant_label"]] + [l for l, _ in cnt.most_common() if l != c["dominant_label"]][:1]
             files.append({"case": c["case"], "href": case_paths(c["case"])[lang], "title": c["i18n"][lang]["title"],
                           "cover": f"/img/cases/{c['case']}/{c['images']['cover']}", "labels": labels, "status": c["status"]})
-        files.sort(key=lambda f: f["case"], reverse=True)
+        rk = {c["case"]: rel_key(c) for c, _ in cases}
+        files.sort(key=lambda f: rk[f["case"]])
         page = env.get_template("archive.html").render(
             lang=lang, langs=LANGS, lang_names=LANG_NAMES, ui=ui, base=BASE, alts=alts, alts_json=js_safe(alts),
             prefix="" if lang == "en" else f"/{lang}", page_kind="archive", ver=ver,
@@ -332,7 +346,7 @@ def make_board(cases, lang, h, ui):
     by a red thread (kind 'node', with a tag naming the section). Extra evidence ('deco') is clickable too.
     Positions are % of the cork: computer x,y,w,r | phone mx,my,mw,mr. 'dsk' = computer only."""
     pre = "" if lang == "en" else f"/{lang}"
-    cs = sorted(cases, key=lambda ce: ce[0]["case"], reverse=True)
+    cs = by_release(cases)
     ds = [json.loads(f.read_text(encoding="utf-8")) for f in sorted(dossier_files(), reverse=True)]
     nodes, decos = [], []
     P = lambda x, y, w, r, mx=0, my=0, mw=0, mr=0: dict(x=x, y=y, w=w, r=r, mx=mx, my=my, mw=mw, mr=mr)
@@ -366,7 +380,7 @@ def make_board(cases, lang, h, ui):
 
 
 def make_board_old(cases, lang, h, ui):
-    cs = sorted(cases, key=lambda ce: ce[0]["case"], reverse=True)
+    cs = by_release(cases)
     items = []
     for slot, (c, _) in enumerate(cs[:2]):
         num, title = c["case"], c["i18n"][lang]["title"]
@@ -418,7 +432,7 @@ def world_files(cases, lang, key, ui, h):
     """the folders filed in one drawer: cases first (newest first), then re-checked dossiers"""
     dj = json.loads((BUILD / "dossiers.json").read_text(encoding="utf-8"))
     out = []
-    for c, _ in sorted(cases, key=lambda ce: ce[0]["case"], reverse=True):
+    for c, _ in by_release(cases):
         if c["world"] == key:
             out.append({"href": case_paths(c["case"])[lang], "img": f"/img/cases/{c['case']}/{c['images']['cover']}", "kind": ui["case"],
                         "n": c["case"], "title": c["i18n"][lang]["title"], "stamp": ui["status"][c["status"]], "navy": False, "wide": False})
@@ -461,7 +475,7 @@ def make_wall(cases, dj, lang, h, ui, hj):
     Cases use their own clipping from the video; dossiers get a clipping built in code (headline + scene photo).
     Also returns Steve's experiments: one card per case, with what Steve says when you point at it."""
     wall, exps = [], []
-    for c, _ in sorted(cases, key=lambda ce: ce[0]["case"], reverse=True):
+    for c, _ in by_release(cases):
         n, href = c["case"], case_paths(c["case"])[lang]
         clip = f"/img/cases/{n}/clip.webp" if c["images"].get("clip_src") else None
         wall.append({"kind": "case", "n": n, "href": href, "world": c["world"], "clip": clip, "img": f"/img/cases/{n}/{c['images']['cover']}",
@@ -490,7 +504,7 @@ def build_home(cases, ui_all, env, ver):
     dj = json.loads((BUILD / "dossiers.json").read_text(encoding="utf-8"))
     geo = json.loads((BUILD / "board_geometry.json").read_text(encoding="utf-8"))
     alts = home_paths()
-    latest_c, latest_e = sorted(cases, key=lambda ce: ce[0]["case"])[-1]
+    latest_c, latest_e = by_release(cases)[0]
     for lang in LANGS:
         ui = dict(ui_all[lang], worlds_nav=WORLDS_NAV[lang])
         h = hj[lang]
@@ -498,7 +512,7 @@ def build_home(cases, ui_all, env, ver):
         latest = {"case": lc["case"], "title": lc["i18n"][lang]["title"], "href": case_paths(lc["case"])[lang],
                   "cover": f"/img/cases/{lc['case']}/{lc['images']['cover']}", "label": lc["dominant_label"]}
         files = []
-        for c, _ in sorted(cases, key=lambda ce: ce[0]["case"], reverse=True):
+        for c, _ in by_release(cases):
             files.append({"href": case_paths(c["case"])[lang], "external": False, "img": f"/img/cases/{c['case']}/{c['images']['cover']}",
                           "kind": ui["case"], "n": c["case"], "title": c["i18n"][lang]["title"], "stamp": ui["status"][c["status"]], "navy": False, "wide": False})
         for d in dj["dossiers"]:
@@ -779,7 +793,7 @@ def main():
             if cl.width > 620:
                 cl = cl.resize((620, round(cl.height * 620 / cl.width)), _I.LANCZOS)
             cl.save(dst / "clip.webp", "WEBP", quality=80, method=6)
-        build_case(c, engine, ui_all, env, ver, pool=[x for x, _ in cases])
+        build_case(c, engine, ui_all, env, ver, pool=[x for x, _ in by_release(cases)])
     build_archive(cases, ui_all, env, ver)
     groups = [(archive_paths(), "0.8")] + [(case_paths(c["case"]), "0.9") for c, _ in cases]
     if "--home" in sys.argv:            # the investigation-room home replaces the old one only when asked
