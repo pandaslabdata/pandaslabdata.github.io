@@ -1,0 +1,519 @@
+{
+ "_comment": [
+  "Site page of Case 044. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case044.json and SCRIPT_EN.md."
+ ],
+ "case": "044",
+ "engine_case": "Motore Vox/cases/case044.json",
+ "world": "life",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_044/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_tundra.jpg",
+  "src_dir": "../Motore Vox/assets/case_044",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 044 - WHAT IF YOU WERE A REINDEER/044_COVER_v3.png",
+   "p_tundra.jpg": "raw/044_A_TUNDRA.png",
+   "p_coat.jpg": "raw/044_C_COAT.png",
+   "p_eye.jpg": "raw/044_D2_EYE_BLUE.png",
+   "p_uv.jpg": "raw/044_E2_SNOW_UV.png",
+   "p_hooves.jpg": "raw/044_F_HOOVES.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "033",
+  "057"
+ ],
+ "numbers": {
+  "cold": {
+   "v": 40,
+   "d": 0,
+   "u": " °C",
+   "pre": "−"
+  },
+  "hairs": {
+   "v": 1800,
+   "d": 0,
+   "pre": "~"
+  },
+  "gold": {
+   "v": 541,
+   "d": 0,
+   "u": " nm"
+  },
+  "blue": {
+   "v": 444,
+   "d": 0,
+   "u": " nm"
+  },
+  "x4": {
+   "v": 4,
+   "d": 0,
+   "u": "×"
+  },
+  "uv": {
+   "v": 372,
+   "d": 0,
+   "u": " nm"
+  },
+  "one": {
+   "v": 1,
+   "d": 0,
+   "u": "×"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C2",
+   "img": "p_coat.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_eye.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_uv.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_hooves.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C5"
+   ],
+   "axis_max": 5,
+   "axis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "axis_u": "×",
+   "rows": [
+    {
+     "val": "one",
+     "width": 1,
+     "color": "gold"
+    },
+    {
+     "val": "x4",
+     "width": 4,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C10b",
+  "C11"
+ ],
+ "source_names": {
+  "C2": "Cuyler & Øritsland 2002 · Rangifer",
+  "C3": "U.S. Fish & Wildlife Service · Caribou keep it cool",
+  "C4": "Ince et al. 2012 · BMJ",
+  "C5": "Stokkan et al. 2013 · Proc. R. Soc. B",
+  "C6": "Hogg et al. 2011 · J. Exp. Biol.",
+  "C7": "Tyler et al. 2014 · Arctic",
+  "C8": "Alaska Dept. of Fish and Game · Caribou",
+  "C9": "Smithsonian's National Zoo · Reindeer",
+  "C10": "Alaska Dept. of Fish and Game · Caribou",
+  "C10b": "Reimers, Nieminen & Tsegaye 2013 · Rangifer",
+  "C11": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C2": "full",
+  "C3": "full",
+  "C4": "full",
+  "C5": "full",
+  "C6": "abstract",
+  "C7": "full",
+  "C8": "full",
+  "C9": "full",
+  "C10": "full",
+  "C10b": "abstract",
+  "C11": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were a reindeer?",
+   "title_html": "What if you were a <em>reindeer</em>?",
+   "seo_title": "What If You Were a Reindeer? | Case 044 | Pandas Lab",
+   "description": "Hollow hairs, a nose that warms every breath, eyes that change colour and see ultraviolet. Four real upgrades, and a twist about Santa's team. The evidence and every source.",
+   "lede": "You wake up in the Arctic in December, at minus forty, with no sunrise for weeks. Luckily, you are now a reindeer.",
+   "q_h2": "Waking up in the <em>Arctic</em>",
+   "q_p": [
+    "In inland Arctic Norway or Alaska, a December night can drop to {cold}, and above the Arctic Circle the Sun does not rise for weeks [SCENARIO].",
+    "An unprotected human body would not last the night. We checked what a reindeer body brings to the cold, upgrade by upgrade."
+   ],
+   "q_note": "so what does a reindeer have? →",
+   "e_h2": "Four <em>upgrades</em>",
+   "ex": [
+    {
+     "big": "{hairs}",
+     "text": "Your coat: the long guard hairs are hollow and full of air, about {hairs} hairs per square centimetre [OBSERVED].",
+     "alt": "Close-up of thick felt reindeer fur in the snow"
+    },
+    {
+     "big": "{x4}",
+     "text": "Your eyes: in winter they turn from gold to deep blue, and the signal from the retina is more than {x4} stronger [OBSERVED].",
+     "alt": "Felt reindeer eye glowing deep blue in the dark"
+    },
+    {
+     "big": "{uv}",
+     "text": "They also see ultraviolet, with a peak at {uv} [OBSERVED]. Lichen, your food, may stand out dark against the snow [HYPOTHESIS].",
+     "alt": "Snowy felt landscape seen in ultraviolet, with dark patches of lichen"
+    },
+    {
+     "big": "Hooves",
+     "text": "Your hooves: wide and concave, they hold you up on snow and dig craters down to the lichen [OBSERVED].",
+     "alt": "Felt reindeer hooves digging through deep snow"
+    }
+   ],
+   "chart_e": {
+    "title": "Eyes for the dark",
+    "sub": "signal from the retina, summer = 1 · Stokkan et al. 2013",
+    "rows": [
+     "Summer eye, gold",
+     "Winter eye, deep blue"
+    ],
+    "read": "How to read it: in the dark months the reindeer eye sends a signal more than four times stronger [OBSERVED].",
+    "note": "The tapetum reflects at {gold} in summer and {blue} in winter [OBSERVED]."
+   },
+   "m_h2": "The <em>twist</em> on December 24",
+   "m_p": [
+    "Both males and females grow antlers. Big bulls drop theirs from late October, while pregnant females keep them until calving in late May or June [OBSERVED].",
+    "So on December 24, a team with full antlers is most likely female [ESTIMATE]. Young males are possible too.",
+    "Your nose warms every breath and is packed with blood vessels: on a thermal camera it glows [OBSERVED]. Your feet click as you walk, and scientists think it keeps the herd together [HYPOTHESIS]."
+   ],
+   "v_h2": "Built for the <em>dark</em>.",
+   "v_p": [
+    "<b>What we know:</b> hollow hairs, a heat-saving nose, eyes that change colour and shovel hooves are all measured.",
+    "<b>What it means:</b> a reindeer is made for the polar night. And Santa's antlered team is most likely made of females [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C2": "Hollow, air-filled guard hairs; about {hairs} hairs per square centimetre in the winter coat.",
+    "C3": "The nose warms the air coming in and cools the air going out.",
+    "C4": "The nose has a dense network of tiny blood vessels and looks warm on thermal images (small study).",
+    "C5": "The back of the eye is gold in summer ({gold}) and deep blue in winter ({blue}); the winter signal is more than {x4} larger.",
+    "C6": "The reindeer retina responds to ultraviolet, with a peak at {uv}.",
+    "C7": "Lichen and wolf fur absorb ultraviolet and may stand out against the snow.",
+    "C8": "Wide, concave hooves support the animal on snow and dig down to lichen.",
+    "C9": "The click comes from tendons in the feet; it is thought to keep the herd together.",
+    "C10": "Both sexes grow antlers; big bulls shed them from late October, pregnant females keep them until calving.",
+    "C10b": "When female reindeer drop their antlers, compared with calving.",
+    "C11": "Our year wheel: typical antler months for each sex; on December 24, most likely females."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se fossi una renna?",
+   "title_html": "E se fossi una <em>renna</em>?",
+   "seo_title": "E se fossi una renna? | Caso 044 | Pandas Lab",
+   "description": "Peli cavi, un naso che scalda ogni respiro, occhi che cambiano colore e vedono l'ultravioletto. Quattro potenziamenti veri e una sorpresa sulla squadra di Babbo Natale. Le prove e tutte le fonti.",
+   "lede": "Ti svegli nell'Artico a dicembre, a meno quaranta, senza un'alba per settimane. Per fortuna adesso sei una renna.",
+   "q_h2": "Risveglio nell'<em>Artico</em>",
+   "q_p": [
+    "Nell'entroterra artico della Norvegia o in Alaska una notte di dicembre può scendere a {cold}, e oltre il Circolo polare il Sole non sorge per settimane [SCENARIO].",
+    "Un corpo umano senza protezione non arriverebbe al mattino. Abbiamo controllato cosa porta al freddo il corpo di una renna, un potenziamento alla volta."
+   ],
+   "q_note": "e cos'ha una renna? →",
+   "e_h2": "Quattro <em>potenziamenti</em>",
+   "ex": [
+    {
+     "big": "{hairs}",
+     "text": "Il tuo mantello: i peli lunghi di copertura sono cavi e pieni d'aria, circa {hairs} peli per centimetro quadrato [OBSERVED].",
+     "alt": "Primo piano di una folta pelliccia di renna in feltro nella neve"
+    },
+    {
+     "big": "{x4}",
+     "text": "I tuoi occhi: d'inverno passano dall'oro al blu intenso, e il segnale della retina diventa più di {x4} più forte [OBSERVED].",
+     "alt": "Occhio di renna in feltro che brilla di blu intenso nel buio"
+    },
+    {
+     "big": "{uv}",
+     "text": "Vedono anche l'ultravioletto, con un picco a {uv} [OBSERVED]. Il lichene, il tuo cibo, potrebbe risaltare scuro sulla neve [HYPOTHESIS].",
+     "alt": "Paesaggio innevato in feltro visto nell'ultravioletto, con macchie scure di lichene"
+    },
+    {
+     "big": "Zoccoli",
+     "text": "I tuoi zoccoli: larghi e concavi, ti tengono a galla sulla neve e scavano buche fino al lichene [OBSERVED].",
+     "alt": "Zoccoli di renna in feltro che scavano nella neve alta"
+    }
+   ],
+   "chart_e": {
+    "title": "Occhi per il buio",
+    "sub": "segnale della retina, estate = 1 · Stokkan et al. 2013",
+    "rows": [
+     "Occhio d'estate, oro",
+     "Occhio d'inverno, blu intenso"
+    ],
+    "read": "Come si legge: nei mesi bui l'occhio della renna manda un segnale più di quattro volte più forte [OBSERVED].",
+    "note": "Il fondo dell'occhio riflette a {gold} d'estate e a {blue} d'inverno [OBSERVED]."
+   },
+   "m_h2": "La <em>sorpresa</em> del 24 dicembre",
+   "m_p": [
+    "Le corna crescono sia ai maschi sia alle femmine. I maschi adulti le perdono da fine ottobre, mentre le femmine gravide le tengono fino al parto, tra fine maggio e giugno [OBSERVED].",
+    "Così il 24 dicembre una squadra con le corna al completo è molto probabilmente femminile [ESTIMATE]. Possibili anche maschi giovani.",
+    "Il tuo naso scalda ogni respiro ed è pieno di vasi sanguigni: in una termocamera si illumina [OBSERVED]. I tuoi piedi fanno clic mentre cammini, e gli scienziati pensano che aiuti il branco a restare unito [HYPOTHESIS]."
+   ],
+   "v_h2": "Fatte per il <em>buio</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> peli cavi, un naso che risparmia calore, occhi che cambiano colore e zoccoli a pala sono tutti misurati.",
+    "<b>Cosa significa:</b> la renna è fatta per la notte polare. E la squadra con le corna di Babbo Natale è molto probabilmente femminile [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C2": "Peli di copertura cavi e pieni d'aria; circa {hairs} peli per centimetro quadrato nel mantello invernale.",
+    "C3": "Il naso scalda l'aria che entra e raffredda quella che esce.",
+    "C4": "Il naso ha una fitta rete di piccoli vasi sanguigni e appare caldo nelle immagini termiche (studio piccolo).",
+    "C5": "Il fondo dell'occhio è oro d'estate ({gold}) e blu intenso d'inverno ({blue}); il segnale invernale è più di {x4} più grande.",
+    "C6": "La retina della renna risponde all'ultravioletto, con un picco a {uv}.",
+    "C7": "Lichene e pelo di lupo assorbono l'ultravioletto e potrebbero risaltare sulla neve.",
+    "C8": "Zoccoli larghi e concavi sostengono l'animale sulla neve e scavano fino al lichene.",
+    "C9": "Il clic viene dai tendini dei piedi; si pensa che aiuti il branco a restare unito.",
+    "C10": "Le corna crescono ai due sessi; i maschi adulti le perdono da fine ottobre, le femmine gravide le tengono fino al parto.",
+    "C10b": "Quando le femmine di renna perdono le corna, rispetto al parto.",
+    "C11": "La nostra ruota dell'anno: i mesi tipici delle corna per sesso; il 24 dicembre, molto probabilmente femmine."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du ein Rentier wärst?",
+   "title_html": "Was wäre, wenn du ein <em>Rentier</em> wärst?",
+   "seo_title": "Was wäre, wenn du ein Rentier wärst? | Fall 044 | Pandas Lab",
+   "description": "Hohle Haare, eine Nase, die jeden Atemzug wärmt, Augen, die die Farbe wechseln und Ultraviolett sehen. Vier echte Upgrades und eine Wendung zum Gespann des Weihnachtsmanns. Die Beweise und alle Quellen.",
+   "lede": "Du wachst im Dezember in der Arktis auf, bei minus vierzig, ohne Sonnenaufgang für Wochen. Zum Glück bist du jetzt ein Rentier.",
+   "q_h2": "Aufwachen in der <em>Arktis</em>",
+   "q_p": [
+    "Im arktischen Inland Norwegens oder in Alaska kann eine Dezembernacht auf {cold} fallen, und nördlich des Polarkreises geht die Sonne wochenlang nicht auf [SCENARIO].",
+    "Ein ungeschützter menschlicher Körper würde die Nacht nicht überstehen. Wir haben geprüft, was ein Rentierkörper gegen die Kälte mitbringt, Upgrade für Upgrade."
+   ],
+   "q_note": "und was hat ein Rentier? →",
+   "e_h2": "Vier <em>Upgrades</em>",
+   "ex": [
+    {
+     "big": "{hairs}",
+     "text": "Dein Fell: Die langen Deckhaare sind hohl und voller Luft, etwa {hairs} Haare pro Quadratzentimeter [OBSERVED].",
+     "alt": "Nahaufnahme von dichtem Rentierfell aus Filz im Schnee"
+    },
+    {
+     "big": "{x4}",
+     "text": "Deine Augen: Im Winter wechseln sie von Gold zu tiefem Blau, und das Signal der Netzhaut wird mehr als {x4} stärker [OBSERVED].",
+     "alt": "Rentierauge aus Filz, das im Dunkeln tiefblau leuchtet"
+    },
+    {
+     "big": "{uv}",
+     "text": "Sie sehen auch Ultraviolett, mit einem Maximum bei {uv} [OBSERVED]. Flechten, dein Futter, könnten sich dunkel vom Schnee abheben [HYPOTHESIS].",
+     "alt": "Verschneite Filzlandschaft im Ultraviolett, mit dunklen Flechtenflecken"
+    },
+    {
+     "big": "Hufe",
+     "text": "Deine Hufe: breit und hohl, tragen sie dich auf dem Schnee und graben Mulden bis zu den Flechten [OBSERVED].",
+     "alt": "Rentierhufe aus Filz graben sich durch tiefen Schnee"
+    }
+   ],
+   "chart_e": {
+    "title": "Augen für das Dunkel",
+    "sub": "Signal der Netzhaut, Sommer = 1 · Stokkan et al. 2013",
+    "rows": [
+     "Sommerauge, golden",
+     "Winterauge, tiefblau"
+    ],
+    "read": "So liest du es: In den dunklen Monaten sendet das Rentierauge ein mehr als viermal stärkeres Signal [OBSERVED].",
+    "note": "Der Augenhintergrund reflektiert im Sommer bei {gold} und im Winter bei {blue} [OBSERVED]."
+   },
+   "m_h2": "Die <em>Wendung</em> am 24. Dezember",
+   "m_p": [
+    "Männchen und Weibchen tragen beide Geweihe. Große Bullen werfen ihres ab Ende Oktober ab, trächtige Weibchen behalten es bis zur Geburt Ende Mai oder im Juni [OBSERVED].",
+    "Ein Gespann mit vollem Geweih am 24. Dezember ist also höchstwahrscheinlich weiblich [ESTIMATE]. Auch junge Männchen sind möglich.",
+    "Deine Nase wärmt jeden Atemzug und ist voller Blutgefäße: Auf einer Wärmebildkamera leuchtet sie [OBSERVED]. Deine Füße klicken beim Gehen, und Forscher glauben, dass das die Herde zusammenhält [HYPOTHESIS]."
+   ],
+   "v_h2": "Gemacht für das <em>Dunkel</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Hohle Haare, eine wärmesparende Nase, Augen, die die Farbe wechseln, und Schaufelhufe sind alle gemessen.",
+    "<b>Was es bedeutet:</b> Ein Rentier ist für die Polarnacht gebaut. Und das Gespann mit Geweih des Weihnachtsmanns ist höchstwahrscheinlich weiblich [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C2": "Hohle, luftgefüllte Deckhaare; etwa {hairs} Haare pro Quadratzentimeter im Winterfell.",
+    "C3": "Die Nase wärmt die einströmende Luft und kühlt die ausströmende.",
+    "C4": "Die Nase hat ein dichtes Netz feiner Blutgefäße und wirkt auf Wärmebildern warm (kleine Studie).",
+    "C5": "Der Augenhintergrund ist im Sommer golden ({gold}) und im Winter tiefblau ({blue}); das Wintersignal ist mehr als {x4} größer.",
+    "C6": "Die Netzhaut des Rentiers reagiert auf Ultraviolett, mit einem Maximum bei {uv}.",
+    "C7": "Flechten und Wolfsfell absorbieren Ultraviolett und könnten sich vom Schnee abheben.",
+    "C8": "Breite, hohle Hufe tragen das Tier auf Schnee und graben bis zu den Flechten.",
+    "C9": "Das Klicken kommt von Sehnen in den Füßen; man vermutet, dass es die Herde zusammenhält.",
+    "C10": "Beide Geschlechter tragen Geweihe; große Bullen werfen sie ab Ende Oktober ab, trächtige Weibchen behalten sie bis zur Geburt.",
+    "C10b": "Wann weibliche Rentiere ihr Geweih abwerfen, verglichen mit der Geburt.",
+    "C11": "Unser Jahresrad: typische Geweihmonate je Geschlecht; am 24. Dezember höchstwahrscheinlich Weibchen."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si fueras un reno?",
+   "title_html": "¿Y si fueras un <em>reno</em>?",
+   "seo_title": "¿Y si fueras un reno? | Caso 044 | Pandas Lab",
+   "description": "Pelos huecos, una nariz que calienta cada respiración, ojos que cambian de color y ven el ultravioleta. Cuatro mejoras reales y una sorpresa sobre el equipo de Papá Noel. Las pruebas y todas las fuentes.",
+   "lede": "Te despiertas en el Ártico en diciembre, a cuarenta bajo cero, sin amanecer durante semanas. Por suerte, ahora eres un reno.",
+   "q_h2": "Despertar en el <em>Ártico</em>",
+   "q_p": [
+    "En el interior ártico de Noruega o en Alaska una noche de diciembre puede bajar a {cold}, y al norte del círculo polar el Sol no sale durante semanas [SCENARIO].",
+    "Un cuerpo humano sin protección no aguantaría la noche. Comprobamos qué aporta al frío el cuerpo de un reno, mejora a mejora."
+   ],
+   "q_note": "¿y qué tiene un reno? →",
+   "e_h2": "Cuatro <em>mejoras</em>",
+   "ex": [
+    {
+     "big": "{hairs}",
+     "text": "Tu pelaje: los pelos largos de cobertura son huecos y están llenos de aire, unos {hairs} pelos por centímetro cuadrado [OBSERVED].",
+     "alt": "Primer plano de un denso pelaje de reno de fieltro en la nieve"
+    },
+    {
+     "big": "{x4}",
+     "text": "Tus ojos: en invierno pasan del dorado al azul intenso, y la señal de la retina se vuelve más de {x4} más fuerte [OBSERVED].",
+     "alt": "Ojo de reno de fieltro brillando en azul intenso en la oscuridad"
+    },
+    {
+     "big": "{uv}",
+     "text": "También ven el ultravioleta, con un pico en {uv} [OBSERVED]. El liquen, tu comida, podría destacar oscuro sobre la nieve [HYPOTHESIS].",
+     "alt": "Paisaje nevado de fieltro visto en ultravioleta, con manchas oscuras de liquen"
+    },
+    {
+     "big": "Pezuñas",
+     "text": "Tus pezuñas: anchas y cóncavas, te sostienen sobre la nieve y cavan hoyos hasta el liquen [OBSERVED].",
+     "alt": "Pezuñas de reno de fieltro cavando en la nieve profunda"
+    }
+   ],
+   "chart_e": {
+    "title": "Ojos para la oscuridad",
+    "sub": "señal de la retina, verano = 1 · Stokkan et al. 2013",
+    "rows": [
+     "Ojo de verano, dorado",
+     "Ojo de invierno, azul intenso"
+    ],
+    "read": "Cómo leerlo: en los meses oscuros el ojo del reno envía una señal más de cuatro veces más fuerte [OBSERVED].",
+    "note": "El fondo del ojo refleja a {gold} en verano y a {blue} en invierno [OBSERVED]."
+   },
+   "m_h2": "La <em>sorpresa</em> del 24 de diciembre",
+   "m_p": [
+    "Tanto machos como hembras tienen cuernas. Los machos adultos las pierden desde finales de octubre, mientras que las hembras preñadas las conservan hasta el parto, entre finales de mayo y junio [OBSERVED].",
+    "Así que el 24 de diciembre un equipo con las cuernas completas es muy probablemente femenino [ESTIMATE]. También podrían ser machos jóvenes.",
+    "Tu nariz calienta cada respiración y está llena de vasos sanguíneos: en una cámara térmica brilla [OBSERVED]. Tus pies hacen clic al caminar, y los científicos creen que mantiene unida a la manada [HYPOTHESIS]."
+   ],
+   "v_h2": "Hechos para la <em>oscuridad</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> pelos huecos, una nariz que ahorra calor, ojos que cambian de color y pezuñas como palas están todos medidos.",
+    "<b>Lo que significa:</b> el reno está hecho para la noche polar. Y el equipo con cuernas de Papá Noel es muy probablemente femenino [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C2": "Pelos de cobertura huecos y llenos de aire; unos {hairs} pelos por centímetro cuadrado en el pelaje de invierno.",
+    "C3": "La nariz calienta el aire que entra y enfría el que sale.",
+    "C4": "La nariz tiene una densa red de pequeños vasos sanguíneos y se ve caliente en imágenes térmicas (estudio pequeño).",
+    "C5": "El fondo del ojo es dorado en verano ({gold}) y azul intenso en invierno ({blue}); la señal de invierno es más de {x4} mayor.",
+    "C6": "La retina del reno responde al ultravioleta, con un pico en {uv}.",
+    "C7": "El liquen y el pelo de lobo absorben el ultravioleta y podrían destacar sobre la nieve.",
+    "C8": "Pezuñas anchas y cóncavas sostienen al animal sobre la nieve y cavan hasta el liquen.",
+    "C9": "El clic viene de tendones de los pies; se cree que mantiene unida a la manada.",
+    "C10": "Los dos sexos tienen cuernas; los machos adultos las pierden desde finales de octubre, las hembras preñadas las conservan hasta el parto.",
+    "C10b": "Cuándo pierden las cuernas las hembras de reno, en relación con el parto.",
+    "C11": "Nuestra rueda del año: los meses típicos de las cuernas por sexo; el 24 de diciembre, muy probablemente hembras."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu étais un renne ?",
+   "title_html": "Et si tu étais un <em>renne</em> ?",
+   "seo_title": "Et si tu étais un renne ? | Cas 044 | Pandas Lab",
+   "description": "Des poils creux, un nez qui réchauffe chaque respiration, des yeux qui changent de couleur et voient l'ultraviolet. Quatre vrais atouts et une surprise sur l'attelage du père Noël. Les preuves et toutes les sources.",
+   "lede": "Tu te réveilles dans l'Arctique en décembre, à moins quarante, sans lever de soleil pendant des semaines. Heureusement, tu es maintenant un renne.",
+   "q_h2": "Réveil dans l'<em>Arctique</em>",
+   "q_p": [
+    "À l'intérieur des terres arctiques de Norvège ou en Alaska, une nuit de décembre peut descendre à {cold}, et au-delà du cercle polaire le Soleil ne se lève pas pendant des semaines [SCENARIO].",
+    "Un corps humain sans protection ne passerait pas la nuit. Nous avons vérifié ce que le corps d'un renne apporte contre le froid, atout par atout."
+   ],
+   "q_note": "et qu'a donc un renne ? →",
+   "e_h2": "Quatre <em>atouts</em>",
+   "ex": [
+    {
+     "big": "{hairs}",
+     "text": "Ton pelage : les longs poils de jarre sont creux et remplis d'air, environ {hairs} poils par centimètre carré [OBSERVED].",
+     "alt": "Gros plan d'une épaisse fourrure de renne en feutre dans la neige"
+    },
+    {
+     "big": "{x4}",
+     "text": "Tes yeux : en hiver ils passent de l'or au bleu profond, et le signal de la rétine devient plus de {x4} plus fort [OBSERVED].",
+     "alt": "Œil de renne en feutre brillant d'un bleu profond dans le noir"
+    },
+    {
+     "big": "{uv}",
+     "text": "Ils voient aussi l'ultraviolet, avec un pic à {uv} [OBSERVED]. Le lichen, ta nourriture, pourrait ressortir en sombre sur la neige [HYPOTHESIS].",
+     "alt": "Paysage enneigé en feutre vu en ultraviolet, avec des taches sombres de lichen"
+    },
+    {
+     "big": "Sabots",
+     "text": "Tes sabots : larges et concaves, ils te portent sur la neige et creusent des cratères jusqu'au lichen [OBSERVED].",
+     "alt": "Sabots de renne en feutre creusant dans la neige épaisse"
+    }
+   ],
+   "chart_e": {
+    "title": "Des yeux pour le noir",
+    "sub": "signal de la rétine, été = 1 · Stokkan et al. 2013",
+    "rows": [
+     "Œil d'été, doré",
+     "Œil d'hiver, bleu profond"
+    ],
+    "read": "Comment le lire : pendant les mois sombres, l'œil du renne envoie un signal plus de quatre fois plus fort [OBSERVED].",
+    "note": "Le fond de l'œil réfléchit à {gold} en été et à {blue} en hiver [OBSERVED]."
+   },
+   "m_h2": "La <em>surprise</em> du 24 décembre",
+   "m_p": [
+    "Mâles et femelles portent des bois. Les grands mâles perdent les leurs dès fin octobre, tandis que les femelles gestantes les gardent jusqu'à la mise bas, fin mai ou en juin [OBSERVED].",
+    "Le 24 décembre, un attelage aux bois complets est donc très probablement féminin [ESTIMATE]. De jeunes mâles restent possibles.",
+    "Ton nez réchauffe chaque respiration et il est plein de vaisseaux sanguins : sur une caméra thermique, il brille [OBSERVED]. Tes pieds cliquettent quand tu marches, et les scientifiques pensent que cela garde le troupeau uni [HYPOTHESIS]."
+   ],
+   "v_h2": "Faits pour le <em>noir</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> poils creux, nez qui économise la chaleur, yeux qui changent de couleur et sabots en pelle sont tous mesurés.",
+    "<b>Ce que cela signifie :</b> le renne est fait pour la nuit polaire. Et l'attelage à bois du père Noël est très probablement féminin [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C2": "Poils de jarre creux et remplis d'air ; environ {hairs} poils par centimètre carré dans le pelage d'hiver.",
+    "C3": "Le nez réchauffe l'air qui entre et refroidit celui qui sort.",
+    "C4": "Le nez a un réseau dense de petits vaisseaux sanguins et paraît chaud en imagerie thermique (petite étude).",
+    "C5": "Le fond de l'œil est doré en été ({gold}) et bleu profond en hiver ({blue}) ; le signal d'hiver est plus de {x4} plus grand.",
+    "C6": "La rétine du renne réagit à l'ultraviolet, avec un pic à {uv}.",
+    "C7": "Le lichen et la fourrure du loup absorbent l'ultraviolet et pourraient ressortir sur la neige.",
+    "C8": "Des sabots larges et concaves portent l'animal sur la neige et creusent jusqu'au lichen.",
+    "C9": "Le cliquetis vient de tendons des pieds ; on pense qu'il garde le troupeau uni.",
+    "C10": "Les deux sexes portent des bois ; les grands mâles les perdent dès fin octobre, les femelles gestantes les gardent jusqu'à la mise bas.",
+    "C10b": "Quand les femelles renne perdent leurs bois, par rapport à la mise bas.",
+    "C11": "Notre roue de l'année : les mois typiques des bois selon le sexe ; le 24 décembre, très probablement des femelles."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-21"
+}

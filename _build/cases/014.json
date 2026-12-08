@@ -1,0 +1,478 @@
+{
+ "_comment": [
+  "Site page of Case 014. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case014.json and SCRIPT_EN.md."
+ ],
+ "case": "014",
+ "engine_case": "Motore Vox/cases/case014.json",
+ "world": "history",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_014/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_trench.jpg",
+  "src_dir": "../Motore Vox/assets/case_014",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 014 - WHAT IF YOU WERE IN THE TRENCHES IN 1914/014_COVER_v3.png",
+   "p_trench.jpg": "raw/014_A_TRENCH.png",
+   "p_lit.jpg": "raw/014_B2_PARAPET_LIT.png",
+   "p_handshake.jpg": "raw/014_C_HANDSHAKE.png",
+   "p_kick.jpg": "raw/014_E_KICKABOUT.png",
+   "p_empty.jpg": "raw/014_G_EMPTY.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "020",
+  "034"
+ ],
+ "numbers": {
+  "men": {
+   "v": 100000,
+   "d": 0,
+   "pre": "~"
+  },
+  "before": {
+   "v": 150,
+   "d": 0
+  },
+  "after": {
+   "v": 1417,
+   "d": 0
+  },
+  "dead": {
+   "v": 79,
+   "d": 0
+  },
+  "pct": {
+   "v": 9.6,
+   "d": 1,
+   "u": "%"
+  },
+  "war": {
+   "v": 1567,
+   "d": 0
+  },
+  "score": {
+   "raw": "3–2"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C8",
+   "img": "p_lit.jpg"
+  },
+  {
+   "claim": "C3",
+   "img": "p_handshake.jpg"
+  },
+  {
+   "claim": "C13",
+   "img": "p_kick.jpg"
+  },
+  {
+   "claim": "C17",
+   "img": "p_empty.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C19"
+   ],
+   "axis_max": 1500,
+   "axis": [
+    0,
+    500,
+    1000,
+    1500
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "before",
+     "width": 150,
+     "color": "gold"
+    },
+    {
+     "val": "after",
+     "width": 1417,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C3",
+  "C8",
+  "C13",
+  "C14",
+  "C17",
+  "C19"
+ ],
+ "source_names": {
+  "C1": "The Gazette · The Christmas truce",
+  "C3": "CWGC · Peace in no man's land",
+  "C8": "Mike Dash · The Christmas truce",
+  "C13": "The Long, Long Trail · Legends, myths and realities",
+  "C14": "Football and the First World War · The Christmas truce and football",
+  "C17": "J. Riley · The second Christmas truce",
+  "C19": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "full",
+  "C3": "full",
+  "C8": "full",
+  "C13": "full",
+  "C14": "full",
+  "C17": "full",
+  "C19": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were in the trenches on Christmas Eve, 1914?",
+   "title_html": "What if you were in the <em>trenches</em> on Christmas Eve, 1914?",
+   "seo_title": "What If You Were in the Trenches on Christmas Eve, 1914? | Case 014 | Pandas Lab",
+   "description": "Candles on the enemy parapet, Silent Night sung across no man's land, handshakes at dawn. What really happened in the Christmas truce, and was there a football match? The evidence and every source.",
+   "lede": "You are a British soldier in a frozen trench in Flanders. It is Christmas Eve, 1914, and the enemy is a few hundred metres away.",
+   "q_h2": "A night in <em>no man's land</em>",
+   "q_p": [
+    "After weeks of rain, a sudden hard frost has turned the mud to stone. Across no man's land, the German trenches are dark [SCENARIO].",
+    "Then lights appear, and the singing starts. We followed the truce hour by hour and checked every story against the sources."
+   ],
+   "q_note": "so what happened next? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "Stille Nacht",
+     "text": "The lights: small Christmas trees with candles on the German parapets, then carols. Both sides sang [OBSERVED].",
+     "alt": "Felt Christmas trees with candles glowing on a trench parapet at night"
+    },
+    {
+     "big": "{men}",
+     "text": "On Christmas Day men climbed out unarmed, shook hands and traded cigarettes, chocolate and buttons. An estimated {men} men stopped fighting, mostly British and German [ESTIMATE].",
+     "alt": "Two felt soldiers shaking hands in no man's land"
+    },
+    {
+     "big": "{score}?",
+     "text": "Football: kickabouts on the frozen ground are well recorded. A real match with a score, Germany {score}, rests on a single German account [OBSERVED].",
+     "alt": "Felt soldiers kicking a ball on a frozen field, no goals, no referee"
+    },
+    {
+     "big": "1915",
+     "text": "It never happened again on that scale. In 1915 there was only a small truce, followed by a court-martial [OBSERVED].",
+     "alt": "An empty no man's land under snow, a year later"
+    }
+   ],
+   "chart_e": {
+    "title": "The hourglass of the war",
+    "sub": "days of war, 28 July 1914 → 11 November 1918 · date arithmetic",
+    "rows": [
+     "Before the truce",
+     "Still to come"
+    ],
+    "read": "How to read it: the truce came after {before} days. Only {pct} of the war had passed [OBSERVED].",
+    "note": "From 25 December 1914 to 11 November 1918: {after} more days [OBSERVED]."
+   },
+   "m_h2": "The <em>truth</em> about the match",
+   "m_p": [
+    "Men from both sides also buried their dead together, side by side, during the truce [OBSERVED].",
+    "The famous Germany {score} comes from one German officer, Lt Johannes Niemann. No British war diary confirms it [HYPOTHESIS].",
+    "The truce was not everywhere: {dead} Commonwealth soldiers died on Christmas Day 1914 [OBSERVED]."
+   ],
+   "v_h2": "Kickabouts yes, a <em>match</em> unproven.",
+   "v_p": [
+    "<b>What we know:</b> the lights, the carols, the handshakes, the gifts and the joint burials are all well documented.",
+    "<b>What it means:</b> then the orders came, no more truces, and the war went on for {after} more days [OBSERVED]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Unofficial truces from 24 to 26 December 1914, with joint burials of the dead.",
+    "C3": "About {men} men took part; it was not universal, and {dead} Commonwealth soldiers died on Christmas Day 1914.",
+    "C8": "Christmas trees on German parapets, carols, and a sudden hard frost.",
+    "C13": "Kickabouts happened; the match with a score rests on one German account.",
+    "C14": "Germany {score}: the account of Lt Johannes Niemann; no British war diary confirms it.",
+    "C17": "Christmas 1915: a small truce and a court-martial; little or nothing in 1916, none in 1917.",
+    "C19": "Our date arithmetic: {after} days from 25 December 1914 to 11 November 1918; the war lasted {war} days, the truce came at {pct}."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se fossi stato in trincea la vigilia di Natale del 1914?",
+   "title_html": "E se fossi stato in <em>trincea</em> la vigilia di Natale del 1914?",
+   "seo_title": "E se fossi stato in trincea la vigilia di Natale del 1914? | Caso 014 | Pandas Lab",
+   "description": "Candele sul parapetto nemico, Stille Nacht cantata nella terra di nessuno, strette di mano all'alba. Cosa successe davvero nella tregua di Natale, e ci fu una partita di calcio? Le prove e tutte le fonti.",
+   "lede": "Sei un soldato britannico in una trincea gelata nelle Fiandre. È la vigilia di Natale del 1914 e il nemico è a poche centinaia di metri.",
+   "q_h2": "Una notte nella <em>terra di nessuno</em>",
+   "q_p": [
+    "Dopo settimane di pioggia, un gelo improvviso ha trasformato il fango in pietra. Oltre la terra di nessuno, le trincee tedesche sono buie [SCENARIO].",
+    "Poi compaiono delle luci, e qualcuno comincia a cantare. Abbiamo seguito la tregua ora per ora e verificato ogni racconto con le fonti."
+   ],
+   "q_note": "e poi cosa successe? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "Stille Nacht",
+     "text": "Le luci: piccoli alberi di Natale con le candele sui parapetti tedeschi, poi i canti. Cantarono tutte e due le parti [OBSERVED].",
+     "alt": "Alberi di Natale in feltro con candele accese sul parapetto di una trincea di notte"
+    },
+    {
+     "big": "{men}",
+     "text": "Il giorno di Natale gli uomini uscirono disarmati, si strinsero la mano e si scambiarono sigarette, cioccolato e bottoni. Si stima che {men} uomini smisero di combattere, soprattutto britannici e tedeschi [ESTIMATE].",
+     "alt": "Due soldati in feltro che si stringono la mano nella terra di nessuno"
+    },
+    {
+     "big": "{score}?",
+     "text": "Il calcio: le partitelle sul terreno gelato sono ben documentate. Una vera partita con un risultato, Germania {score}, si basa su un solo racconto tedesco [OBSERVED].",
+     "alt": "Soldati in feltro che calciano un pallone su un campo gelato, senza porte né arbitro"
+    },
+    {
+     "big": "1915",
+     "text": "Non successe mai più su quella scala. Nel 1915 ci fu solo una piccola tregua, seguita da una corte marziale [OBSERVED].",
+     "alt": "La terra di nessuno vuota sotto la neve, un anno dopo"
+    }
+   ],
+   "chart_e": {
+    "title": "La clessidra della guerra",
+    "sub": "giorni di guerra, 28 luglio 1914 → 11 novembre 1918 · calcolo sulle date",
+    "rows": [
+     "Prima della tregua",
+     "Ancora da venire"
+    ],
+    "read": "Come si legge: la tregua arrivò dopo {before} giorni. Era passato solo il {pct} della guerra [OBSERVED].",
+    "note": "Dal 25 dicembre 1914 all'11 novembre 1918: altri {after} giorni [OBSERVED]."
+   },
+   "m_h2": "La <em>verità</em> sulla partita",
+   "m_p": [
+    "Durante la tregua gli uomini dei due fronti seppellirono anche i loro morti insieme, fianco a fianco [OBSERVED].",
+    "Il famoso Germania {score} viene da un solo ufficiale tedesco, il tenente Johannes Niemann. Nessun diario di guerra britannico lo conferma [HYPOTHESIS].",
+    "La tregua non ci fu ovunque: {dead} soldati del Commonwealth morirono il giorno di Natale del 1914 [OBSERVED]."
+   ],
+   "v_h2": "Partitelle sì, una <em>partita</em> non provata.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> le luci, i canti, le strette di mano, i regali e le sepolture comuni sono tutti ben documentati.",
+    "<b>Cosa significa:</b> poi arrivarono gli ordini, basta tregue, e la guerra andò avanti per altri {after} giorni [OBSERVED]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Tregue non ufficiali dal 24 al 26 dicembre 1914, con sepolture comuni dei caduti.",
+    "C3": "Parteciparono circa {men} uomini; non fu ovunque, e {dead} soldati del Commonwealth morirono il giorno di Natale del 1914.",
+    "C8": "Alberi di Natale sui parapetti tedeschi, canti e un gelo improvviso.",
+    "C13": "Le partitelle ci furono; la partita con un risultato si basa su un solo racconto tedesco.",
+    "C14": "Germania {score}: il racconto del tenente Johannes Niemann; nessun diario di guerra britannico lo conferma.",
+    "C17": "Natale 1915: una piccola tregua e una corte marziale; poco o niente nel 1916, nessuna nel 1917.",
+    "C19": "Il nostro calcolo sulle date: {after} giorni dal 25 dicembre 1914 all'11 novembre 1918; la guerra durò {war} giorni, la tregua arrivò al {pct}."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du an Heiligabend 1914 im Schützengraben wärst?",
+   "title_html": "Was wäre, wenn du an Heiligabend 1914 im <em>Schützengraben</em> wärst?",
+   "seo_title": "Was wäre, wenn du an Heiligabend 1914 im Schützengraben wärst? | Fall 014 | Pandas Lab",
+   "description": "Kerzen auf der feindlichen Brustwehr, Stille Nacht über dem Niemandsland, Händeschütteln im Morgengrauen. Was beim Weihnachtsfrieden wirklich geschah, und gab es ein Fußballspiel? Die Beweise und alle Quellen.",
+   "lede": "Du bist ein britischer Soldat in einem gefrorenen Graben in Flandern. Es ist Heiligabend 1914, und der Feind liegt nur ein paar hundert Meter entfernt.",
+   "q_h2": "Eine Nacht im <em>Niemandsland</em>",
+   "q_p": [
+    "Nach Wochen voller Regen hat ein plötzlicher harter Frost den Schlamm zu Stein gemacht. Jenseits des Niemandslands sind die deutschen Gräben dunkel [SCENARIO].",
+    "Dann tauchen Lichter auf, und jemand beginnt zu singen. Wir sind dem Waffenstillstand Stunde für Stunde gefolgt und haben jede Geschichte an den Quellen geprüft."
+   ],
+   "q_note": "und was geschah dann? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "Stille Nacht",
+     "text": "Die Lichter: kleine Weihnachtsbäume mit Kerzen auf den deutschen Brustwehren, dann Lieder. Beide Seiten sangen [OBSERVED].",
+     "alt": "Weihnachtsbäume aus Filz mit brennenden Kerzen auf einer Grabenbrustwehr bei Nacht"
+    },
+    {
+     "big": "{men}",
+     "text": "Am Weihnachtstag kletterten Männer unbewaffnet hinaus, gaben sich die Hand und tauschten Zigaretten, Schokolade und Knöpfe. Schätzungsweise {men} Männer hörten auf zu kämpfen, vor allem Briten und Deutsche [ESTIMATE].",
+     "alt": "Zwei Soldaten aus Filz geben sich im Niemandsland die Hand"
+    },
+    {
+     "big": "{score}?",
+     "text": "Fußball: Kicks auf dem gefrorenen Boden sind gut belegt. Ein echtes Spiel mit Ergebnis, Deutschland {score}, beruht auf einem einzigen deutschen Bericht [OBSERVED].",
+     "alt": "Soldaten aus Filz kicken auf einem gefrorenen Feld, ohne Tore und ohne Schiedsrichter"
+    },
+    {
+     "big": "1915",
+     "text": "In diesem Ausmaß geschah es nie wieder. 1915 gab es nur einen kleinen Waffenstillstand, gefolgt von einem Kriegsgericht [OBSERVED].",
+     "alt": "Das leere Niemandsland im Schnee, ein Jahr später"
+    }
+   ],
+   "chart_e": {
+    "title": "Die Sanduhr des Krieges",
+    "sub": "Kriegstage, 28. Juli 1914 → 11. November 1918 · Datumsrechnung",
+    "rows": [
+     "Vor dem Waffenstillstand",
+     "Noch vor ihnen"
+    ],
+    "read": "So liest du es: Der Waffenstillstand kam nach {before} Tagen. Erst {pct} des Krieges waren vorbei [OBSERVED].",
+    "note": "Vom 25. Dezember 1914 bis zum 11. November 1918: noch {after} Tage [OBSERVED]."
+   },
+   "m_h2": "Die <em>Wahrheit</em> über das Spiel",
+   "m_p": [
+    "Während des Waffenstillstands begruben die Männer beider Seiten auch gemeinsam ihre Toten, Seite an Seite [OBSERVED].",
+    "Das berühmte Deutschland {score} stammt von einem einzigen deutschen Offizier, Leutnant Johannes Niemann. Kein britisches Kriegstagebuch bestätigt es [HYPOTHESIS].",
+    "Der Waffenstillstand galt nicht überall: {dead} Soldaten des Commonwealth starben am Weihnachtstag 1914 [OBSERVED]."
+   ],
+   "v_h2": "Kicks ja, ein <em>Spiel</em> unbewiesen.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Die Lichter, die Lieder, das Händeschütteln, die Geschenke und die gemeinsamen Begräbnisse sind alle gut belegt.",
+    "<b>Was es bedeutet:</b> Dann kamen die Befehle, keine Waffenruhen mehr, und der Krieg ging noch {after} Tage weiter [OBSERVED]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Inoffizielle Waffenruhen vom 24. bis 26. Dezember 1914, mit gemeinsamen Begräbnissen der Toten.",
+    "C3": "Etwa {men} Männer nahmen teil; nicht überall, und {dead} Soldaten des Commonwealth starben am Weihnachtstag 1914.",
+    "C8": "Weihnachtsbäume auf deutschen Brustwehren, Lieder und ein plötzlicher harter Frost.",
+    "C13": "Kicks gab es; das Spiel mit Ergebnis beruht auf einem einzigen deutschen Bericht.",
+    "C14": "Deutschland {score}: der Bericht von Leutnant Johannes Niemann; kein britisches Kriegstagebuch bestätigt ihn.",
+    "C17": "Weihnachten 1915: ein kleiner Waffenstillstand und ein Kriegsgericht; 1916 wenig oder nichts, 1917 keiner.",
+    "C19": "Unsere Datumsrechnung: {after} Tage vom 25. Dezember 1914 bis zum 11. November 1918; der Krieg dauerte {war} Tage, der Waffenstillstand kam bei {pct}."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si estuvieras en las trincheras en la Nochebuena de 1914?",
+   "title_html": "¿Y si estuvieras en las <em>trincheras</em> en la Nochebuena de 1914?",
+   "seo_title": "¿Y si estuvieras en las trincheras en la Nochebuena de 1914? | Caso 014 | Pandas Lab",
+   "description": "Velas en el parapeto enemigo, Noche de paz cantada en tierra de nadie, apretones de manos al amanecer. Qué pasó de verdad en la tregua de Navidad, ¿y hubo un partido de fútbol? Las pruebas y todas las fuentes.",
+   "lede": "Eres un soldado británico en una trinchera helada en Flandes. Es la Nochebuena de 1914 y el enemigo está a unos cientos de metros.",
+   "q_h2": "Una noche en <em>tierra de nadie</em>",
+   "q_p": [
+    "Tras semanas de lluvia, una helada repentina ha convertido el barro en piedra. Al otro lado de la tierra de nadie, las trincheras alemanas están a oscuras [SCENARIO].",
+    "Entonces aparecen luces y alguien empieza a cantar. Seguimos la tregua hora a hora y comprobamos cada historia con las fuentes."
+   ],
+   "q_note": "¿y qué pasó después? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "Stille Nacht",
+     "text": "Las luces: pequeños árboles de Navidad con velas en los parapetos alemanes, y luego villancicos. Cantaron los dos bandos [OBSERVED].",
+     "alt": "Árboles de Navidad de fieltro con velas encendidas sobre el parapeto de una trinchera de noche"
+    },
+    {
+     "big": "{men}",
+     "text": "El día de Navidad los hombres salieron desarmados, se dieron la mano e intercambiaron cigarrillos, chocolate y botones. Se calcula que {men} hombres dejaron de combatir, sobre todo británicos y alemanes [ESTIMATE].",
+     "alt": "Dos soldados de fieltro dándose la mano en tierra de nadie"
+    },
+    {
+     "big": "{score}?",
+     "text": "El fútbol: los pelotazos sobre el suelo helado están bien documentados. Un partido de verdad con resultado, Alemania {score}, se basa en un solo relato alemán [OBSERVED].",
+     "alt": "Soldados de fieltro dando patadas a un balón en un campo helado, sin porterías ni árbitro"
+    },
+    {
+     "big": "1915",
+     "text": "Nunca volvió a ocurrir a esa escala. En 1915 solo hubo una pequeña tregua, seguida de un consejo de guerra [OBSERVED].",
+     "alt": "La tierra de nadie vacía bajo la nieve, un año después"
+    }
+   ],
+   "chart_e": {
+    "title": "El reloj de arena de la guerra",
+    "sub": "días de guerra, 28 de julio de 1914 → 11 de noviembre de 1918 · cálculo de fechas",
+    "rows": [
+     "Antes de la tregua",
+     "Aún por venir"
+    ],
+    "read": "Cómo leerlo: la tregua llegó tras {before} días. Solo había pasado el {pct} de la guerra [OBSERVED].",
+    "note": "Del 25 de diciembre de 1914 al 11 de noviembre de 1918: otros {after} días [OBSERVED]."
+   },
+   "m_h2": "La <em>verdad</em> sobre el partido",
+   "m_p": [
+    "Durante la tregua, los hombres de los dos bandos también enterraron juntos a sus muertos, codo con codo [OBSERVED].",
+    "El famoso Alemania {score} viene de un solo oficial alemán, el teniente Johannes Niemann. Ningún diario de guerra británico lo confirma [HYPOTHESIS].",
+    "La tregua no fue en todas partes: {dead} soldados de la Commonwealth murieron el día de Navidad de 1914 [OBSERVED]."
+   ],
+   "v_h2": "Pelotazos sí, un <em>partido</em> sin probar.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> las luces, los villancicos, los apretones de manos, los regalos y los entierros conjuntos están bien documentados.",
+    "<b>Lo que significa:</b> luego llegaron las órdenes, no más treguas, y la guerra siguió otros {after} días [OBSERVED]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Treguas no oficiales del 24 al 26 de diciembre de 1914, con entierros conjuntos de los caídos.",
+    "C3": "Participaron unos {men} hombres; no fue general, y {dead} soldados de la Commonwealth murieron el día de Navidad de 1914.",
+    "C8": "Árboles de Navidad en los parapetos alemanes, villancicos y una helada repentina.",
+    "C13": "Hubo pelotazos; el partido con resultado se basa en un solo relato alemán.",
+    "C14": "Alemania {score}: el relato del teniente Johannes Niemann; ningún diario de guerra británico lo confirma.",
+    "C17": "Navidad de 1915: una pequeña tregua y un consejo de guerra; poco o nada en 1916, ninguna en 1917.",
+    "C19": "Nuestro cálculo de fechas: {after} días del 25 de diciembre de 1914 al 11 de noviembre de 1918; la guerra duró {war} días, la tregua llegó al {pct}."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu étais dans les tranchées la veille de Noël 1914 ?",
+   "title_html": "Et si tu étais dans les <em>tranchées</em> la veille de Noël 1914 ?",
+   "seo_title": "Et si tu étais dans les tranchées la veille de Noël 1914 ? | Cas 014 | Pandas Lab",
+   "description": "Des bougies sur le parapet ennemi, Douce nuit chantée dans le no man's land, des poignées de main à l'aube. Ce qui s'est vraiment passé pendant la trêve de Noël, et y a-t-il eu un match de football ? Les preuves et toutes les sources.",
+   "lede": "Tu es un soldat britannique dans une tranchée gelée des Flandres. C'est la veille de Noël 1914 et l'ennemi est à quelques centaines de mètres.",
+   "q_h2": "Une nuit dans le <em>no man's land</em>",
+   "q_p": [
+    "Après des semaines de pluie, un gel soudain a changé la boue en pierre. De l'autre côté du no man's land, les tranchées allemandes sont dans le noir [SCENARIO].",
+    "Puis des lumières apparaissent, et quelqu'un se met à chanter. Nous avons suivi la trêve heure par heure et vérifié chaque récit dans les sources."
+   ],
+   "q_note": "et ensuite, que s'est-il passé ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "Stille Nacht",
+     "text": "Les lumières : de petits sapins de Noël avec des bougies sur les parapets allemands, puis des chants. Les deux camps ont chanté [OBSERVED].",
+     "alt": "Sapins de Noël en feutre aux bougies allumées sur le parapet d'une tranchée, la nuit"
+    },
+    {
+     "big": "{men}",
+     "text": "Le jour de Noël, des hommes sont sortis sans armes, se sont serré la main et ont échangé cigarettes, chocolat et boutons. On estime que {men} hommes ont cessé de se battre, surtout des Britanniques et des Allemands [ESTIMATE].",
+     "alt": "Deux soldats en feutre se serrant la main dans le no man's land"
+    },
+    {
+     "big": "{score}?",
+     "text": "Le football : les parties improvisées sur le sol gelé sont bien attestées. Un vrai match avec un score, Allemagne {score}, repose sur un seul récit allemand [OBSERVED].",
+     "alt": "Soldats en feutre tapant dans un ballon sur un champ gelé, sans buts ni arbitre"
+    },
+    {
+     "big": "1915",
+     "text": "Cela ne s'est plus jamais produit à cette échelle. En 1915, il n'y eut qu'une petite trêve, suivie d'une cour martiale [OBSERVED].",
+     "alt": "Le no man's land vide sous la neige, un an plus tard"
+    }
+   ],
+   "chart_e": {
+    "title": "Le sablier de la guerre",
+    "sub": "jours de guerre, 28 juillet 1914 → 11 novembre 1918 · calcul de dates",
+    "rows": [
+     "Avant la trêve",
+     "Encore à venir"
+    ],
+    "read": "Comment le lire : la trêve est arrivée après {before} jours. Seuls {pct} de la guerre étaient passés [OBSERVED].",
+    "note": "Du 25 décembre 1914 au 11 novembre 1918 : encore {after} jours [OBSERVED]."
+   },
+   "m_h2": "La <em>vérité</em> sur le match",
+   "m_p": [
+    "Pendant la trêve, les hommes des deux camps ont aussi enterré leurs morts ensemble, côte à côte [OBSERVED].",
+    "Le célèbre Allemagne {score} vient d'un seul officier allemand, le lieutenant Johannes Niemann. Aucun journal de guerre britannique ne le confirme [HYPOTHESIS].",
+    "La trêve n'a pas eu lieu partout : {dead} soldats du Commonwealth sont morts le jour de Noël 1914 [OBSERVED]."
+   ],
+   "v_h2": "Des parties oui, un <em>match</em> non prouvé.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> les lumières, les chants, les poignées de main, les cadeaux et les enterrements communs sont tous bien attestés.",
+    "<b>Ce que cela signifie :</b> puis les ordres sont arrivés, plus de trêves, et la guerre a continué encore {after} jours [OBSERVED]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Trêves non officielles du 24 au 26 décembre 1914, avec des enterrements communs des morts.",
+    "C3": "Environ {men} hommes y ont pris part ; pas partout, et {dead} soldats du Commonwealth sont morts le jour de Noël 1914.",
+    "C8": "Des sapins de Noël sur les parapets allemands, des chants et un gel soudain.",
+    "C13": "Les parties improvisées ont eu lieu ; le match avec un score repose sur un seul récit allemand.",
+    "C14": "Allemagne {score} : le récit du lieutenant Johannes Niemann ; aucun journal de guerre britannique ne le confirme.",
+    "C17": "Noël 1915 : une petite trêve et une cour martiale ; peu ou rien en 1916, aucune en 1917.",
+    "C19": "Notre calcul de dates : {after} jours du 25 décembre 1914 au 11 novembre 1918 ; la guerre a duré {war} jours, la trêve est arrivée à {pct}."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-22"
+}

@@ -1,0 +1,527 @@
+{
+ "_comment": [
+  "Site page of Case 057. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 08/12/2026 from case057.json and SCRIPT_EN.md."
+ ],
+ "case": "057",
+ "engine_case": "Motore Vox/cases/case057.json",
+ "world": "space",
+ "status": "CLOSED",
+ "updated": "2026-12-08",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_057/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_park.jpg",
+  "src_dir": "../Motore Vox/assets/case_057",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 057 - WHAT IF THE SUN DISAPPEARED/057_COVER_v3.png",
+   "p_park.jpg": "raw/057_A_PARK.png",
+   "p_earthmoon.jpg": "raw/057_C_EARTH_MOON.png",
+   "p_frozen.jpg": "raw/057_D_FROZEN_CITY.png",
+   "p_ocean.jpg": "raw/057_G_ICE_OCEAN.png",
+   "p_vents.jpg": "raw/057_H_VENTS.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "068",
+  "073"
+ ],
+ "numbers": {
+  "light": {
+   "raw": "8 min 20 s"
+  },
+  "gw": {
+   "v": 1.7,
+   "d": 1,
+   "u": " s"
+  },
+  "myr": {
+   "v": 100,
+   "d": 0
+  },
+  "orbit": {
+   "v": 29.78,
+   "d": 2,
+   "u": " km/s"
+  },
+  "cold": {
+   "v": 73,
+   "d": 0,
+   "u": " °C",
+   "pre": "−"
+  },
+  "ocean": {
+   "v": 1000,
+   "d": 0
+  },
+  "sun": {
+   "v": 173500,
+   "d": 0,
+   "u": " TW",
+   "pre": "~"
+  },
+  "heat": {
+   "v": 47,
+   "d": 0,
+   "u": " TW"
+  },
+  "pct": {
+   "v": 0.03,
+   "d": 2,
+   "u": "%",
+   "pre": "~"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C3",
+   "img": "p_earthmoon.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_frozen.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_ocean.jpg"
+  },
+  {
+   "claim": "C9",
+   "img": "p_vents.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C7",
+    "C7b"
+   ],
+   "axis_max": 200000,
+   "axis": [
+    0,
+    50000,
+    100000,
+    150000,
+    200000
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "sun",
+     "width": 173500,
+     "color": "gold"
+    },
+    {
+     "val": "heat",
+     "width": 47,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C7b"
+ ],
+ "source_names": {
+  "C1": "NASA · What is a light-day?",
+  "C2": "LIGO · GW170817 science summary",
+  "C3": "NASA NSSDC · Earth Fact Sheet",
+  "C4": "NASA NSSDC · Moon Fact Sheet · Pandas Lab calculation",
+  "C5": "Caltech · David Stevenson, if the Sun ceased to exist",
+  "C6": "PMC · Plant survival in darkness",
+  "C7": "Davies & Davies 2010 · Solid Earth",
+  "C8": "Caltech · David Stevenson, if the Sun ceased to exist",
+  "C9": "WHOI · Discovery of hydrothermal vents, 1977",
+  "C10": "NOAA PMEL · Chemosynthesis",
+  "C7b": "Pandas Lab calculation"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C3": "data",
+  "C4": "data",
+  "C5": "full",
+  "C6": "full",
+  "C7": "full",
+  "C8": "full",
+  "C9": "full",
+  "C10": "full",
+  "C7b": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if the Sun disappeared?",
+   "title_html": "What if the <em>Sun</em> disappeared?",
+   "seo_title": "What If the Sun Disappeared? | Case 057 | Pandas Lab",
+   "description": "The lights don't go out at once, Earth flies off in a straight line and the cold arrives in days. But life doesn't end in hours. The evidence and every source.",
+   "lede": "The viral videos say everything dies in hours. The physics says otherwise: minutes of light, a long fall into the cold, and life that holds on in the deep.",
+   "q_h2": "The lights <em>don't</em> go out at once",
+   "q_p": [
+    "A Sun that simply vanishes is impossible [SCENARIO]. But if it did, you would still see it: sunlight takes {light} to reach us [OBSERVED].",
+    "We followed what standard physics says happens next, minute by minute and then year by year."
+   ],
+   "q_note": "so what happens next? →",
+   "e_h2": "Four <em>stages</em>",
+   "ex": [
+    {
+     "big": "{orbit}",
+     "text": "Gravity vanishes at the speed of light too. Then Earth leaves in a straight line at {orbit}, its orbital speed [OBSERVED]. The Moon stays with us [SCENARIO].",
+     "alt": "Felt Earth and Moon drifting together into the dark"
+    },
+    {
+     "big": "{cold}",
+     "text": "Within a week the surface drops below freezing; in about a year it reaches {cold} [ESTIMATE].",
+     "alt": "Felt city frozen under snow and starlight"
+    },
+    {
+     "big": "{ocean} <small>years</small>",
+     "text": "Under a lid of ice, the deep ocean stays liquid for at least {ocean} years, warmed from below [ESTIMATE].",
+     "alt": "Felt ocean covered by a thick sheet of ice"
+    },
+    {
+     "big": "1977",
+     "text": "At deep-sea vents, found in 1977, life runs on chemicals instead of sunlight [OBSERVED].",
+     "alt": "Felt hydrothermal vent with tube worms in the deep sea"
+    }
+   ],
+   "chart_e": {
+    "title": "The heat that is left",
+    "sub": "terawatts · sunlight on Earth vs Earth's own inner heat",
+    "rows": [
+     "Sunlight reaching Earth",
+     "Heat from Earth's interior"
+    ],
+    "read": "How to read it: Earth's inner heat is about {pct} of the sunlight. Too little for the surface, enough for the deep ocean.",
+    "note": "Sunlight computed from the solar constant; inner heat measured at {heat} [OBSERVED]."
+   },
+   "m_h2": "Why it's <em>not</em> over in hours",
+   "m_p": [
+    "Gravity travels at the speed of light: in 2017 a gravitational wave and its light arrived {gw} apart after more than {myr} million years [OBSERVED].",
+    "Most plants starve within weeks in the dark [ESTIMATE]. Surface life would be wiped out within years, so the danger is real.",
+    "What is a myth is the viral claim that all life ends in a few hours."
+   ],
+   "v_h2": "Everything dies in hours? <em>Myth</em>.",
+   "v_p": [
+    "<b>What we know:</b> light and gravity keep going for {light}, then Earth drifts away and freezes over months and years.",
+    "<b>What it means:</b> under the ice the deep ocean and its vents keep living for at least {ocean} years [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Sunlight takes about {light} to reach Earth.",
+    "C2": "A gravitational wave and its light arrived {gw} apart after more than {myr} million years: gravity travels at the speed of light.",
+    "C3": "Earth's mean orbital speed: {orbit}.",
+    "C4": "The Moon stays bound to Earth (computed).",
+    "C5": "The surface below freezing within days to a week; below {cold} in about a year.",
+    "C6": "Most plants starve within weeks in darkness.",
+    "C7": "Earth's inner heat {heat}, against {sun} of sunlight (computed).",
+    "C8": "The deep ocean would freeze only after about {ocean} years.",
+    "C9": "Hydrothermal vent communities, discovered in 1977, live on chemosynthesis.",
+    "C10": "Chemosynthesis: microbes make energy from chemical reactions.",
+    "C7b": "Our chart: inner heat as a share of the total, computed in code."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se il Sole sparisse?",
+   "title_html": "E se il <em>Sole</em> sparisse?",
+   "seo_title": "E se il Sole sparisse? | Caso 057 | Pandas Lab",
+   "description": "La luce non si spegne subito, la Terra parte in linea retta e il freddo arriva in pochi giorni. Ma la vita non finisce in poche ore. Le prove e tutte le fonti.",
+   "lede": "I video virali dicono che tutto muore in poche ore. La fisica dice altro: minuti di luce, una lunga caduta nel freddo e una vita che resiste negli abissi.",
+   "q_h2": "La luce <em>non</em> si spegne subito",
+   "q_p": [
+    "Un Sole che sparisce di colpo è impossibile [SCENARIO]. Ma se succedesse, lo vedresti ancora: la luce del Sole impiega {light} ad arrivare fino a noi [OBSERVED].",
+    "Abbiamo seguito cosa dice la fisica, minuto per minuto e poi anno per anno."
+   ],
+   "q_note": "e poi cosa succede? →",
+   "e_h2": "Quattro <em>fasi</em>",
+   "ex": [
+    {
+     "big": "{orbit}",
+     "text": "Anche la gravità sparisce alla velocità della luce. Poi la Terra se ne va in linea retta a {orbit}, la sua velocità orbitale [OBSERVED]. La Luna resta con noi [SCENARIO].",
+     "alt": "Terra e Luna in feltro che vanno alla deriva insieme nel buio"
+    },
+    {
+     "big": "{cold}",
+     "text": "Entro una settimana la superficie scende sotto zero; in circa un anno arriva a {cold} [ESTIMATE].",
+     "alt": "Città in feltro congelata sotto la neve e le stelle"
+    },
+    {
+     "big": "{ocean} <small>anni</small>",
+     "text": "Sotto un coperchio di ghiaccio, l'oceano profondo resta liquido per almeno {ocean} anni, scaldato dal basso [ESTIMATE].",
+     "alt": "Oceano in feltro coperto da una spessa lastra di ghiaccio"
+    },
+    {
+     "big": "1977",
+     "text": "Nelle sorgenti idrotermali degli abissi, scoperte nel 1977, la vita va avanti con la chimica invece che con la luce del Sole [OBSERVED].",
+     "alt": "Sorgente idrotermale in feltro con vermi tubolari negli abissi"
+    }
+   ],
+   "chart_e": {
+    "title": "Il calore che resta",
+    "sub": "terawatt · luce del Sole sulla Terra contro il calore interno della Terra",
+    "rows": [
+     "Luce del Sole che arriva sulla Terra",
+     "Calore dall'interno della Terra"
+    ],
+    "read": "Come si legge: il calore interno della Terra è circa lo {pct} della luce del Sole. Troppo poco per la superficie, abbastanza per l'oceano profondo.",
+    "note": "Luce del Sole calcolata dalla costante solare; calore interno misurato in {heat} [OBSERVED]."
+   },
+   "m_h2": "Perché <em>non</em> finisce in poche ore",
+   "m_p": [
+    "La gravità viaggia alla velocità della luce: nel 2017 un'onda gravitazionale e la sua luce sono arrivate a {gw} di distanza dopo più di {myr} milioni di anni [OBSERVED].",
+    "Al buio la maggior parte delle piante muore di fame in poche settimane [ESTIMATE]. La vita in superficie sparirebbe nel giro di anni: il pericolo è reale.",
+    "Il mito è l'idea virale che tutta la vita finisca in poche ore."
+   ],
+   "v_h2": "Tutto muore in poche ore? <em>Mito</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> luce e gravità durano ancora {light}, poi la Terra si allontana e gela nel giro di mesi e anni.",
+    "<b>Cosa significa:</b> sotto il ghiaccio l'oceano profondo e le sue sorgenti vivono ancora per almeno {ocean} anni [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "La luce del Sole impiega circa {light} ad arrivare sulla Terra.",
+    "C2": "Un'onda gravitazionale e la sua luce sono arrivate a {gw} di distanza dopo più di {myr} milioni di anni: la gravità viaggia alla velocità della luce.",
+    "C3": "Velocità orbitale media della Terra: {orbit}.",
+    "C4": "La Luna resta legata alla Terra (calcolato).",
+    "C5": "Superficie sotto zero tra pochi giorni e una settimana; sotto {cold} in circa un anno.",
+    "C6": "Al buio la maggior parte delle piante muore di fame in poche settimane.",
+    "C7": "Calore interno della Terra {heat}, contro {sun} di luce del Sole (calcolato).",
+    "C8": "L'oceano profondo gelerebbe solo dopo circa {ocean} anni.",
+    "C9": "Le comunità delle sorgenti idrotermali, scoperte nel 1977, vivono di chemiosintesi.",
+    "C10": "Chemiosintesi: microbi che ricavano energia da reazioni chimiche.",
+    "C7b": "Il nostro grafico: il calore interno come quota del totale, calcolato nel codice."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn die Sonne verschwände?",
+   "title_html": "Was wäre, wenn die <em>Sonne</em> verschwände?",
+   "seo_title": "Was wäre, wenn die Sonne verschwände? | Fall 057 | Pandas Lab",
+   "description": "Das Licht geht nicht sofort aus, die Erde fliegt geradeaus davon und die Kälte kommt in Tagen. Aber das Leben endet nicht in Stunden. Die Beweise und alle Quellen.",
+   "lede": "Virale Videos sagen, alles stirbt in Stunden. Die Physik sagt etwas anderes: Minuten Licht, ein langer Sturz in die Kälte und Leben, das sich in der Tiefe hält.",
+   "q_h2": "Das Licht geht <em>nicht</em> sofort aus",
+   "q_p": [
+    "Eine Sonne, die einfach verschwindet, ist unmöglich [SCENARIO]. Aber wenn doch, würdest du sie noch sehen: Sonnenlicht braucht {light} bis zu uns [OBSERVED].",
+    "Wir sind dem gefolgt, was die Physik sagt, Minute für Minute und dann Jahr für Jahr."
+   ],
+   "q_note": "und was passiert dann? →",
+   "e_h2": "Vier <em>Phasen</em>",
+   "ex": [
+    {
+     "big": "{orbit}",
+     "text": "Auch die Schwerkraft verschwindet mit Lichtgeschwindigkeit. Dann fliegt die Erde geradeaus davon, mit {orbit}, ihrer Bahngeschwindigkeit [OBSERVED]. Der Mond bleibt bei uns [SCENARIO].",
+     "alt": "Erde und Mond aus Filz treiben gemeinsam ins Dunkel"
+    },
+    {
+     "big": "{cold}",
+     "text": "Innerhalb einer Woche fällt die Oberfläche unter den Gefrierpunkt; in etwa einem Jahr erreicht sie {cold} [ESTIMATE].",
+     "alt": "Stadt aus Filz, gefroren unter Schnee und Sternen"
+    },
+    {
+     "big": "{ocean} <small>Jahre</small>",
+     "text": "Unter einem Eisdeckel bleibt der tiefe Ozean mindestens {ocean} Jahre flüssig, von unten gewärmt [ESTIMATE].",
+     "alt": "Ozean aus Filz unter einer dicken Eisdecke"
+    },
+    {
+     "big": "1977",
+     "text": "An Tiefseequellen, im Jahr 1977 entdeckt, lebt das Leben von Chemie statt von Sonnenlicht [OBSERVED].",
+     "alt": "Hydrothermale Quelle aus Filz mit Röhrenwürmern in der Tiefsee"
+    }
+   ],
+   "chart_e": {
+    "title": "Die Wärme, die bleibt",
+    "sub": "Terawatt · Sonnenlicht auf der Erde gegen die innere Wärme der Erde",
+    "rows": [
+     "Sonnenlicht, das die Erde erreicht",
+     "Wärme aus dem Erdinneren"
+    ],
+    "read": "So liest du es: Die innere Wärme der Erde beträgt etwa {pct} des Sonnenlichts. Zu wenig für die Oberfläche, genug für den tiefen Ozean.",
+    "note": "Sonnenlicht aus der Solarkonstante berechnet; innere Wärme gemessen mit {heat} [OBSERVED]."
+   },
+   "m_h2": "Warum es <em>nicht</em> in Stunden vorbei ist",
+   "m_p": [
+    "Schwerkraft reist mit Lichtgeschwindigkeit: Im Jahr 2017 kamen eine Gravitationswelle und ihr Licht nach mehr als {myr} Millionen Jahren nur {gw} auseinander an [OBSERVED].",
+    "Die meisten Pflanzen verhungern im Dunkeln innerhalb von Wochen [ESTIMATE]. Das Leben an der Oberfläche wäre in Jahren ausgelöscht: Die Gefahr ist echt.",
+    "Ein Mythos ist die virale Behauptung, alles Leben ende in wenigen Stunden."
+   ],
+   "v_h2": "Alles stirbt in Stunden? <em>Mythos</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Licht und Schwerkraft halten noch {light} an, dann treibt die Erde davon und gefriert über Monate und Jahre.",
+    "<b>Was es bedeutet:</b> Unter dem Eis leben der tiefe Ozean und seine Quellen noch mindestens {ocean} Jahre weiter [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Sonnenlicht braucht etwa {light} bis zur Erde.",
+    "C2": "Eine Gravitationswelle und ihr Licht kamen nach mehr als {myr} Millionen Jahren {gw} auseinander an: Schwerkraft reist mit Lichtgeschwindigkeit.",
+    "C3": "Mittlere Bahngeschwindigkeit der Erde: {orbit}.",
+    "C4": "Der Mond bleibt an die Erde gebunden (berechnet).",
+    "C5": "Oberfläche unter dem Gefrierpunkt in Tagen bis einer Woche; unter {cold} in etwa einem Jahr.",
+    "C6": "Die meisten Pflanzen verhungern im Dunkeln innerhalb von Wochen.",
+    "C7": "Innere Wärme der Erde {heat}, gegen {sun} Sonnenlicht (berechnet).",
+    "C8": "Der tiefe Ozean würde erst nach etwa {ocean} Jahren gefrieren.",
+    "C9": "Gemeinschaften an hydrothermalen Quellen, 1977 entdeckt, leben von Chemosynthese.",
+    "C10": "Chemosynthese: Mikroben gewinnen Energie aus chemischen Reaktionen.",
+    "C7b": "Unser Diagramm: die innere Wärme als Anteil am Ganzen, im Code berechnet."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si el Sol desapareciera?",
+   "title_html": "¿Y si el <em>Sol</em> desapareciera?",
+   "seo_title": "¿Y si el Sol desapareciera? | Caso 057 | Pandas Lab",
+   "description": "La luz no se apaga de golpe, la Tierra sale en línea recta y el frío llega en días. Pero la vida no se acaba en horas. Las pruebas y todas las fuentes.",
+   "lede": "Los vídeos virales dicen que todo muere en horas. La física dice otra cosa: minutos de luz, una larga caída hacia el frío y una vida que resiste en las profundidades.",
+   "q_h2": "La luz <em>no</em> se apaga de golpe",
+   "q_p": [
+    "Un Sol que desaparece sin más es imposible [SCENARIO]. Pero si pasara, aún lo verías: la luz del Sol tarda {light} en llegar hasta nosotros [OBSERVED].",
+    "Seguimos lo que dice la física, minuto a minuto y luego año a año."
+   ],
+   "q_note": "¿y qué pasa después? →",
+   "e_h2": "Cuatro <em>etapas</em>",
+   "ex": [
+    {
+     "big": "{orbit}",
+     "text": "La gravedad también desaparece a la velocidad de la luz. Luego la Tierra sale en línea recta a {orbit}, su velocidad orbital [OBSERVED]. La Luna se queda con nosotros [SCENARIO].",
+     "alt": "Tierra y Luna de fieltro a la deriva juntas en la oscuridad"
+    },
+    {
+     "big": "{cold}",
+     "text": "En una semana la superficie baja de cero; en un año más o menos llega a {cold} [ESTIMATE].",
+     "alt": "Ciudad de fieltro congelada bajo la nieve y las estrellas"
+    },
+    {
+     "big": "{ocean} <small>años</small>",
+     "text": "Bajo una tapa de hielo, el océano profundo sigue líquido al menos {ocean} años, calentado desde abajo [ESTIMATE].",
+     "alt": "Océano de fieltro cubierto por una gruesa capa de hielo"
+    },
+    {
+     "big": "1977",
+     "text": "En las fuentes hidrotermales del fondo marino, descubiertas en 1977, la vida funciona con química en lugar de luz solar [OBSERVED].",
+     "alt": "Fuente hidrotermal de fieltro con gusanos de tubo en el fondo del mar"
+    }
+   ],
+   "chart_e": {
+    "title": "El calor que queda",
+    "sub": "teravatios · luz del Sol sobre la Tierra frente al calor interno de la Tierra",
+    "rows": [
+     "Luz del Sol que llega a la Tierra",
+     "Calor del interior de la Tierra"
+    ],
+    "read": "Cómo leerlo: el calor interno de la Tierra es más o menos el {pct} de la luz del Sol. Poco para la superficie, suficiente para el océano profundo.",
+    "note": "Luz del Sol calculada con la constante solar; calor interno medido en {heat} [OBSERVED]."
+   },
+   "m_h2": "Por qué <em>no</em> se acaba en horas",
+   "m_p": [
+    "La gravedad viaja a la velocidad de la luz: en 2017 una onda gravitacional y su luz llegaron con {gw} de diferencia tras más de {myr} millones de años [OBSERVED].",
+    "La mayoría de las plantas mueren de hambre a oscuras en pocas semanas [ESTIMATE]. La vida en la superficie desaparecería en años: el peligro es real.",
+    "Lo que es un mito es la idea viral de que toda la vida acaba en unas horas."
+   ],
+   "v_h2": "¿Todo muere en horas? <em>Mito</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> la luz y la gravedad siguen {light}, luego la Tierra se aleja y se congela a lo largo de meses y años.",
+    "<b>Lo que significa:</b> bajo el hielo, el océano profundo y sus fuentes siguen vivos al menos {ocean} años [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "La luz del Sol tarda unos {light} en llegar a la Tierra.",
+    "C2": "Una onda gravitacional y su luz llegaron con {gw} de diferencia tras más de {myr} millones de años: la gravedad viaja a la velocidad de la luz.",
+    "C3": "Velocidad orbital media de la Tierra: {orbit}.",
+    "C4": "La Luna sigue ligada a la Tierra (calculado).",
+    "C5": "Superficie bajo cero en días o una semana; por debajo de {cold} en un año más o menos.",
+    "C6": "La mayoría de las plantas mueren de hambre a oscuras en semanas.",
+    "C7": "Calor interno de la Tierra {heat}, frente a {sun} de luz solar (calculado).",
+    "C8": "El océano profundo solo se congelaría tras unos {ocean} años.",
+    "C9": "Las comunidades de las fuentes hidrotermales, descubiertas en 1977, viven de la quimiosíntesis.",
+    "C10": "Quimiosíntesis: microbios que obtienen energía de reacciones químicas.",
+    "C7b": "Nuestro gráfico: el calor interno como parte del total, calculado en código."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si le Soleil disparaissait ?",
+   "title_html": "Et si le <em>Soleil</em> disparaissait ?",
+   "seo_title": "Et si le Soleil disparaissait ? | Cas 057 | Pandas Lab",
+   "description": "La lumière ne s'éteint pas d'un coup, la Terre file en ligne droite et le froid arrive en quelques jours. Mais la vie ne s'arrête pas en quelques heures. Les preuves et toutes les sources.",
+   "lede": "Les vidéos virales disent que tout meurt en quelques heures. La physique dit autre chose : des minutes de lumière, une longue chute dans le froid et une vie qui tient bon dans les profondeurs.",
+   "q_h2": "La lumière <em>ne</em> s'éteint pas d'un coup",
+   "q_p": [
+    "Un Soleil qui disparaît d'un coup est impossible [SCENARIO]. Mais si c'était le cas, tu le verrais encore : la lumière du Soleil met {light} à nous parvenir [OBSERVED].",
+    "Nous avons suivi ce que dit la physique, minute par minute puis année après année."
+   ],
+   "q_note": "et ensuite, que se passe-t-il ? →",
+   "e_h2": "Quatre <em>étapes</em>",
+   "ex": [
+    {
+     "big": "{orbit}",
+     "text": "La gravité disparaît elle aussi à la vitesse de la lumière. Puis la Terre file en ligne droite à {orbit}, sa vitesse orbitale [OBSERVED]. La Lune reste avec nous [SCENARIO].",
+     "alt": "Terre et Lune en feutre dérivant ensemble dans le noir"
+    },
+    {
+     "big": "{cold}",
+     "text": "En une semaine la surface passe sous zéro ; en un an environ elle atteint {cold} [ESTIMATE].",
+     "alt": "Ville en feutre gelée sous la neige et les étoiles"
+    },
+    {
+     "big": "{ocean} <small>ans</small>",
+     "text": "Sous un couvercle de glace, l'océan profond reste liquide au moins {ocean} ans, chauffé par en dessous [ESTIMATE].",
+     "alt": "Océan en feutre recouvert d'une épaisse couche de glace"
+    },
+    {
+     "big": "1977",
+     "text": "Aux sources hydrothermales des abysses, découvertes en 1977, la vie fonctionne avec la chimie au lieu de la lumière du Soleil [OBSERVED].",
+     "alt": "Source hydrothermale en feutre avec des vers tubicoles dans les abysses"
+    }
+   ],
+   "chart_e": {
+    "title": "La chaleur qui reste",
+    "sub": "térawatts · lumière du Soleil sur la Terre face à la chaleur interne de la Terre",
+    "rows": [
+     "Lumière du Soleil qui atteint la Terre",
+     "Chaleur de l'intérieur de la Terre"
+    ],
+    "read": "Comment le lire : la chaleur interne de la Terre vaut environ {pct} de la lumière du Soleil. Trop peu pour la surface, assez pour l'océan profond.",
+    "note": "Lumière du Soleil calculée à partir de la constante solaire ; chaleur interne mesurée à {heat} [OBSERVED]."
+   },
+   "m_h2": "Pourquoi ce <em>n'est</em> pas fini en quelques heures",
+   "m_p": [
+    "La gravité voyage à la vitesse de la lumière : en 2017, une onde gravitationnelle et sa lumière sont arrivées à {gw} d'écart après plus de {myr} millions d'années [OBSERVED].",
+    "La plupart des plantes meurent de faim dans le noir en quelques semaines [ESTIMATE]. La vie en surface disparaîtrait en quelques années : le danger est réel.",
+    "Le mythe, c'est l'idée virale que toute vie s'arrête en quelques heures."
+   ],
+   "v_h2": "Tout meurt en quelques heures ? <em>Mythe</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> la lumière et la gravité durent encore {light}, puis la Terre s'éloigne et gèle au fil des mois et des années.",
+    "<b>Ce que cela signifie :</b> sous la glace, l'océan profond et ses sources vivent encore au moins {ocean} ans [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "La lumière du Soleil met environ {light} à atteindre la Terre.",
+    "C2": "Une onde gravitationnelle et sa lumière sont arrivées à {gw} d'écart après plus de {myr} millions d'années : la gravité voyage à la vitesse de la lumière.",
+    "C3": "Vitesse orbitale moyenne de la Terre : {orbit}.",
+    "C4": "La Lune reste liée à la Terre (calculé).",
+    "C5": "Surface sous zéro en quelques jours à une semaine ; sous {cold} en un an environ.",
+    "C6": "La plupart des plantes meurent de faim dans le noir en quelques semaines.",
+    "C7": "Chaleur interne de la Terre {heat}, face à {sun} de lumière solaire (calculé).",
+    "C8": "L'océan profond ne gèlerait qu'après environ {ocean} ans.",
+    "C9": "Les communautés des sources hydrothermales, découvertes en 1977, vivent de chimiosynthèse.",
+    "C10": "Chimiosynthèse : des microbes tirent leur énergie de réactions chimiques.",
+    "C7b": "Notre graphique : la chaleur interne en part du total, calculée dans le code."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-20"
+}
