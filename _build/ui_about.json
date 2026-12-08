@@ -53,7 +53,9 @@
     "Every case ends up here, on pandaslab.it, with all its sources."
    ]
   ],
-  "m_role": "Founder · Data analyst"
+  "m_role": "Founder · Data analyst",
+  "trailer_t": "Pandas Lab in one minute",
+  "trailer_p": "What we do, who Steve is, and why every case comes with its evidence."
  },
  "it": {
   "intro": "Prendiamo domande impossibili, cerchiamo le prove nelle fonti ufficiali e trasformiamo ognuna in un caso da analizzare e risolvere",
@@ -109,7 +111,9 @@
     "Ogni caso finisce qui, su pandaslab.it, con tutte le sue fonti."
    ]
   ],
-  "m_role": "Fondatore · Data analyst"
+  "m_role": "Fondatore · Data analyst",
+  "trailer_t": "Pandas Lab in un minuto",
+  "trailer_p": "Cosa facciamo, chi è Steve e perché ogni caso arriva con le sue prove."
  },
  "de": {
   "intro": "Wir nehmen unmögliche Fragen, suchen Beweise in offiziellen Quellen und machen aus jeder einen Fall, den wir analysieren und lösen",
@@ -165,7 +169,9 @@
     "Jeder Fall landet hier, auf pandaslab.it, mit allen Quellen."
    ]
   ],
-  "m_role": "Gründer · Datenanalyst"
+  "m_role": "Gründer · Datenanalyst",
+  "trailer_t": "Pandas Lab in einer Minute",
+  "trailer_p": "Was wir machen, wer Steve ist und warum jeder Fall mit seinen Beweisen kommt."
  },
  "es": {
   "intro": "Tomamos preguntas imposibles, buscamos pruebas en fuentes oficiales y convertimos cada una en un caso que analizar y resolver",
@@ -221,7 +227,9 @@
     "Cada caso termina aquí, en pandaslab.it, con todas sus fuentes."
    ]
   ],
-  "m_role": "Fundador · Analista de datos"
+  "m_role": "Fundador · Analista de datos",
+  "trailer_t": "Pandas Lab en un minuto",
+  "trailer_p": "Qué hacemos, quién es Steve y por qué cada caso llega con sus pruebas."
  },
  "fr": {
   "intro": "Nous prenons des questions impossibles, cherchons des preuves dans des sources officielles et faisons de chacune une affaire à analyser et à résoudre",
@@ -277,6 +285,8 @@
     "Chaque affaire finit ici, sur pandaslab.it, avec toutes ses sources."
    ]
   ],
-  "m_role": "Fondateur · Data analyst"
+  "m_role": "Fondateur · Data analyst",
+  "trailer_t": "Pandas Lab en une minute",
+  "trailer_p": "Ce que nous faisons, qui est Steve, et pourquoi chaque affaire arrive avec ses preuves."
  }
 }
