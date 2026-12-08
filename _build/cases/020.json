@@ -1,0 +1,609 @@
+{
+ "_comment": [
+  "Site page of Case 020. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 07/12/2026 from case020.json, SCRIPT_EN.md and the Science QA table of CASE020_PRODUZIONE.md (reading status per source; 'partial' read as abstract). Chart months from case020_externals.py SHIPS (NHHC return dates)."
+ ],
+ "case": "020",
+ "engine_case": "Motore Vox/cases/case020.json",
+ "world": "history",
+ "status": "UNSOLVED",
+ "updated": "2026-12-07",
+ "dominant_label": "SCENARIO",
+ "yt": "KaiX3ONBPdI",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_020/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_dawn.jpg",
+  "model": "p_deep.jpg",
+  "src_dir": "../Motore Vox/assets/case_020/raw",
+  "copy": {
+   "cover.jpg": "020_K_COVER.png",
+   "p_dawn.jpg": "020_A_DAWN.png",
+   "p_row.jpg": "020_B_BATTLESHIP_ROW.png",
+   "p_oil.jpg": "020_C_OIL.png",
+   "p_borneo.jpg": "020_D_BORNEO.png",
+   "p_fleet.jpg": "020_E_FLEET_AT_SEA.png",
+   "p_deep.jpg": "020_F_DEEP.png"
+  }
+ },
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/KaiX3ONBPdI"
+  }
+ ],
+ "related": [
+  "061",
+  "071"
+ ],
+ "numbers": {
+  "dead": {
+   "v": 2403,
+   "d": 0
+  },
+  "civ": {
+   "v": 68,
+   "d": 0
+  },
+  "ships8": {
+   "v": 8,
+   "d": 0
+  },
+  "carriers": {
+   "v": 6,
+   "d": 0
+  },
+  "planes": {
+   "v": 353,
+   "d": 0
+  },
+  "oil": {
+   "r": [
+    75,
+    80
+   ],
+   "d": 0,
+   "u": "%"
+  },
+  "back": {
+   "v": 6,
+   "d": 0
+  },
+  "vote": {
+   "raw": "388–1"
+  },
+  "m_md": {
+   "v": 2,
+   "d": 0
+  },
+  "m_pa": {
+   "v": 3,
+   "d": 0
+  },
+  "m_tn": {
+   "v": 3,
+   "d": 0
+  },
+  "m_nv": {
+   "v": 12,
+   "d": 0
+  },
+  "m_ca": {
+   "v": 29,
+   "d": 0
+  },
+  "m_wv": {
+   "v": 31,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C2",
+   "img": "p_row.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_oil.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_borneo.jpg"
+  },
+  {
+   "claim": "C11",
+   "img": "p_fleet.jpg"
+  }
+ ],
+ "charts": {
+  "m": {
+   "claims": [
+    "C13b",
+    "C13"
+   ],
+   "axis_max": 32,
+   "axis": [
+    0,
+    12,
+    24
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "m_md",
+     "width": 2,
+     "color": "fern"
+    },
+    {
+     "val": "m_pa",
+     "width": 3,
+     "color": "fern"
+    },
+    {
+     "val": "m_tn",
+     "width": 3,
+     "color": "fern"
+    },
+    {
+     "val": "m_nv",
+     "width": 12,
+     "color": "blue"
+    },
+    {
+     "val": "m_ca",
+     "width": 29,
+     "color": "blue"
+    },
+    {
+     "val": "m_wv",
+     "width": 31,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "C13",
+  "C13b",
+  "C14"
+ ],
+ "source_names": {
+  "C1": "National Park Service · Pearl Harbor timeline",
+  "C2": "The National WWII Museum · Pearl Harbor fact sheet",
+  "C3": "NHHC · Cox, H-Gram 001-1: Pearl Harbor, 7 December 1941",
+  "C4": "NHHC · Cox, H-Gram 001-1",
+  "C5": "Richard B. Frank · The National WWII Museum",
+  "C6": "JACAR · The U.S. freeze of Japanese assets (1941)",
+  "C7": "Jeffrey Record 2009 · Japan's Decision for War in 1941, U.S. Army War College",
+  "C8": "Mark Grimsley 2007 · What if Japan hadn't attacked Pearl Harbor?, HistoryNet",
+  "C9": "U.S. House of Representatives History · Jeannette Rankin",
+  "C10": "Jeffrey Record 2009 · U.S. Army War College",
+  "C11": "NHHC · Cox, H-Gram 001-1",
+  "C12": "NHHC · Cox, H-Gram 001-1 (Nimitz, 1965)",
+  "C13": "NHHC · Cox, H-Gram 001-1",
+  "C13b": "Pandas Lab · months from NHHC return dates",
+  "C14": "NHHC · Cox, H-Gram 001-1"
+ },
+ "read_override": {
+  "C1": "abstract",
+  "C2": "full",
+  "C3": "full",
+  "C4": "full",
+  "C5": "abstract",
+  "C6": "abstract",
+  "C7": "full",
+  "C8": "full",
+  "C9": "abstract",
+  "C10": "full",
+  "C11": "full",
+  "C12": "full",
+  "C13": "full",
+  "C13b": "calc",
+  "C14": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if Japan never attacked Pearl Harbor?",
+   "title_html": "What if Japan never attacked <em>Pearl Harbor</em>?",
+   "seo_title": "What If Japan Never Attacked Pearl Harbor? | Case 020 | Pandas Lab",
+   "description": "December 7, 1941 changed everything. Without the attack, Japan still needs oil and the U.S. Navy has a plan of its own. The facts, the other 1941, and every source.",
+   "lede": "December 7, 1941 changed everything. So what if that morning never came? The facts are on record; the other 1941 is a scenario, built from what Navy historians actually wrote.",
+   "q_h2": "A morning that <em>changed everything</em>",
+   "q_p": [
+    "On December 7, 1941, the first wave hit Pearl Harbor at 7:55 a.m. In under two hours, {dead} Americans were killed, {civ} of them civilians [OBSERVED]. {ships8} battleships were in the harbor, and {carriers} Japanese carriers had launched about {planes} aircraft [OBSERVED].",
+    "Why attack? Oil. The United States supplied about {oil} of Japan's petroleum [ESTIMATE], and on August 1, 1941 it stopped oil exports to Japan [OBSERVED]."
+   ],
+   "q_note": "so what if there was no attack? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{dead}",
+     "text": "Americans killed on December 7, 1941, {civ} of them civilians [OBSERVED]. It is the most widely documented total.",
+     "alt": "Felt sailor at an anti-aircraft gun while battleships burn behind him"
+    },
+    {
+     "big": "{oil}",
+     "text": "The share of Japan's petroleum that came from the United States, as estimated by historians [ESTIMATE]. Once it was cut off, Japan had to find oil somewhere else.",
+     "alt": "Felt admiral studying a map of Southeast Asia by lamplight"
+    },
+    {
+     "text": "The real target was the oil of the Dutch East Indies. Striking Pearl Harbor was meant to keep the U.S. fleet from interfering with the move south [OBSERVED].",
+     "alt": "Felt oil worker on a tropical shore with derricks and a tanker"
+    },
+    {
+     "text": "The Pacific Fleet's approved war plan was offensive: when war broke out, sail out and fight [OBSERVED]. That meant battleships against {carriers} Japanese carriers.",
+     "alt": "Felt officer with binoculars on the deck of a battleship at sea"
+    }
+   ],
+   "m_h2": "The other <em>1941</em>",
+   "m_p": [
+    "Now take the attack away. Japan still moves south for the oil [SCENARIO]. In reality, the House voted for war on December 8, 1941 by {vote} [OBSERVED]. Without Pearl Harbor, historians doubt that Congress would have voted for war at all [HYPOTHESIS].",
+    "And if war had come anyway, the Navy's plan was to sail out and fight. Writing in 1965, Admiral Nimitz judged that at sea \"we could have lost ALL of our trained men\" [HYPOTHESIS].",
+    "Here is the twist: Pearl Harbor is shallow. Of the {ships8} battleships hit, {back} came back to fight; only Arizona and Oklahoma never returned [OBSERVED]. Ships sunk in deep water could not have been raised."
+   ],
+   "chart_m": {
+    "title": "Back in service",
+    "sub": "months out of service after December 7, 1941 · return dates from the Naval History and Heritage Command",
+    "rows": [
+     "Maryland",
+     "Pennsylvania",
+     "Tennessee",
+     "Nevada",
+     "California",
+     "West Virginia"
+    ],
+    "read": "How to read it: each bar is how many months a battleship was out of action. The three longest bars are ships that sank in the shallow harbor and were raised. Arizona and Oklahoma have no bar: they never came back.",
+    "note": ""
+   },
+   "v_h2": "A terrible morning. <em>Still unsolved.</em>",
+   "v_p": [
+    "<b>What we know:</b> the attack killed {dead} Americans, it was about oil, and {back} of the {ships8} battleships hit came back to fight [OBSERVED].",
+    "<b>What we don't:</b> what a battle at sea would have cost. That terrible morning may have spared the Navy something worse [HYPOTHESIS]. Would America have joined the war without Pearl Harbor?"
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "The attack of December 7, 1941: first wave at 7:55 a.m., under two hours.",
+    "C2": "{dead} Americans killed, {civ} of them civilians.",
+    "C3": "{ships8} battleships at Pearl Harbor (the old target ship Utah is not counted).",
+    "C4": "{carriers} Japanese carriers and about {planes} aircraft.",
+    "C5": "The United States supplied about {oil} of Japan's petroleum.",
+    "C6": "Japanese assets frozen in July 1941; oil exports stopped on August 1, 1941.",
+    "C7": "Japan's goal was the oil of the Dutch East Indies; Pearl Harbor was meant to keep the U.S. fleet away.",
+    "C8": "Without the attack, Japan still moves south.",
+    "C9": "The House vote of December 8, 1941: {vote}.",
+    "C10": "Historians doubt that Congress would have voted for war.",
+    "C11": "The Pacific Fleet's approved war plan was offensive: sail out and fight.",
+    "C12": "Nimitz, 1965: at sea \"we could have lost ALL of our trained men\".",
+    "C13": "A shallow harbor: of the {ships8} battleships, only Arizona and Oklahoma never returned to service.",
+    "C13b": "Our chart: months out of service from December 7, 1941 to each ship's return.",
+    "C14": "The attack may have spared the Navy something worse."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se il Giappone non avesse mai attaccato Pearl Harbor?",
+   "title_html": "E se il Giappone non avesse mai attaccato <em>Pearl Harbor</em>?",
+   "seo_title": "E se il Giappone non avesse mai attaccato Pearl Harbor? | Caso 020 | Pandas Lab",
+   "description": "Il 7 dicembre 1941 ha cambiato tutto. Senza l'attacco, il Giappone ha ancora bisogno di petrolio e la Marina americana ha un piano tutto suo. I fatti, l'altro 1941 e tutte le fonti.",
+   "lede": "Il 7 dicembre 1941 ha cambiato tutto. E se quella mattina non fosse mai arrivata? I fatti sono documentati; l'altro 1941 è uno scenario, costruito su ciò che gli storici della Marina hanno scritto davvero.",
+   "q_h2": "Una mattina che <em>cambiò tutto</em>",
+   "q_p": [
+    "Il 7 dicembre 1941 la prima ondata colpì Pearl Harbor alle 7:55. In meno di due ore morirono {dead} americani, {civ} dei quali civili [OBSERVED]. Nel porto c'erano {ships8} corazzate, e {carriers} portaerei giapponesi avevano lanciato circa {planes} aerei [OBSERVED].",
+    "Perché attaccare? Il petrolio. Gli Stati Uniti fornivano circa il {oil} del petrolio del Giappone [ESTIMATE], e il 1° agosto 1941 bloccarono le esportazioni di petrolio verso il Giappone [OBSERVED]."
+   ],
+   "q_note": "e se l'attacco non ci fosse stato? →",
+   "e_h2": "Quattro <em>reperti</em>",
+   "ex": [
+    {
+     "big": "{dead}",
+     "text": "Gli americani uccisi il 7 dicembre 1941, {civ} dei quali civili [OBSERVED]. È il totale più documentato.",
+     "alt": "Marinaio di feltro a un cannone antiaereo mentre dietro di lui bruciano le corazzate"
+    },
+    {
+     "big": "{oil}",
+     "text": "La quota del petrolio giapponese che arrivava dagli Stati Uniti, secondo le stime degli storici [ESTIMATE]. Una volta tagliata, il Giappone doveva trovare petrolio altrove.",
+     "alt": "Ammiraglio di feltro che studia una mappa del Sud-est asiatico alla luce di una lampada"
+    },
+    {
+     "text": "Il vero obiettivo era il petrolio delle Indie orientali olandesi. Colpire Pearl Harbor doveva impedire alla flotta americana di intralciare l'avanzata verso sud [OBSERVED].",
+     "alt": "Operaio petrolifero di feltro su una costa tropicale con torri di trivellazione e una petroliera"
+    },
+    {
+     "text": "Il piano di guerra approvato della flotta del Pacifico era offensivo: allo scoppio della guerra, uscire in mare e combattere [OBSERVED]. Significava corazzate contro {carriers} portaerei giapponesi.",
+     "alt": "Ufficiale di feltro con il binocolo sul ponte di una corazzata in mare"
+    }
+   ],
+   "m_h2": "L'altro <em>1941</em>",
+   "m_p": [
+    "Ora togli l'attacco. Il Giappone avanza comunque verso sud per il petrolio [SCENARIO]. Nella realtà, l'8 dicembre 1941 la Camera votò la guerra con {vote} [OBSERVED]. Senza Pearl Harbor, gli storici dubitano che il Congresso avrebbe votato la guerra [HYPOTHESIS].",
+    "E se la guerra fosse arrivata comunque, il piano della Marina era uscire in mare e combattere. Scrivendo nel 1965, l'ammiraglio Nimitz giudicò che in mare \"we could have lost ALL of our trained men\", avremmo potuto perdere TUTTI i nostri uomini addestrati [HYPOTHESIS].",
+    "Ecco la svolta: Pearl Harbor ha acque basse. Delle {ships8} corazzate colpite, {back} tornarono a combattere; solo l'Arizona e l'Oklahoma non rientrarono mai [OBSERVED]. Navi affondate in acque profonde non si sarebbero potute recuperare."
+   ],
+   "chart_m": {
+    "title": "Di nuovo in servizio",
+    "sub": "mesi fuori servizio dopo il 7 dicembre 1941 · date di rientro del Naval History and Heritage Command",
+    "rows": [
+     "Maryland",
+     "Pennsylvania",
+     "Tennessee",
+     "Nevada",
+     "California",
+     "West Virginia"
+    ],
+    "read": "Come si legge: ogni barra indica per quanti mesi una corazzata restò fuori combattimento. Le tre barre più lunghe sono navi affondate nel porto poco profondo e poi recuperate. Arizona e Oklahoma non hanno barra: non tornarono mai.",
+    "note": ""
+   },
+   "v_h2": "Una mattina terribile. <em>Ancora irrisolto.</em>",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> l'attacco uccise {dead} americani, la posta in gioco era il petrolio e {back} delle {ships8} corazzate colpite tornarono a combattere [OBSERVED].",
+    "<b>Cosa non sappiamo:</b> quanto sarebbe costata una battaglia in mare aperto. Quella mattina terribile potrebbe aver risparmiato alla Marina qualcosa di peggio [HYPOTHESIS]. L'America sarebbe entrata in guerra senza Pearl Harbor?"
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "L'attacco del 7 dicembre 1941: prima ondata alle 7:55, meno di due ore.",
+    "C2": "{dead} americani uccisi, {civ} dei quali civili.",
+    "C3": "{ships8} corazzate a Pearl Harbor (la vecchia nave bersaglio Utah non è contata).",
+    "C4": "{carriers} portaerei giapponesi e circa {planes} aerei.",
+    "C5": "Gli Stati Uniti fornivano circa il {oil} del petrolio del Giappone.",
+    "C6": "Beni giapponesi congelati nel luglio 1941; esportazioni di petrolio bloccate il 1° agosto 1941.",
+    "C7": "L'obiettivo del Giappone era il petrolio delle Indie orientali olandesi; Pearl Harbor doveva tenere lontana la flotta americana.",
+    "C8": "Senza l'attacco, il Giappone avanza comunque verso sud.",
+    "C9": "Il voto della Camera dell'8 dicembre 1941: {vote}.",
+    "C10": "Gli storici dubitano che il Congresso avrebbe votato la guerra.",
+    "C11": "Il piano di guerra approvato della flotta del Pacifico era offensivo: uscire in mare e combattere.",
+    "C12": "Nimitz, 1965: in mare \"we could have lost ALL of our trained men\".",
+    "C13": "Un porto poco profondo: delle {ships8} corazzate, solo l'Arizona e l'Oklahoma non tornarono mai in servizio.",
+    "C13b": "Il nostro grafico: mesi fuori servizio dal 7 dicembre 1941 al rientro di ogni nave.",
+    "C14": "L'attacco potrebbe aver risparmiato alla Marina qualcosa di peggio."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn Japan Pearl Harbor nie angegriffen hätte?",
+   "title_html": "Was wäre, wenn Japan <em>Pearl Harbor</em> nie angegriffen hätte?",
+   "seo_title": "Was wäre, wenn Japan Pearl Harbor nie angegriffen hätte? | Fall 020 | Pandas Lab",
+   "description": "Der 7. Dezember 1941 veränderte alles. Ohne den Angriff braucht Japan trotzdem Öl, und die US-Marine hat einen eigenen Plan. Die Fakten, das andere 1941 und alle Quellen.",
+   "lede": "Der 7. Dezember 1941 veränderte alles. Was also, wenn dieser Morgen nie gekommen wäre? Die Fakten sind belegt; das andere 1941 ist ein Szenario, gebaut aus dem, was Marinehistoriker tatsächlich geschrieben haben.",
+   "q_h2": "Ein Morgen, der <em>alles veränderte</em>",
+   "q_p": [
+    "Am 7. Dezember 1941 traf die erste Welle Pearl Harbor um 7:55 Uhr. In weniger als zwei Stunden wurden {dead} Amerikaner getötet, {civ} davon Zivilisten [OBSERVED]. {ships8} Schlachtschiffe lagen im Hafen, und {carriers} japanische Flugzeugträger hatten etwa {planes} Flugzeuge gestartet [OBSERVED].",
+    "Warum angreifen? Öl. Die Vereinigten Staaten lieferten etwa {oil} des japanischen Erdöls [ESTIMATE], und am 1. August 1941 stoppten sie die Ölexporte nach Japan [OBSERVED]."
+   ],
+   "q_note": "was also, wenn es keinen Angriff gegeben hätte? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{dead}",
+     "text": "Am 7. Dezember 1941 getötete Amerikaner, {civ} davon Zivilisten [OBSERVED]. Es ist die am besten belegte Gesamtzahl.",
+     "alt": "Matrose aus Filz an einem Flakgeschütz, hinter ihm brennen Schlachtschiffe"
+    },
+    {
+     "big": "{oil}",
+     "text": "Der Anteil des japanischen Erdöls, der aus den Vereinigten Staaten kam, nach Schätzungen von Historikern [ESTIMATE]. Als er wegfiel, musste Japan anderswo Öl finden.",
+     "alt": "Admiral aus Filz studiert im Lampenlicht eine Karte Südostasiens"
+    },
+    {
+     "text": "Das eigentliche Ziel war das Öl Niederländisch-Indiens. Der Schlag gegen Pearl Harbor sollte verhindern, dass die US-Flotte den Vormarsch nach Süden störte [OBSERVED].",
+     "alt": "Ölarbeiter aus Filz an einer tropischen Küste mit Bohrtürmen und einem Tanker"
+    },
+    {
+     "text": "Der genehmigte Kriegsplan der Pazifikflotte war offensiv: bei Kriegsausbruch auslaufen und kämpfen [OBSERVED]. Das hieß Schlachtschiffe gegen {carriers} japanische Flugzeugträger.",
+     "alt": "Offizier aus Filz mit Fernglas an Deck eines Schlachtschiffs auf See"
+    }
+   ],
+   "m_h2": "Das andere <em>1941</em>",
+   "m_p": [
+    "Nimm jetzt den Angriff weg. Japan zieht trotzdem wegen des Öls nach Süden [SCENARIO]. In Wirklichkeit stimmte das Repräsentantenhaus am 8. Dezember 1941 mit {vote} für den Krieg [OBSERVED]. Ohne Pearl Harbor bezweifeln Historiker, dass der Kongress überhaupt für den Krieg gestimmt hätte [HYPOTHESIS].",
+    "Und wäre der Krieg trotzdem gekommen, sah der Plan der Marine vor, auszulaufen und zu kämpfen. Admiral Nimitz urteilte 1965, auf See \"we could have lost ALL of our trained men\", man hätte ALLE ausgebildeten Männer verlieren können [HYPOTHESIS].",
+    "Hier ist die Wendung: Pearl Harbor ist flach. Von den {ships8} getroffenen Schlachtschiffen kehrten {back} in den Kampf zurück; nur die Arizona und die Oklahoma kamen nie wieder [OBSERVED]. In tiefem Wasser gesunkene Schiffe hätte man nicht heben können."
+   ],
+   "chart_m": {
+    "title": "Wieder im Dienst",
+    "sub": "Monate außer Dienst nach dem 7. Dezember 1941 · Rückkehrdaten des Naval History and Heritage Command",
+    "rows": [
+     "Maryland",
+     "Pennsylvania",
+     "Tennessee",
+     "Nevada",
+     "California",
+     "West Virginia"
+    ],
+    "read": "So liest man es: Jeder Balken zeigt, wie viele Monate ein Schlachtschiff ausfiel. Die drei längsten Balken gehören zu Schiffen, die im flachen Hafen sanken und gehoben wurden. Arizona und Oklahoma haben keinen Balken: Sie kamen nie zurück.",
+    "note": ""
+   },
+   "v_h2": "Ein schrecklicher Morgen. <em>Noch ungelöst.</em>",
+   "v_p": [
+    "<b>Was wir wissen:</b> Der Angriff tötete {dead} Amerikaner, es ging um Öl, und {back} der {ships8} getroffenen Schlachtschiffe kehrten in den Kampf zurück [OBSERVED].",
+    "<b>Was wir nicht wissen:</b> was eine Schlacht auf offener See gekostet hätte. Dieser schreckliche Morgen hat der Marine vielleicht Schlimmeres erspart [HYPOTHESIS]. Wäre Amerika ohne Pearl Harbor in den Krieg eingetreten?"
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Der Angriff vom 7. Dezember 1941: erste Welle um 7:55 Uhr, weniger als zwei Stunden.",
+    "C2": "{dead} getötete Amerikaner, {civ} davon Zivilisten.",
+    "C3": "{ships8} Schlachtschiffe in Pearl Harbor (das alte Zielschiff Utah wird nicht mitgezählt).",
+    "C4": "{carriers} japanische Flugzeugträger und etwa {planes} Flugzeuge.",
+    "C5": "Die Vereinigten Staaten lieferten etwa {oil} des japanischen Erdöls.",
+    "C6": "Japanische Vermögen im Juli 1941 eingefroren; Ölexporte am 1. August 1941 gestoppt.",
+    "C7": "Japans Ziel war das Öl Niederländisch-Indiens; Pearl Harbor sollte die US-Flotte fernhalten.",
+    "C8": "Ohne den Angriff zieht Japan trotzdem nach Süden.",
+    "C9": "Die Abstimmung im Repräsentantenhaus am 8. Dezember 1941: {vote}.",
+    "C10": "Historiker bezweifeln, dass der Kongress für den Krieg gestimmt hätte.",
+    "C11": "Der genehmigte Kriegsplan der Pazifikflotte war offensiv: auslaufen und kämpfen.",
+    "C12": "Nimitz, 1965: auf See \"we could have lost ALL of our trained men\".",
+    "C13": "Ein flacher Hafen: Von den {ships8} Schlachtschiffen kehrten nur die Arizona und die Oklahoma nie in den Dienst zurück.",
+    "C13b": "Unser Diagramm: Monate außer Dienst vom 7. Dezember 1941 bis zur Rückkehr jedes Schiffs.",
+    "C14": "Der Angriff hat der Marine vielleicht Schlimmeres erspart."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si Japón nunca hubiera atacado Pearl Harbor?",
+   "title_html": "¿Y si Japón nunca hubiera atacado <em>Pearl Harbor</em>?",
+   "seo_title": "¿Y si Japón nunca hubiera atacado Pearl Harbor? | Caso 020 | Pandas Lab",
+   "description": "El 7 de diciembre de 1941 lo cambió todo. Sin el ataque, Japón sigue necesitando petróleo y la Marina de EE. UU. tiene su propio plan. Los hechos, el otro 1941 y todas las fuentes.",
+   "lede": "El 7 de diciembre de 1941 lo cambió todo. ¿Y si aquella mañana nunca hubiera llegado? Los hechos están documentados; el otro 1941 es un escenario, construido con lo que escribieron de verdad los historiadores de la Marina.",
+   "q_h2": "Una mañana que <em>lo cambió todo</em>",
+   "q_p": [
+    "El 7 de diciembre de 1941, la primera oleada alcanzó Pearl Harbor a las 7:55. En menos de dos horas murieron {dead} estadounidenses, {civ} de ellos civiles [OBSERVED]. En el puerto había {ships8} acorazados, y {carriers} portaaviones japoneses habían lanzado unos {planes} aviones [OBSERVED].",
+    "¿Por qué atacar? Por el petróleo. Estados Unidos suministraba en torno al {oil} del petróleo de Japón [ESTIMATE], y el 1 de agosto de 1941 detuvo las exportaciones de petróleo a Japón [OBSERVED]."
+   ],
+   "q_note": "¿y si no hubiera habido ataque? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{dead}",
+     "text": "Estadounidenses muertos el 7 de diciembre de 1941, {civ} de ellos civiles [OBSERVED]. Es la cifra total más documentada.",
+     "alt": "Marinero de fieltro en un cañón antiaéreo mientras arden los acorazados a su espalda"
+    },
+    {
+     "big": "{oil}",
+     "text": "La parte del petróleo de Japón que llegaba de Estados Unidos, según las estimaciones de los historiadores [ESTIMATE]. Cuando se cortó, Japón tuvo que buscar petróleo en otra parte.",
+     "alt": "Almirante de fieltro estudiando un mapa del Sudeste Asiático a la luz de una lámpara"
+    },
+    {
+     "text": "El verdadero objetivo era el petróleo de las Indias Orientales Neerlandesas. Atacar Pearl Harbor debía impedir que la flota estadounidense estorbara el avance hacia el sur [OBSERVED].",
+     "alt": "Trabajador petrolero de fieltro en una costa tropical con torres de perforación y un petrolero"
+    },
+    {
+     "text": "El plan de guerra aprobado de la flota del Pacífico era ofensivo: al estallar la guerra, salir al mar y combatir [OBSERVED]. Eso significaba acorazados contra {carriers} portaaviones japoneses.",
+     "alt": "Oficial de fieltro con prismáticos en la cubierta de un acorazado en alta mar"
+    }
+   ],
+   "m_h2": "El otro <em>1941</em>",
+   "m_p": [
+    "Ahora quita el ataque. Japón avanza igualmente hacia el sur en busca de petróleo [SCENARIO]. En la realidad, la Cámara de Representantes votó la guerra el 8 de diciembre de 1941 por {vote} [OBSERVED]. Sin Pearl Harbor, los historiadores dudan de que el Congreso hubiera votado la guerra [HYPOTHESIS].",
+    "Y si la guerra hubiera llegado de todos modos, el plan de la Marina era salir al mar y combatir. Escribiendo en 1965, el almirante Nimitz juzgó que en el mar \"we could have lost ALL of our trained men\", podríamos haber perdido a TODOS nuestros hombres entrenados [HYPOTHESIS].",
+    "Aquí está el giro: Pearl Harbor es poco profundo. De los {ships8} acorazados alcanzados, {back} volvieron a combatir; solo el Arizona y el Oklahoma no regresaron nunca [OBSERVED]. Los barcos hundidos en aguas profundas no se habrían podido reflotar."
+   ],
+   "chart_m": {
+    "title": "De vuelta en servicio",
+    "sub": "meses fuera de servicio después del 7 de diciembre de 1941 · fechas de regreso del Naval History and Heritage Command",
+    "rows": [
+     "Maryland",
+     "Pennsylvania",
+     "Tennessee",
+     "Nevada",
+     "California",
+     "West Virginia"
+    ],
+    "read": "Cómo leerlo: cada barra indica cuántos meses estuvo fuera de combate un acorazado. Las tres barras más largas son barcos que se hundieron en el puerto poco profundo y fueron reflotados. El Arizona y el Oklahoma no tienen barra: nunca volvieron.",
+    "note": ""
+   },
+   "v_h2": "Una mañana terrible. <em>Sin resolver.</em>",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el ataque mató a {dead} estadounidenses, el petróleo estaba en el centro de todo y {back} de los {ships8} acorazados alcanzados volvieron a combatir [OBSERVED].",
+    "<b>Lo que no sabemos:</b> cuánto habría costado una batalla en alta mar. Aquella mañana terrible quizá le ahorró a la Marina algo peor [HYPOTHESIS]. ¿Habría entrado Estados Unidos en la guerra sin Pearl Harbor?"
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "El ataque del 7 de diciembre de 1941: primera oleada a las 7:55, menos de dos horas.",
+    "C2": "{dead} estadounidenses muertos, {civ} de ellos civiles.",
+    "C3": "{ships8} acorazados en Pearl Harbor (no se cuenta el viejo buque blanco Utah).",
+    "C4": "{carriers} portaaviones japoneses y unos {planes} aviones.",
+    "C5": "Estados Unidos suministraba en torno al {oil} del petróleo de Japón.",
+    "C6": "Bienes japoneses congelados en julio de 1941; exportaciones de petróleo detenidas el 1 de agosto de 1941.",
+    "C7": "El objetivo de Japón era el petróleo de las Indias Orientales Neerlandesas; Pearl Harbor debía mantener alejada a la flota estadounidense.",
+    "C8": "Sin el ataque, Japón avanza igualmente hacia el sur.",
+    "C9": "La votación de la Cámara del 8 de diciembre de 1941: {vote}.",
+    "C10": "Los historiadores dudan de que el Congreso hubiera votado la guerra.",
+    "C11": "El plan de guerra aprobado de la flota del Pacífico era ofensivo: salir al mar y combatir.",
+    "C12": "Nimitz, 1965: en el mar \"we could have lost ALL of our trained men\".",
+    "C13": "Un puerto poco profundo: de los {ships8} acorazados, solo el Arizona y el Oklahoma no volvieron nunca al servicio.",
+    "C13b": "Nuestro gráfico: meses fuera de servicio desde el 7 de diciembre de 1941 hasta el regreso de cada barco.",
+    "C14": "El ataque quizá le ahorró a la Marina algo peor."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si le Japon n'avait jamais attaqué Pearl Harbor ?",
+   "title_html": "Et si le Japon n'avait jamais attaqué <em>Pearl Harbor</em> ?",
+   "seo_title": "Et si le Japon n'avait jamais attaqué Pearl Harbor ? | Affaire 020 | Pandas Lab",
+   "description": "Le 7 décembre 1941 a tout changé. Sans l'attaque, le Japon a toujours besoin de pétrole et la marine américaine a son propre plan. Les faits, l'autre 1941 et toutes les sources.",
+   "lede": "Le 7 décembre 1941 a tout changé. Et si ce matin-là n'était jamais venu ? Les faits sont établis ; l'autre 1941 est un scénario, construit à partir de ce que les historiens de la marine ont réellement écrit.",
+   "q_h2": "Un matin qui a <em>tout changé</em>",
+   "q_p": [
+    "Le 7 décembre 1941, la première vague a frappé Pearl Harbor à 7:55. En moins de deux heures, {dead} Américains ont été tués, dont {civ} civils [OBSERVED]. {ships8} cuirassés étaient au port, et {carriers} porte-avions japonais avaient lancé environ {planes} avions [OBSERVED].",
+    "Pourquoi attaquer ? Le pétrole. Les États-Unis fournissaient environ {oil} du pétrole du Japon [ESTIMATE], et le 1er août 1941 ils ont stoppé leurs exportations de pétrole vers le Japon [OBSERVED]."
+   ],
+   "q_note": "et s'il n'y avait pas eu d'attaque ? →",
+   "e_h2": "Quatre <em>pièces à conviction</em>",
+   "ex": [
+    {
+     "big": "{dead}",
+     "text": "Américains tués le 7 décembre 1941, dont {civ} civils [OBSERVED]. C'est le total le plus documenté.",
+     "alt": "Marin en feutre à une pièce antiaérienne tandis que des cuirassés brûlent derrière lui"
+    },
+    {
+     "big": "{oil}",
+     "text": "La part du pétrole japonais qui venait des États-Unis, selon les estimations des historiens [ESTIMATE]. Une fois coupée, le Japon devait trouver du pétrole ailleurs.",
+     "alt": "Amiral en feutre étudiant une carte de l'Asie du Sud-Est à la lumière d'une lampe"
+    },
+    {
+     "text": "La vraie cible était le pétrole des Indes orientales néerlandaises. Frapper Pearl Harbor devait empêcher la flotte américaine de gêner l'avancée vers le sud [OBSERVED].",
+     "alt": "Ouvrier pétrolier en feutre sur une côte tropicale avec des derricks et un pétrolier"
+    },
+    {
+     "text": "Le plan de guerre approuvé de la flotte du Pacifique était offensif : dès le début de la guerre, prendre la mer et combattre [OBSERVED]. Cela voulait dire des cuirassés face à {carriers} porte-avions japonais.",
+     "alt": "Officier en feutre avec des jumelles sur le pont d'un cuirassé en mer"
+    }
+   ],
+   "m_h2": "L'autre <em>1941</em>",
+   "m_p": [
+    "Retire maintenant l'attaque. Le Japon avance quand même vers le sud pour le pétrole [SCENARIO]. Dans la réalité, la Chambre des représentants a voté la guerre le 8 décembre 1941 par {vote} [OBSERVED]. Sans Pearl Harbor, les historiens doutent que le Congrès aurait voté la guerre [HYPOTHESIS].",
+    "Et si la guerre était venue malgré tout, le plan de la marine était de prendre la mer et de combattre. En 1965, l'amiral Nimitz a jugé qu'en mer \"we could have lost ALL of our trained men\", nous aurions pu perdre TOUS nos hommes entraînés [HYPOTHESIS].",
+    "Voici le retournement : Pearl Harbor est peu profond. Sur les {ships8} cuirassés touchés, {back} sont revenus au combat ; seuls l'Arizona et l'Oklahoma ne sont jamais revenus [OBSERVED]. Des navires coulés en eau profonde n'auraient pas pu être renfloués."
+   ],
+   "chart_m": {
+    "title": "De retour en service",
+    "sub": "mois hors service après le 7 décembre 1941 · dates de retour du Naval History and Heritage Command",
+    "rows": [
+     "Maryland",
+     "Pennsylvania",
+     "Tennessee",
+     "Nevada",
+     "California",
+     "West Virginia"
+    ],
+    "read": "Comment le lire : chaque barre indique pendant combien de mois un cuirassé est resté hors de combat. Les trois barres les plus longues sont des navires coulés dans le port peu profond puis renfloués. L'Arizona et l'Oklahoma n'ont pas de barre : ils ne sont jamais revenus.",
+    "note": ""
+   },
+   "v_h2": "Un matin terrible. <em>Toujours non résolu.</em>",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> l'attaque a tué {dead} Américains, le pétrole était au cœur de tout, et {back} des {ships8} cuirassés touchés sont revenus au combat [OBSERVED].",
+    "<b>Ce que l'on ne sait pas :</b> ce qu'aurait coûté une bataille en haute mer. Ce matin terrible a peut-être épargné quelque chose de pire à la marine [HYPOTHESIS]. L'Amérique serait-elle entrée en guerre sans Pearl Harbor ?"
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "L'attaque du 7 décembre 1941 : première vague à 7:55, moins de deux heures.",
+    "C2": "{dead} Américains tués, dont {civ} civils.",
+    "C3": "{ships8} cuirassés à Pearl Harbor (le vieux navire-cible Utah n'est pas compté).",
+    "C4": "{carriers} porte-avions japonais et environ {planes} avions.",
+    "C5": "Les États-Unis fournissaient environ {oil} du pétrole du Japon.",
+    "C6": "Avoirs japonais gelés en juillet 1941 ; exportations de pétrole stoppées le 1er août 1941.",
+    "C7": "L'objectif du Japon était le pétrole des Indes orientales néerlandaises ; Pearl Harbor devait tenir la flotte américaine à distance.",
+    "C8": "Sans l'attaque, le Japon avance quand même vers le sud.",
+    "C9": "Le vote de la Chambre du 8 décembre 1941 : {vote}.",
+    "C10": "Les historiens doutent que le Congrès aurait voté la guerre.",
+    "C11": "Le plan de guerre approuvé de la flotte du Pacifique était offensif : prendre la mer et combattre.",
+    "C12": "Nimitz, 1965 : en mer \"we could have lost ALL of our trained men\".",
+    "C13": "Un port peu profond : sur les {ships8} cuirassés, seuls l'Arizona et l'Oklahoma ne sont jamais revenus en service.",
+    "C13b": "Notre graphique : mois hors service du 7 décembre 1941 au retour de chaque navire.",
+    "C14": "L'attaque a peut-être épargné quelque chose de pire à la marine."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}

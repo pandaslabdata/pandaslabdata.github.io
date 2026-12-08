@@ -1,0 +1,593 @@
+{
+ "_comment": [
+  "Site page of Case 071. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 07/12/2026 from case071.json, SCRIPT_EN.md (Science QA v2) and Dossier D10."
+ ],
+ "case": "071",
+ "engine_case": "Motore Vox/cases/case071.json",
+ "world": "maps",
+ "status": "CLOSED",
+ "updated": "2026-12-07",
+ "dominant_label": "SIMULATION",
+ "yt": "i9WnJMkopOw",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_071/parts/clips2/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_awake.jpg",
+  "src_dir": "../Motore Vox/assets/case_071",
+  "copy": {
+   "cover.jpg": "raw/071_E_COVER.png",
+   "p_awake.jpg": "raw/071_A_AWAKE.png",
+   "p_night.jpg": "raw/071_B_NIGHT.png",
+   "p_falling.jpg": "raw/071_C_FALLING.png",
+   "p_map.jpg": "board/071_MAP_PHOTO.png"
+  }
+ },
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/i9WnJMkopOw"
+  }
+ ],
+ "related": [
+  "068",
+  "067"
+ ],
+ "numbers": {
+  "nemo_pos": {
+   "raw": "48°52.6′S 123°23.6′W"
+  },
+  "d_land": {
+   "v": 2688,
+   "d": 0,
+   "u": " km"
+  },
+  "d_land_mi": {
+   "v": 1670,
+   "d": 0,
+   "u": " mi"
+  },
+  "d_rapa": {
+   "v": 2694,
+   "d": 0,
+   "u": " km"
+  },
+  "iss_alt": {
+   "r": [
+    370,
+    460
+   ],
+   "d": 0,
+   "u": " km"
+  },
+  "iss_mi": {
+   "v": 250,
+   "d": 0,
+   "u": " mi"
+  },
+  "iss_max": {
+   "r": [
+    2200,
+    2460
+   ],
+   "d": 0,
+   "u": " km"
+  },
+  "iss_max_hi": {
+   "v": 2460,
+   "d": 0,
+   "u": " km"
+  },
+  "iss_420": {
+   "v": 420,
+   "d": 0,
+   "u": " km"
+  },
+  "min12": {
+   "v": 12,
+   "d": 0,
+   "u": " min",
+   "pre": "~"
+  },
+  "maher": {
+   "v": 1,
+   "d": 0,
+   "u": " km"
+  },
+  "shift": {
+   "v": 17,
+   "d": 0,
+   "u": " km"
+  },
+  "shift_mi": {
+   "v": 11,
+   "d": 0,
+   "u": " mi"
+  },
+  "circ": {
+   "v": 22.4,
+   "d": 1
+  },
+  "russia": {
+   "v": 17.1,
+   "d": 1
+  },
+  "cem": {
+   "r": [
+    250,
+    300
+   ],
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_awake.jpg"
+  },
+  {
+   "claim": "C10",
+   "img": "p_night.jpg"
+  },
+  {
+   "claim": "C11",
+   "img": "p_falling.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_map.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C9",
+    "C10",
+    "C1",
+    "C8"
+   ],
+   "axis_max": 3000,
+   "axis": [
+    0,
+    1000,
+    2000,
+    3000
+   ],
+   "axis_u": " km",
+   "rows": [
+    {
+     "val": "iss_alt",
+     "width": 415,
+     "color": "gold"
+    },
+    {
+     "val": "iss_max",
+     "width": 2460,
+     "color": "fern"
+    },
+    {
+     "val": "d_land",
+     "width": 2688,
+     "color": "blue"
+    },
+    {
+     "val": "d_rapa",
+     "width": 2694,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C6",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12",
+  "S1",
+  "MAP"
+ ],
+ "source_names": {
+  "C1": "Guinness World Records · Remotest spot from land",
+  "C2": "GSHHG v2.3.7 coastline (Wessel & Smith) · Pandas Lab calculation",
+  "C3": "GSHHG v2.3.7 coastline (Wessel & Smith)",
+  "C6": "Pandas Lab calculation on GSHHG",
+  "C8": "Pandas Lab calculation on GSHHG",
+  "C9": "NASA · International Space Station",
+  "C10": "Pandas Lab geometry · NASA ISS altitude",
+  "C11": "NASA History · Mir reenters Earth's atmosphere",
+  "C12": "Phys.org (AFP, 2018) · Point Nemo, the spacecraft graveyard",
+  "S1": "Pandas Lab · ISS overhead-pass model",
+  "MAP": "Natural Earth · 1:10m coastlines (public domain)"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "calc",
+  "C3": "data",
+  "C6": "calc",
+  "C8": "calc",
+  "C9": "full",
+  "C10": "calc",
+  "C11": "full",
+  "C12": "full",
+  "S1": "calc",
+  "MAP": "data"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you woke up at Point Nemo?",
+   "title_html": "What if you woke up at <em>Point Nemo</em>?",
+   "seo_title": "What If You Woke Up at Point Nemo? | Case 071 | Pandas Lab",
+   "description": "No ship, no signal, just a life raft at the spot farthest from any land. Who would be closest, what falls from the sky, and why even the maps disagree. The evidence and every source.",
+   "lede": "No ship. No signal. Just a life raft, at the spot in the ocean farthest from any land. Here is where you'd be, who would be closest, and why the maps can't quite agree.",
+   "q_h2": "Alone at the <em>farthest</em> point",
+   "q_p": [
+    "Point Nemo lies at {nemo_pos}, the spot in the ocean farthest from any land [ESTIMATE]. Nobody wakes up there by accident: this case is a [SCENARIO].",
+    "Whichever way you paddle, the nearest land is about {d_land} away ({d_land_mi}): three tiny islands, Ducie, Motu Nui and Maher, all at the same distance [ESTIMATE]. The closest place where people live, Rapa Nui (Easter Island), is even farther, about {d_rapa} [ESTIMATE]."
+   ],
+   "q_note": "so who is closest to you? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{d_land}",
+     "text": "Every direction leads to land at least {d_land} away. That is how the point is defined, so it holds whichever way you paddle [ESTIMATE].",
+     "alt": "Felt castaway waking up in an orange life raft on a rough ocean"
+    },
+    {
+     "big": "≤ {iss_max_hi}",
+     "text": "The International Space Station orbits {iss_alt} up, about {iss_mi} [OBSERVED]. Whenever it is above your horizon it is at most {iss_max} away, closer than any land. If no ship is nearby, your nearest neighbours might be astronauts [ESTIMATE].",
+     "alt": "Felt castaway pointing at the night sky from the life raft"
+    },
+    {
+     "big": "2001",
+     "text": "Space agencies aim old spacecraft at this empty stretch of the South Pacific. Russia's Mir station came down in the South Pacific in a controlled reentry on March 23, 2001 [OBSERVED]. The press estimates {cem} vehicles in the area, but no reentry coordinates are public [ESTIMATE].",
+     "alt": "Felt castaway watching burning debris streak across a sunset sky"
+    },
+    {
+     "big": "{circ} <small>million km²</small>",
+     "text": "Draw a circle of {d_land} around you: about {circ} million km² of ocean with no land inside, against {russia} million km² for Russia [ESTIMATE]. The three islands sit exactly on its edge.",
+     "alt": "Map of the South Pacific with a red pin on Point Nemo"
+    }
+   ],
+   "chart_e": {
+    "title": "Who is closest?",
+    "sub": "distance from Point Nemo · computed in code from NASA and GSHHG values",
+    "rows": [
+     "Space station, straight overhead",
+     "Space station, anywhere above the horizon",
+     "Nearest land: Ducie, Motu Nui, Maher",
+     "Nearest people on land: Rapa Nui"
+    ],
+    "read": "How to read it: each bar is how far something is from your raft. Both space station bars are shorter than the land bars: while it passes over, it is your nearest neighbour.",
+    "note": "The space station is above your horizon only for a few minutes at a time; its bars show the distance during those minutes [ESTIMATE]."
+   },
+   "m_h2": "One pass <em>overhead</em>",
+   "m_p": [
+    "We modelled one pass of the space station straight over the point, on a circular orbit {iss_420} up. For about {min12} it is closer to you than any land [SIMULATION].",
+    "It is a simple geometric model, not a tracking forecast: real passes are rarely straight overhead, and they are shorter.",
+    "Even the maps disagree on where you are. Maher Island, about {maher} long, is missing from one of the most used coastline datasets [OBSERVED]. Recompute the point on that data and it moves about {shift} ({shift_mi}) [ESTIMATE]. The coastlines on our map come from Natural Earth [OBSERVED]."
+   ],
+   "v_h2": "Alone, but not <em>unseen</em>.",
+   "v_p": [
+    "<b>What we know:</b> the nearest land is about {d_land} away in every direction, people live even farther off, and a passing space station can be closer than all of it.",
+    "<b>What we don't:</b> exactly where the point is. It depends on which coastline you trust, and one tiny island is enough to move it [ESTIMATE]. Out there, it would be just you. And the ocean."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Point Nemo's published position and its distance from the three nearest islands.",
+    "C2": "Our recalculation on the GSHHG coastline: the point moves about {shift}.",
+    "C3": "Maher Island, about {maher} long, has no outline in the GSHHG coastline.",
+    "C6": "Our calculation: a circle of {d_land} covers about {circ} million km², against {russia} million km² for Russia.",
+    "C8": "Our calculation: the nearest inhabited land, Rapa Nui, about {d_rapa} away.",
+    "C9": "The space station's altitude: {iss_alt}.",
+    "C10": "Our geometry: above the horizon, the space station is at most {iss_max} away.",
+    "C11": "Mir's controlled reentry into the South Pacific, March 23, 2001.",
+    "C12": "The spacecraft cemetery: a press estimate of {cem} vehicles, no public reentry coordinates.",
+    "S1": "Our model of one overhead pass at {iss_420}: closer than any land for about {min12}.",
+    "MAP": "The coastlines drawn on our map, in an equal-area projection."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se ti svegliassi a Point Nemo?",
+   "title_html": "E se ti svegliassi a <em>Point Nemo</em>?",
+   "seo_title": "E se ti svegliassi a Point Nemo? | Caso 071 | Pandas Lab",
+   "description": "Nessuna nave, nessun segnale, solo una zattera nel punto più lontano da qualsiasi terra. Chi sarebbe il più vicino, cosa cade dal cielo e perché perfino le mappe non sono d'accordo. Le prove e tutte le fonti.",
+   "lede": "Nessuna nave. Nessun segnale. Solo una zattera, nel punto dell'oceano più lontano da qualsiasi terra. Ecco dove saresti, chi ti sarebbe più vicino e perché le mappe non sono del tutto d'accordo.",
+   "q_h2": "Soli nel punto <em>più lontano</em>",
+   "q_p": [
+    "Point Nemo si trova a {nemo_pos}, il punto dell'oceano più lontano da qualsiasi terra [ESTIMATE]. Nessuno ci si sveglia per caso: questo caso è uno [SCENARIO].",
+    "In qualunque direzione remi, la terra più vicina è a circa {d_land} ({d_land_mi}): tre isolette, Ducie, Motu Nui e Maher, tutte alla stessa distanza [ESTIMATE]. Il luogo abitato più vicino, Rapa Nui (l'Isola di Pasqua), è ancora più lontano, a circa {d_rapa} [ESTIMATE]."
+   ],
+   "q_note": "e allora chi ti è più vicino? →",
+   "e_h2": "Quattro <em>reperti</em>",
+   "ex": [
+    {
+     "big": "{d_land}",
+     "text": "Ogni direzione porta a una terra lontana almeno {d_land}. È la definizione stessa del punto, quindi vale ovunque tu remi [ESTIMATE].",
+     "alt": "Naufrago di feltro che si sveglia in una zattera arancione sull'oceano in tempesta"
+    },
+    {
+     "big": "≤ {iss_max_hi}",
+     "text": "La Stazione spaziale internazionale orbita a {iss_alt} di quota, circa {iss_mi} [OBSERVED]. Quando è sopra il tuo orizzonte dista al massimo {iss_max}, meno di qualsiasi terra. Se non passa una nave, i tuoi vicini più prossimi potrebbero essere degli astronauti [ESTIMATE].",
+     "alt": "Naufrago di feltro che indica il cielo notturno dalla zattera"
+    },
+    {
+     "big": "2001",
+     "text": "Le agenzie spaziali indirizzano i vecchi veicoli verso questo tratto vuoto del Pacifico meridionale. La stazione russa Mir è rientrata in modo controllato nel Pacifico meridionale il 23 marzo 2001 [OBSERVED]. La stampa stima {cem} veicoli nella zona, ma le coordinate dei rientri non sono pubbliche [ESTIMATE].",
+     "alt": "Naufrago di feltro che guarda detriti in fiamme attraversare il cielo al tramonto"
+    },
+    {
+     "big": "{circ} <small>milioni di km²</small>",
+     "text": "Traccia un cerchio di {d_land} intorno a te: circa {circ} milioni di km² di oceano senza terra all'interno, contro i {russia} milioni di km² della Russia [ESTIMATE]. Le tre isole stanno esattamente sul bordo.",
+     "alt": "Mappa del Pacifico meridionale con uno spillo rosso su Point Nemo"
+    }
+   ],
+   "chart_e": {
+    "title": "Chi è più vicino?",
+    "sub": "distanza da Point Nemo · calcolata in codice dai valori di NASA e GSHHG",
+    "rows": [
+     "Stazione spaziale, proprio sopra di te",
+     "Stazione spaziale, ovunque sopra l'orizzonte",
+     "Terra più vicina: Ducie, Motu Nui, Maher",
+     "Persone più vicine sulla terraferma: Rapa Nui"
+    ],
+    "read": "Come si legge: ogni barra è la distanza dalla tua zattera. Le due barre della stazione spaziale sono più corte di quelle della terra: mentre passa, è lei la tua vicina più prossima.",
+    "note": "La stazione spaziale resta sopra il tuo orizzonte solo per pochi minuti alla volta; le sue barre mostrano la distanza in quei minuti [ESTIMATE]."
+   },
+   "m_h2": "Un passaggio <em>sopra di te</em>",
+   "m_p": [
+    "Abbiamo simulato un passaggio della stazione spaziale proprio sopra il punto, su un'orbita circolare a {iss_420} di quota. Per circa {min12} ti è più vicina di qualsiasi terra [SIMULATION].",
+    "È un modello geometrico semplice, non una previsione di tracciamento: i passaggi reali raramente sono esattamente sopra la testa, e durano meno.",
+    "Perfino le mappe non sono d'accordo su dove ti trovi. L'isola di Maher, lunga circa {maher}, manca in uno dei dataset di coste più usati [OBSERVED]. Ricalcolando il punto su quei dati si sposta di circa {shift} ({shift_mi}) [ESTIMATE]. Le coste della nostra mappa vengono da Natural Earth [OBSERVED]."
+   ],
+   "v_h2": "Soli, ma non <em>invisibili</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> la terra più vicina è a circa {d_land} in ogni direzione, le persone vivono ancora più lontano e una stazione spaziale di passaggio può esserti più vicina di tutto il resto.",
+    "<b>Cosa non sappiamo:</b> dove sia esattamente il punto. Dipende da quale linea di costa usi, e basta un'isoletta per spostarlo [ESTIMATE]. Là fuori ci saresti solo tu. E l'oceano."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "La posizione pubblicata di Point Nemo e la sua distanza dalle tre isole più vicine.",
+    "C2": "Il nostro ricalcolo sulla linea di costa GSHHG: il punto si sposta di circa {shift}.",
+    "C3": "L'isola di Maher, lunga circa {maher}, non ha un contorno nella linea di costa GSHHG.",
+    "C6": "Nostro calcolo: un cerchio di {d_land} copre circa {circ} milioni di km², contro i {russia} milioni di km² della Russia.",
+    "C8": "Nostro calcolo: la terra abitata più vicina, Rapa Nui, a circa {d_rapa}.",
+    "C9": "La quota della stazione spaziale: {iss_alt}.",
+    "C10": "Nostra geometria: sopra l'orizzonte, la stazione spaziale dista al massimo {iss_max}.",
+    "C11": "Il rientro controllato della Mir nel Pacifico meridionale, 23 marzo 2001.",
+    "C12": "Il cimitero dei veicoli spaziali: una stima giornalistica di {cem} veicoli, senza coordinate pubbliche dei rientri.",
+    "S1": "Il nostro modello di un passaggio sopra la testa a {iss_420}: più vicina di qualsiasi terra per circa {min12}.",
+    "MAP": "Le coste disegnate nella nostra mappa, in una proiezione equivalente."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du am Point Nemo aufwachen würdest?",
+   "title_html": "Was wäre, wenn du am <em>Point Nemo</em> aufwachen würdest?",
+   "seo_title": "Was wäre, wenn du am Point Nemo aufwachen würdest? | Fall 071 | Pandas Lab",
+   "description": "Kein Schiff, kein Signal, nur ein Rettungsfloß an dem Punkt, der am weitesten von jedem Land entfernt ist. Wer dir am nächsten wäre, was vom Himmel fällt und warum sich selbst die Karten nicht einig sind. Die Beweise und alle Quellen.",
+   "lede": "Kein Schiff. Kein Signal. Nur ein Rettungsfloß, an dem Punkt im Ozean, der am weitesten von jedem Land entfernt ist. Hier ist, wo du wärst, wer dir am nächsten wäre und warum die Karten sich nicht ganz einig sind.",
+   "q_h2": "Allein am <em>entlegensten</em> Punkt",
+   "q_p": [
+    "Point Nemo liegt bei {nemo_pos}, dem Punkt im Ozean, der am weitesten von jedem Land entfernt ist [ESTIMATE]. Dort wacht niemand zufällig auf: Dieser Fall ist ein [SCENARIO].",
+    "Egal in welche Richtung du paddelst, das nächste Land ist etwa {d_land} entfernt ({d_land_mi}): drei winzige Inseln, Ducie, Motu Nui und Maher, alle gleich weit weg [ESTIMATE]. Der nächste bewohnte Ort, Rapa Nui (die Osterinsel), liegt noch weiter weg, etwa {d_rapa} [ESTIMATE]."
+   ],
+   "q_note": "wer ist dir also am nächsten? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{d_land}",
+     "text": "Jede Richtung führt zu Land, das mindestens {d_land} entfernt ist. So ist der Punkt definiert, also gilt das, egal wohin du paddelst [ESTIMATE].",
+     "alt": "Schiffbrüchiger aus Filz wacht in einem orangen Rettungsfloß auf rauer See auf"
+    },
+    {
+     "big": "≤ {iss_max_hi}",
+     "text": "Die Internationale Raumstation kreist in {iss_alt} Höhe, etwa {iss_mi} [OBSERVED]. Immer wenn sie über deinem Horizont steht, ist sie höchstens {iss_max} entfernt, näher als jedes Land. Wenn kein Schiff in der Nähe ist, könnten deine nächsten Nachbarn Astronauten sein [ESTIMATE].",
+     "alt": "Schiffbrüchiger aus Filz zeigt vom Rettungsfloß in den Nachthimmel"
+    },
+    {
+     "big": "2001",
+     "text": "Raumfahrtagenturen lenken ausgediente Raumfahrzeuge in diesen leeren Teil des Südpazifiks. Die russische Station Mir ging am 23. März 2001 bei einem kontrollierten Wiedereintritt im Südpazifik nieder [OBSERVED]. Die Presse schätzt {cem} Raumfahrzeuge in der Gegend, aber Koordinaten der Wiedereintritte sind nicht öffentlich [ESTIMATE].",
+     "alt": "Schiffbrüchiger aus Filz sieht brennende Trümmer über einen Abendhimmel ziehen"
+    },
+    {
+     "big": "{circ} <small>Mio. km²</small>",
+     "text": "Zieh einen Kreis von {d_land} um dich: etwa {circ} Millionen km² Ozean ohne Land darin, gegenüber {russia} Millionen km² für Russland [ESTIMATE]. Die drei Inseln liegen genau auf seinem Rand.",
+     "alt": "Karte des Südpazifiks mit einer roten Nadel auf Point Nemo"
+    }
+   ],
+   "chart_e": {
+    "title": "Wer ist am nächsten?",
+    "sub": "Entfernung von Point Nemo · im Code aus Werten von NASA und GSHHG berechnet",
+    "rows": [
+     "Raumstation, genau über dir",
+     "Raumstation, irgendwo über dem Horizont",
+     "Nächstes Land: Ducie, Motu Nui, Maher",
+     "Nächste Menschen an Land: Rapa Nui"
+    ],
+    "read": "So liest man es: Jeder Balken ist eine Entfernung von deinem Floß. Beide Balken der Raumstation sind kürzer als die des Landes: Während sie vorbeizieht, ist sie deine nächste Nachbarin.",
+    "note": "Die Raumstation steht jeweils nur wenige Minuten über deinem Horizont; ihre Balken zeigen die Entfernung in diesen Minuten [ESTIMATE]."
+   },
+   "m_h2": "Ein Überflug <em>direkt über dir</em>",
+   "m_p": [
+    "Wir haben einen Überflug der Raumstation genau über dem Punkt modelliert, auf einer Kreisbahn in {iss_420} Höhe. Etwa {min12} lang ist sie dir näher als jedes Land [SIMULATION].",
+    "Es ist ein einfaches geometrisches Modell, keine Bahnvorhersage: Echte Überflüge gehen selten genau über dich hinweg, und sie sind kürzer.",
+    "Selbst die Karten sind sich nicht einig, wo du bist. Die Insel Maher, etwa {maher} lang, fehlt in einem der meistgenutzten Küstendatensätze [OBSERVED]. Berechnet man den Punkt mit diesen Daten neu, verschiebt er sich um etwa {shift} ({shift_mi}) [ESTIMATE]. Die Küsten auf unserer Karte stammen von Natural Earth [OBSERVED]."
+   ],
+   "v_h2": "Allein, aber nicht <em>unbeobachtet</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Das nächste Land ist in jeder Richtung etwa {d_land} entfernt, Menschen leben noch weiter weg, und eine vorbeiziehende Raumstation kann dir näher sein als all das.",
+    "<b>Was wir nicht wissen:</b> wo genau der Punkt liegt. Das hängt davon ab, welcher Küstenlinie man traut, und eine winzige Insel genügt, um ihn zu verschieben [ESTIMATE]. Dort draußen wärst nur du. Und der Ozean."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Die veröffentlichte Position von Point Nemo und seine Entfernung zu den drei nächsten Inseln.",
+    "C2": "Unsere Neuberechnung mit der GSHHG-Küstenlinie: Der Punkt verschiebt sich um etwa {shift}.",
+    "C3": "Die Insel Maher, etwa {maher} lang, hat in der GSHHG-Küstenlinie keinen Umriss.",
+    "C6": "Unsere Berechnung: Ein Kreis von {d_land} umfasst etwa {circ} Millionen km², gegenüber {russia} Millionen km² für Russland.",
+    "C8": "Unsere Berechnung: Das nächste bewohnte Land, Rapa Nui, ist etwa {d_rapa} entfernt.",
+    "C9": "Die Flughöhe der Raumstation: {iss_alt}.",
+    "C10": "Unsere Geometrie: Über dem Horizont ist die Raumstation höchstens {iss_max} entfernt.",
+    "C11": "Der kontrollierte Wiedereintritt der Mir in den Südpazifik am 23. März 2001.",
+    "C12": "Der Raumschiff-Friedhof: eine Pressegeschätzung von {cem} Raumfahrzeugen, keine öffentlichen Koordinaten der Wiedereintritte.",
+    "S1": "Unser Modell eines Überflugs in {iss_420} Höhe: etwa {min12} lang näher als jedes Land.",
+    "MAP": "Die Küsten auf unserer Karte, in einer flächentreuen Projektion."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si despertaras en el punto Nemo?",
+   "title_html": "¿Y si despertaras en el <em>punto Nemo</em>?",
+   "seo_title": "¿Y si despertaras en el punto Nemo? | Caso 071 | Pandas Lab",
+   "description": "Ni barco ni señal, solo una balsa salvavidas en el lugar más alejado de cualquier tierra. Quién estaría más cerca, qué cae del cielo y por qué ni los mapas se ponen de acuerdo. Las pruebas y todas las fuentes.",
+   "lede": "Ni barco. Ni señal. Solo una balsa salvavidas, en el punto del océano más alejado de cualquier tierra. Aquí está dónde estarías, quién estaría más cerca y por qué los mapas no terminan de ponerse de acuerdo.",
+   "q_h2": "Solo en el punto <em>más lejano</em>",
+   "q_p": [
+    "El punto Nemo está en {nemo_pos}, el lugar del océano más alejado de cualquier tierra [ESTIMATE]. Nadie despierta allí por casualidad: este caso es un [SCENARIO].",
+    "Remes hacia donde remes, la tierra más cercana está a unos {d_land} ({d_land_mi}): tres islas diminutas, Ducie, Motu Nui y Maher, todas a la misma distancia [ESTIMATE]. El lugar habitado más cercano, Rapa Nui (la isla de Pascua), está aún más lejos, a unos {d_rapa} [ESTIMATE]."
+   ],
+   "q_note": "¿y quién está más cerca de ti? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{d_land}",
+     "text": "Cada dirección lleva a una tierra a por lo menos {d_land}. Así se define el punto, de modo que vale remes hacia donde remes [ESTIMATE].",
+     "alt": "Náufrago de fieltro que despierta en una balsa naranja sobre un océano agitado"
+    },
+    {
+     "big": "≤ {iss_max_hi}",
+     "text": "La Estación Espacial Internacional orbita a {iss_alt} de altura, unas {iss_mi} [OBSERVED]. Siempre que está sobre tu horizonte se encuentra como mucho a {iss_max}, más cerca que cualquier tierra. Si no hay ningún barco cerca, tus vecinos más próximos podrían ser astronautas [ESTIMATE].",
+     "alt": "Náufrago de fieltro que señala el cielo nocturno desde la balsa"
+    },
+    {
+     "big": "2001",
+     "text": "Las agencias espaciales dirigen sus naves viejas hacia este tramo vacío del Pacífico Sur. La estación rusa Mir cayó en el Pacífico Sur en una reentrada controlada el 23 de marzo de 2001 [OBSERVED]. La prensa calcula {cem} naves en la zona, pero las coordenadas de las reentradas no son públicas [ESTIMATE].",
+     "alt": "Náufrago de fieltro que mira restos en llamas cruzar un cielo al atardecer"
+    },
+    {
+     "big": "{circ} <small>millones de km²</small>",
+     "text": "Traza un círculo de {d_land} a tu alrededor: unos {circ} millones de km² de océano sin tierra dentro, frente a los {russia} millones de km² de Rusia [ESTIMATE]. Las tres islas quedan justo en su borde.",
+     "alt": "Mapa del Pacífico Sur con un alfiler rojo en el punto Nemo"
+    }
+   ],
+   "chart_e": {
+    "title": "¿Quién está más cerca?",
+    "sub": "distancia desde el punto Nemo · calculada en código con valores de la NASA y GSHHG",
+    "rows": [
+     "Estación espacial, justo encima",
+     "Estación espacial, en cualquier punto sobre el horizonte",
+     "Tierra más cercana: Ducie, Motu Nui, Maher",
+     "Personas más cercanas en tierra: Rapa Nui"
+    ],
+    "read": "Cómo leerlo: cada barra es lo lejos que está algo de tu balsa. Las dos barras de la estación espacial son más cortas que las de tierra: mientras pasa, es tu vecina más próxima.",
+    "note": "La estación espacial solo está sobre tu horizonte unos minutos cada vez; sus barras muestran la distancia durante esos minutos [ESTIMATE]."
+   },
+   "m_h2": "Un paso <em>sobre tu cabeza</em>",
+   "m_p": [
+    "Modelamos un paso de la estación espacial justo por encima del punto, en una órbita circular a {iss_420} de altura. Durante unos {min12} está más cerca de ti que cualquier tierra [SIMULATION].",
+    "Es un modelo geométrico sencillo, no una predicción de seguimiento: los pasos reales rara vez van justo por encima, y son más cortos.",
+    "Ni siquiera los mapas coinciden en dónde estás. La isla Maher, de unos {maher} de largo, falta en uno de los conjuntos de datos de costas más usados [OBSERVED]. Si se recalcula el punto con esos datos, se desplaza unos {shift} ({shift_mi}) [ESTIMATE]. Las costas de nuestro mapa vienen de Natural Earth [OBSERVED]."
+   ],
+   "v_h2": "Solo, pero no <em>invisible</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> la tierra más cercana está a unos {d_land} en todas direcciones, la gente vive aún más lejos y una estación espacial de paso puede estar más cerca que todo eso.",
+    "<b>Lo que no sabemos:</b> dónde está exactamente el punto. Depende de qué línea de costa se use, y basta una isla diminuta para moverlo [ESTIMATE]. Allí fuera estarías solo tú. Y el océano."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "La posición publicada del punto Nemo y su distancia a las tres islas más cercanas.",
+    "C2": "Nuestro recálculo con la línea de costa GSHHG: el punto se desplaza unos {shift}.",
+    "C3": "La isla Maher, de unos {maher} de largo, no tiene contorno en la línea de costa GSHHG.",
+    "C6": "Nuestro cálculo: un círculo de {d_land} abarca unos {circ} millones de km², frente a los {russia} millones de km² de Rusia.",
+    "C8": "Nuestro cálculo: la tierra habitada más cercana, Rapa Nui, a unos {d_rapa}.",
+    "C9": "La altitud de la estación espacial: {iss_alt}.",
+    "C10": "Nuestra geometría: sobre el horizonte, la estación espacial está como mucho a {iss_max}.",
+    "C11": "La reentrada controlada de la Mir en el Pacífico Sur, 23 de marzo de 2001.",
+    "C12": "El cementerio de naves espaciales: una estimación de prensa de {cem} naves, sin coordenadas públicas de las reentradas.",
+    "S1": "Nuestro modelo de un paso por encima a {iss_420}: más cerca que cualquier tierra durante unos {min12}.",
+    "MAP": "Las costas dibujadas en nuestro mapa, en una proyección equivalente."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu te réveillais au point Nemo ?",
+   "title_html": "Et si tu te réveillais au <em>point Nemo</em> ?",
+   "seo_title": "Et si tu te réveillais au point Nemo ? | Affaire 071 | Pandas Lab",
+   "description": "Ni bateau ni signal, juste un radeau de survie à l'endroit le plus éloigné de toute terre. Qui serait le plus proche, ce qui tombe du ciel, et pourquoi même les cartes ne sont pas d'accord. Les preuves et toutes les sources.",
+   "lede": "Pas de bateau. Pas de signal. Juste un radeau de survie, à l'endroit de l'océan le plus éloigné de toute terre. Voici où tu serais, qui serait le plus proche, et pourquoi les cartes ne sont pas tout à fait d'accord.",
+   "q_h2": "Seul au point <em>le plus lointain</em>",
+   "q_p": [
+    "Le point Nemo se trouve à {nemo_pos}, l'endroit de l'océan le plus éloigné de toute terre [ESTIMATE]. Personne ne s'y réveille par hasard : cette affaire est un [SCENARIO].",
+    "Quelle que soit la direction où tu rames, la terre la plus proche est à environ {d_land} ({d_land_mi}) : trois îlots, Ducie, Motu Nui et Maher, tous à la même distance [ESTIMATE]. Le lieu habité le plus proche, Rapa Nui (l'île de Pâques), est encore plus loin, à environ {d_rapa} [ESTIMATE]."
+   ],
+   "q_note": "alors, qui est le plus proche de toi ? →",
+   "e_h2": "Quatre <em>pièces à conviction</em>",
+   "ex": [
+    {
+     "big": "{d_land}",
+     "text": "Chaque direction mène à une terre située à au moins {d_land}. C'est la définition même du point, donc c'est vrai quelle que soit la direction où tu rames [ESTIMATE].",
+     "alt": "Naufragé en feutre qui se réveille dans un radeau orange sur une mer agitée"
+    },
+    {
+     "big": "≤ {iss_max_hi}",
+     "text": "La Station spatiale internationale orbite à {iss_alt} d'altitude, environ {iss_mi} [OBSERVED]. Chaque fois qu'elle est au-dessus de ton horizon, elle est au plus à {iss_max}, plus près que n'importe quelle terre. Si aucun bateau ne passe, tes voisins les plus proches pourraient être des astronautes [ESTIMATE].",
+     "alt": "Naufragé en feutre qui montre le ciel nocturne depuis le radeau"
+    },
+    {
+     "big": "2001",
+     "text": "Les agences spatiales dirigent leurs vieux engins vers cette étendue vide du Pacifique Sud. La station russe Mir est retombée dans le Pacifique Sud lors d'une rentrée contrôlée le 23 mars 2001 [OBSERVED]. La presse estime à {cem} le nombre d'engins dans la zone, mais les coordonnées des rentrées ne sont pas publiques [ESTIMATE].",
+     "alt": "Naufragé en feutre qui regarde des débris enflammés traverser un ciel de coucher de soleil"
+    },
+    {
+     "big": "{circ} <small>millions de km²</small>",
+     "text": "Trace un cercle de {d_land} autour de toi : environ {circ} millions de km² d'océan sans aucune terre à l'intérieur, contre {russia} millions de km² pour la Russie [ESTIMATE]. Les trois îles se trouvent exactement sur son bord.",
+     "alt": "Carte du Pacifique Sud avec une épingle rouge sur le point Nemo"
+    }
+   ],
+   "chart_e": {
+    "title": "Qui est le plus proche ?",
+    "sub": "distance depuis le point Nemo · calculée en code à partir des valeurs de la NASA et de GSHHG",
+    "rows": [
+     "Station spatiale, juste au-dessus",
+     "Station spatiale, n'importe où au-dessus de l'horizon",
+     "Terre la plus proche : Ducie, Motu Nui, Maher",
+     "Habitants les plus proches : Rapa Nui"
+    ],
+    "read": "Comment le lire : chaque barre est la distance qui sépare quelque chose de ton radeau. Les deux barres de la station spatiale sont plus courtes que celles de la terre : quand elle passe, c'est ta plus proche voisine.",
+    "note": "La station spatiale ne reste au-dessus de ton horizon que quelques minutes à chaque fois ; ses barres montrent la distance pendant ces minutes [ESTIMATE]."
+   },
+   "m_h2": "Un passage <em>au-dessus de toi</em>",
+   "m_p": [
+    "Nous avons modélisé un passage de la station spatiale juste au-dessus du point, sur une orbite circulaire à {iss_420} d'altitude. Pendant environ {min12}, elle est plus proche de toi que n'importe quelle terre [SIMULATION].",
+    "C'est un modèle géométrique simple, pas une prévision de suivi : les vrais passages sont rarement juste au-dessus, et ils sont plus courts.",
+    "Même les cartes ne sont pas d'accord sur l'endroit où tu es. L'île Maher, longue d'environ {maher}, manque dans l'un des jeux de données de côtes les plus utilisés [OBSERVED]. Si l'on recalcule le point avec ces données, il se déplace d'environ {shift} ({shift_mi}) [ESTIMATE]. Les côtes de notre carte viennent de Natural Earth [OBSERVED]."
+   ],
+   "v_h2": "Seul, mais pas <em>invisible</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> la terre la plus proche est à environ {d_land} dans toutes les directions, les habitants vivent encore plus loin, et une station spatiale de passage peut être plus proche que tout cela.",
+    "<b>Ce que l'on ne sait pas :</b> où se trouve exactement le point. Cela dépend du trait de côte que l'on retient, et un minuscule îlot suffit à le déplacer [ESTIMATE]. Là-bas, il n'y aurait que toi. Et l'océan."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "La position publiée du point Nemo et sa distance aux trois îles les plus proches.",
+    "C2": "Notre recalcul sur le trait de côte GSHHG : le point se déplace d'environ {shift}.",
+    "C3": "L'île Maher, longue d'environ {maher}, n'a pas de contour dans le trait de côte GSHHG.",
+    "C6": "Notre calcul : un cercle de {d_land} couvre environ {circ} millions de km², contre {russia} millions de km² pour la Russie.",
+    "C8": "Notre calcul : la terre habitée la plus proche, Rapa Nui, à environ {d_rapa}.",
+    "C9": "L'altitude de la station spatiale : {iss_alt}.",
+    "C10": "Notre géométrie : au-dessus de l'horizon, la station spatiale est au plus à {iss_max}.",
+    "C11": "La rentrée contrôlée de Mir dans le Pacifique Sud, le 23 mars 2001.",
+    "C12": "Le cimetière d'engins spatiaux : une estimation de presse de {cem} engins, sans coordonnées publiques des rentrées.",
+    "S1": "Notre modèle d'un passage juste au-dessus à {iss_420} : plus proche que toute terre pendant environ {min12}.",
+    "MAP": "Les côtes dessinées sur notre carte, dans une projection équivalente."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ }
+}

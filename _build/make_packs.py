@@ -14,7 +14,8 @@ BUILD = SITE / "_build"
 OUT = SITE / "packs"
 PACKS = SITE / "_mock" / "pack"
 CHROME = next(p for p in [Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
-                          Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")] if p.exists())
+                          Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"),
+                          Path("/usr/bin/google-chrome"), Path("/usr/bin/chromium")] if p.exists())
 LANGS = ["en", "it", "de", "es", "fr"]
 README = {
  "en": "Pandas Lab case pack - Case {n}\n\nInside:\n- summary.pdf: the whole case (question, evidence, model, verdict, every source with its link)\n- chart_*.png: the felt charts, in high resolution\n- data.csv: the values behind the charts and the list of sources with their certainty labels\n\nFree for personal and classroom use with credit (Pandas Lab, pandaslab.it). Not for resale.\nThe case online: {url}\n",
@@ -83,7 +84,7 @@ def main():
                     w.writerow([title, strip(lab), strip(val), wv])
             w.writerow([])
             w.writerow(["claim", "certainty_label", "source", "links", "read"])
-            for li in re.findall(r"<li><b>(C\d+)</b> <span class=\"label[^\"]*\">(\w+)</span>.*?<span class=\"cite\">(.*?)</span>(.*?)</li>", html, re.S):
+            for li in re.findall(r"<li[^>]*><b>([A-Z][A-Za-z0-9]*)</b> <span class=\"label[^\"]*\">(\w+)</span>.*?<span class=\"(?:pk-)?cite\">(.*?)</span>(.*?)</li>", html, re.S):
                 claim, label, cite, rest = li
                 links = " ".join(htmlmod.unescape(u) for u in re.findall(r'href="([^"]+)"', rest))
                 name, _, read = strip(cite).rpartition(" · ")
