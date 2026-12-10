@@ -483,7 +483,7 @@ def make_wall(cases, dj, lang, h, ui, hj):
         say = h.get("steve_say", {}).get(n)
         if say:
             exps.append({"n": n, "href": href, "q": c["i18n"][lang]["title"], "label": c["dominant_label"], "face": say["face"], "say": say["text"],
-                         "img": f"/img/cases/{n}/{hj['_exp_img'].get(n, c['images']['cover'])}", "fx": CASE_FX.get(n, "dust")})
+                         "img": f"/img/cases/{n}/{c['images']['cover']}", "fx": CASE_FX.get(n, "dust")})   # always the official case cover (Michele)
     for d in dj["dossiers"]:
         dp = BUILD / "dossiers" / f"D{d['n']}.json"
         if not dp.exists() or not d.get("clip"):

@@ -593,14 +593,18 @@ footer a{color:var(--gold);text-decoration:none}
 .bubble{position:absolute;left:190px;top:0;max-width:200px;padding:12px 16px;font:600 22px/1.1 Caveat,cursive;color:#2b1a10;background:#f3e4c2;border-radius:18px;transform:rotate(2deg);transition:transform .25s}
 .bubble::after{content:"";position:absolute;left:24px;bottom:-14px;border:9px solid transparent;border-top-color:#f3e4c2}
 .bubble.pop{transform:rotate(2deg) scale(1.12)}
-.exps{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.exps{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x proximity;padding:18px 6px 22px;scrollbar-width:thin;scrollbar-color:#c9a45c55 transparent}
+.exps>.exp{flex:0 0 210px;scroll-snap-align:start;display:flex;flex-direction:column}
+.exps>.exp b{font-size:17px;white-space:nowrap}
+.exps>.exp .lbl{align-self:flex-start;margin-bottom:12px}
+.exps>.exp .exp-ph{margin-top:auto;padding-top:0}
 .exp{position:relative;display:block;padding:24px 18px 18px;color:#2b1a10;text-decoration:none;min-height:190px;
   background:#ead6ab url("/assets/board/paper1.webp") center/100% 100%}
 .exp:hover,.exp:focus-visible{transform:rotate(0) translateY(-6px)!important}
 .exp b{display:block;font:400 19px "Lilita One";color:#9c1c14;letter-spacing:.5px}
 .exp .q{display:block;font:600 24px/1.1 Caveat,cursive;margin-top:8px}
 .exp .lbl{display:inline-block;margin-top:10px;font:12px "Special Elite";letter-spacing:2px;color:#2c4f8a;border:2px solid #2c4f8a;padding:2px 7px;transform:rotate(-3deg)}
-.exp-ph{margin-top:12px;aspect-ratio:2/3;border:3px solid #fff;box-shadow:0 3px 6px #0005}
+.exp-ph{margin-top:12px;aspect-ratio:9/16;border:3px solid #fff;box-shadow:0 3px 6px #0005}
 .exp-ph img{object-fit:contain!important;transform:none!important;background:#1d2a44}
 .exp.next{background-color:#d9c69c;opacity:.88;outline:none}
 
@@ -616,7 +620,7 @@ footer a{color:var(--gold);text-decoration:none}
   .clip .meta{font-size:17px;margin-left:6px}
   .band{margin:56px 14px 30px;padding:18px 16px}
   .lab{grid-template-columns:1fr}.steve-spot{height:330px}.steve{transform:scale(.5)}.bubble{left:165px}
-  .exps{grid-template-columns:1fr}
+  .exps>.exp{flex-basis:72%}
 }
 @media (prefers-reduced-motion:reduce){.web-bg::before,.web-bg::after,.web-bg .dust,.clip .sway,.pin2::after,.live img,.live::after{animation:none!important}}
 .clip .realclip~.shade,.clip .shade:has(+.realclip){display:none}
@@ -659,7 +663,7 @@ footer a{color:var(--gold);text-decoration:none}
 .lab-band h2{margin:0;font:400 clamp(22px,2.4vw,32px) "Lilita One";color:#2b1a10;text-transform:uppercase}
 .lab-band p{margin:0;font:600 20px Caveat,cursive;color:#5a2a18}
 .steve-spot{grid-area:s;height:340px}
-.exps{grid-area:e;align-self:end}
+.exps{grid-area:e;align-self:end;min-width:0}
 .steve{left:20px;width:220px;height:310px;transform:none;cursor:pointer;transform-origin:50% 100%}
 .steve>img{position:absolute;inset:0;width:100%;height:100%}
 .steve .lid{position:absolute;border-radius:50%;transform:translate(-50%,-50%) scaleY(0);transition:transform .07s}
@@ -667,7 +671,7 @@ footer a{color:var(--gold);text-decoration:none}
 .steve.blink .lid{transform:translate(-50%,-50%) scaleY(1)}
 .bubble{left:150px;top:-6px}
 .exp{min-height:0;padding:20px 16px 14px}
-.exp-ph{aspect-ratio:2/3}
+.exp-ph{aspect-ratio:9/16}
 #worlds .band,#method .band{margin:46px auto 26px;padding:14px 26px}
 .sec{padding-top:10px;padding-bottom:10px}
 @media (max-width:820px){
