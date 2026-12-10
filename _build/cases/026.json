@@ -1,0 +1,542 @@
+{
+ "_comment": [
+  "Site page of Case 026. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 10/12/2026 from case026.json."
+ ],
+ "case": "026",
+ "engine_case": "Motore Vox/cases/case026.json",
+ "world": "earth",
+ "status": "CLOSED",
+ "updated": "2026-12-10",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_026/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_beach.jpg",
+  "src_dir": "../Motore Vox/assets/case_026",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 026 - WHAT IF YOU WERE ON THE BEACH IN 2004/026_COVER_v3.png",
+   "p_beach.jpg": "raw/026_A_BEACH.png",
+   "p_scientists.jpg": "raw/026_F_SCIENTISTS.png",
+   "p_drained.jpg": "raw/026_B2_SEA_DRAINED.png",
+   "p_girl.jpg": "raw/026_C_GIRL.png",
+   "p_siren.jpg": "raw/026_G_SIREN.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "031",
+  "071"
+ ],
+ "numbers": {
+  "mw": {
+   "v": 9.1,
+   "d": 1
+  },
+  "speed": {
+   "v": 670,
+   "d": 0,
+   "u": " km/h",
+   "pre": "~"
+  },
+  "rupt": {
+   "v": 1300,
+   "d": 0,
+   "u": " km",
+   "pre": "~"
+  },
+  "wave": {
+   "v": 10,
+   "d": 0,
+   "u": " m",
+   "pre": ">"
+  },
+  "dead": {
+   "v": 227898,
+   "d": 0
+  },
+  "ppl": {
+   "v": 100,
+   "d": 0,
+   "pre": "~"
+  },
+  "age": {
+   "v": 10,
+   "d": 0
+  },
+  "aceh": {
+   "v": 20,
+   "d": 0,
+   "u": " min"
+  },
+  "thai": {
+   "r": [
+    2,
+    2.5
+   ],
+   "d": [
+    0,
+    1
+   ],
+   "u": " h"
+  },
+  "som": {
+   "v": 7,
+   "d": 0,
+   "u": " h",
+   "pre": "~"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_scientists.jpg"
+  },
+  {
+   "claim": "C3b",
+   "img": "p_drained.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_girl.jpg"
+  },
+  {
+   "claim": "C11",
+   "img": "p_siren.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C4",
+    "C3b"
+   ],
+   "axis_max": 8,
+   "axis": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "axis_u": " h",
+   "rows": [
+    {
+     "val": "aceh",
+     "width": 0.33,
+     "color": "red"
+    },
+    {
+     "val": "thai",
+     "width": 2.25,
+     "color": "gold"
+    },
+    {
+     "val": "som",
+     "width": 7,
+     "color": "blue"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C3b",
+  "C3c",
+  "C4",
+  "C7",
+  "C8",
+  "C11",
+  "C12"
+ ],
+ "source_names": {
+  "C1": "USGS · M 9.1 Sumatra-Andaman earthquake",
+  "C2": "USGS PCMSC · Tsunami generation 2004",
+  "C3": "Merrifield et al. 2005 · Geophys. Res. Lett.",
+  "C3b": "Tsuji et al. 2006 · Earth Planets Space",
+  "C3c": "Natural Earth · Pandas Lab map",
+  "C4": "NOAA JetStream · The 2004 tsunami",
+  "C7": "AAG · Geography and the Indian Ocean tsunami",
+  "C8": "Reuters via NBC News, 2005",
+  "C11": "IOC-UNESCO · Indian Ocean warning system",
+  "C12": "US National Weather Service · Tsunami safety"
+ },
+ "read_override": {
+  "C1": "data",
+  "C2": "full",
+  "C3": "full",
+  "C3b": "abstract",
+  "C3c": "data",
+  "C4": "full",
+  "C7": "full",
+  "C8": "full",
+  "C11": "full",
+  "C12": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you were on the beach on December 26, 2004?",
+   "title_html": "What if you were on the <em>beach</em> on December 26, 2004?",
+   "seo_title": "What If You Were on the Beach on December 26, 2004? | Case 026 | Pandas Lab",
+   "description": "A magnitude 9.1 earthquake, an ocean with no alarm, and a ten-year-old who remembered her geography lesson. What really happened on the beaches of Thailand. The evidence and every source.",
+   "lede": "You are on a beach in Thailand on the morning of December 26, 2004. The sea is calm. Nobody knows what has just happened under the ocean.",
+   "q_h2": "An ocean with no <em>alarm</em>",
+   "q_p": [
+    "At 7:58 local time, a magnitude {mw} earthquake rips the seafloor off Sumatra. On the beach you barely feel it [SCENARIO].",
+    "We followed the wave hour by hour, from the seafloor to the coast, and checked every story against the sources."
+   ],
+   "q_note": "so what happens next? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{mw}",
+     "text": "The quake: magnitude {mw}, with a rupture about {rupt} long that took about eight minutes [OBSERVED].",
+     "alt": "Felt scientists watching a seismograph trace jump"
+    },
+    {
+     "big": "{thai}",
+     "text": "On the Thai coast the sea drained away first. The wave arrived {thai} after the quake [OBSERVED].",
+     "alt": "A felt beach with the sea drained away and people walking out on the seabed"
+    },
+    {
+     "big": "{ppl}",
+     "text": "On Maikhao beach a girl of {age} recognised the signs from a geography lesson. About {ppl} people left the beach, and no one there died [OBSERVED].",
+     "alt": "A felt girl pointing at the receding sea while holding her mother's hand"
+    },
+    {
+     "big": "2011",
+     "text": "Today a warning system covers the Indian Ocean. Its regional centres went live in 2011 [OBSERVED].",
+     "alt": "A tsunami siren tower on a felt beach with people walking inland"
+    }
+   ],
+   "chart_e": {
+    "title": "When the wave arrived",
+    "sub": "hours after the earthquake · NOAA, Tsuji et al. 2006",
+    "rows": [
+     "Aceh, Sumatra",
+     "Khao Lak, Thailand",
+     "Somalia"
+    ],
+    "read": "How to read it: the wave crossed the ocean at about {speed}, as fast as a jet [OBSERVED].",
+    "note": "Aceh was hit within {aceh}, Somalia after about {som} [OBSERVED]."
+   },
+   "m_h2": "The <em>sea</em> was the warning",
+   "m_p": [
+    "In 2004 the Indian Ocean had no tsunami warning system [OBSERVED].",
+    "The natural signs are strong shaking, the sea pulling back and a roar from the ocean [OBSERVED].",
+    "At Khao Lak the wave was more than {wave} high. Nearly {dead} people were killed or missing in 14 countries [OBSERVED]."
+   ],
+   "v_h2": "The <em>lesson</em> saved a beach.",
+   "v_p": [
+    "<b>What we know:</b> the quake, the speed of the wave, the drained sea and the girl's warning are all documented.",
+    "<b>What it means:</b> today there is an alarm, but your first warning is still the sea [OBSERVED]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "26 December 2004, 7:58 Thai time: magnitude {mw}, epicentre off Sumatra.",
+    "C2": "A rupture about {rupt} long, lasting about eight minutes.",
+    "C3": "The tsunami crossed the ocean at about {speed}; on the Thai coast the sea withdrew first.",
+    "C3b": "Thai coast: the sea pulled back, the wave came {thai} after the quake; more than {wave} at Khao Lak.",
+    "C3c": "Map: Natural Earth coastlines (public domain); arrival times as in the other sources.",
+    "C4": "No warning system in the Indian Ocean in 2004; {dead} dead or missing in 14 countries; Aceh within {aceh}, Somalia after about {som}.",
+    "C7": "A girl of {age} on Maikhao beach recognised the signs from a geography lesson.",
+    "C8": "About {ppl} people cleared from the beach; one of the few beaches of Phuket with no deaths.",
+    "C11": "Indian Ocean warning system: interim from 2005, regional centres live in 2011.",
+    "C12": "Natural warning signs: strong shaking, the sea draining away, a roar."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se fossi stato in spiaggia il 26 dicembre 2004?",
+   "title_html": "E se fossi stato in <em>spiaggia</em> il 26 dicembre 2004?",
+   "seo_title": "E se fossi stato in spiaggia il 26 dicembre 2004? | Caso 026 | Pandas Lab",
+   "description": "Un terremoto di magnitudo 9,1, un oceano senza allarme e una bambina che si ricordò la lezione di geografia. Cosa successe davvero sulle spiagge della Thailandia. Le prove e tutte le fonti.",
+   "lede": "Sei su una spiaggia della Thailandia la mattina del 26 dicembre 2004. Il mare è calmo. Nessuno sa cosa è appena successo sotto l'oceano.",
+   "q_h2": "Un oceano senza <em>allarme</em>",
+   "q_p": [
+    "Alle 7:58 ora locale un terremoto di magnitudo {mw} squarcia il fondale al largo di Sumatra. In spiaggia lo senti appena [SCENARIO].",
+    "Abbiamo seguito l'onda ora per ora, dal fondale alla costa, e verificato ogni racconto con le fonti."
+   ],
+   "q_note": "e poi cosa succede? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "{mw}",
+     "text": "Il terremoto: magnitudo {mw}, con una frattura lunga circa {rupt} che durò circa otto minuti [OBSERVED].",
+     "alt": "Scienziati in feltro guardano il tracciato di un sismografo che sobbalza"
+    },
+    {
+     "big": "{thai}",
+     "text": "Sulla costa thailandese il mare prima si ritirò. L'onda arrivò {thai} dopo il terremoto [OBSERVED].",
+     "alt": "Una spiaggia in feltro con il mare ritirato e persone che camminano sul fondale"
+    },
+    {
+     "big": "{ppl}",
+     "text": "Sulla spiaggia di Maikhao una bambina di {age} anni riconobbe i segnali da una lezione di geografia. Circa {ppl} persone lasciarono la spiaggia, e lì nessuno morì [OBSERVED].",
+     "alt": "Una bambina in feltro indica il mare che si ritira tenendo la mano della madre"
+    },
+    {
+     "big": "2011",
+     "text": "Oggi un sistema di allerta copre l'Oceano Indiano. I suoi centri regionali sono attivi dal 2011 [OBSERVED].",
+     "alt": "Una torre con sirena anti-tsunami su una spiaggia in feltro, persone che si allontanano"
+    }
+   ],
+   "chart_e": {
+    "title": "Quando arrivò l'onda",
+    "sub": "ore dopo il terremoto · NOAA, Tsuji et al. 2006",
+    "rows": [
+     "Aceh, Sumatra",
+     "Khao Lak, Thailandia",
+     "Somalia"
+    ],
+    "read": "Come si legge: l'onda attraversò l'oceano a circa {speed}, veloce come un jet [OBSERVED].",
+    "note": "Aceh fu colpita entro {aceh}, la Somalia dopo circa {som} [OBSERVED]."
+   },
+   "m_h2": "L'allarme era il <em>mare</em>",
+   "m_p": [
+    "Nel 2004 l'Oceano Indiano non aveva un sistema di allerta tsunami [OBSERVED].",
+    "I segnali naturali sono una scossa forte, il mare che si ritira e un boato dall'oceano [OBSERVED].",
+    "A Khao Lak l'onda superò {wave}. Quasi {dead} persone morirono o furono disperse in 14 paesi [OBSERVED]."
+   ],
+   "v_h2": "Una <em>lezione</em> salvò una spiaggia.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> il terremoto, la velocità dell'onda, il mare ritirato e l'avvertimento della bambina sono tutti documentati.",
+    "<b>Cosa significa:</b> oggi l'allarme c'è, ma il tuo primo avviso resta il mare [OBSERVED]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "26 dicembre 2004, 7:58 ora thailandese: magnitudo {mw}, epicentro al largo di Sumatra.",
+    "C2": "Una frattura lunga circa {rupt}, durata circa otto minuti.",
+    "C3": "Lo tsunami attraversò l'oceano a circa {speed}; sulla costa thailandese il mare prima si ritirò.",
+    "C3b": "Costa thailandese: il mare si ritirò, l'onda arrivò {thai} dopo il terremoto; oltre {wave} a Khao Lak.",
+    "C3c": "Mappa: coste Natural Earth (pubblico dominio); orari di arrivo come nelle altre fonti.",
+    "C4": "Nessun sistema di allerta nell'Oceano Indiano nel 2004; {dead} morti o dispersi in 14 paesi; Aceh entro {aceh}, Somalia dopo circa {som}.",
+    "C7": "Una bambina di {age} anni sulla spiaggia di Maikhao riconobbe i segnali da una lezione di geografia.",
+    "C8": "Circa {ppl} persone allontanate dalla spiaggia; una delle poche spiagge di Phuket senza vittime.",
+    "C11": "Sistema di allerta dell'Oceano Indiano: provvisorio dal 2005, centri regionali attivi nel 2011.",
+    "C12": "Segnali naturali di allarme: scossa forte, il mare che si ritira, un boato."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du am 26. Dezember 2004 am Strand wärst?",
+   "title_html": "Was wäre, wenn du am 26. Dezember 2004 am <em>Strand</em> wärst?",
+   "seo_title": "Was wäre, wenn du am 26. Dezember 2004 am Strand wärst? | Fall 026 | Pandas Lab",
+   "description": "Ein Erdbeben der Stärke 9,1, ein Ozean ohne Alarm und ein zehnjähriges Mädchen, das sich an seine Erdkundestunde erinnerte. Was an den Stränden Thailands wirklich geschah. Die Beweise und alle Quellen.",
+   "lede": "Du bist am Morgen des 26. Dezember 2004 an einem Strand in Thailand. Das Meer ist ruhig. Niemand weiß, was gerade unter dem Ozean passiert ist.",
+   "q_h2": "Ein Ozean ohne <em>Alarm</em>",
+   "q_p": [
+    "Um 7:58 Uhr Ortszeit reißt ein Erdbeben der Stärke {mw} den Meeresboden vor Sumatra auf. Am Strand spürst du es kaum [SCENARIO].",
+    "Wir sind der Welle Stunde für Stunde gefolgt, vom Meeresboden bis zur Küste, und haben jede Geschichte an den Quellen geprüft."
+   ],
+   "q_note": "und was passiert dann? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{mw}",
+     "text": "Das Beben: Stärke {mw}, mit einem Bruch von etwa {rupt} Länge, der etwa acht Minuten dauerte [OBSERVED].",
+     "alt": "Forscher aus Filz beobachten einen ausschlagenden Seismographen"
+    },
+    {
+     "big": "{thai}",
+     "text": "An der thailändischen Küste zog sich das Meer zuerst zurück. Die Welle kam {thai} nach dem Beben [OBSERVED].",
+     "alt": "Ein Filzstrand mit zurückgewichenem Meer, Menschen laufen auf den Meeresboden"
+    },
+    {
+     "big": "{ppl}",
+     "text": "Am Strand von Maikhao erkannte ein Mädchen von {age} Jahren die Zeichen aus einer Erdkundestunde. Etwa {ppl} Menschen verließen den Strand, und dort starb niemand [OBSERVED].",
+     "alt": "Ein Mädchen aus Filz zeigt auf das zurückweichende Meer und hält die Hand ihrer Mutter"
+    },
+    {
+     "big": "2011",
+     "text": "Heute deckt ein Warnsystem den Indischen Ozean ab. Seine regionalen Zentren laufen seit 2011 [OBSERVED].",
+     "alt": "Ein Tsunami-Sirenenturm an einem Filzstrand, Menschen gehen landeinwärts"
+    }
+   ],
+   "chart_e": {
+    "title": "Wann die Welle ankam",
+    "sub": "Stunden nach dem Beben · NOAA, Tsuji et al. 2006",
+    "rows": [
+     "Aceh, Sumatra",
+     "Khao Lak, Thailand",
+     "Somalia"
+    ],
+    "read": "So liest du es: Die Welle überquerte den Ozean mit etwa {speed}, so schnell wie ein Jet [OBSERVED].",
+    "note": "Aceh wurde innerhalb von {aceh} getroffen, Somalia nach etwa {som} [OBSERVED]."
+   },
+   "m_h2": "Das <em>Meer</em> war die Warnung",
+   "m_p": [
+    "2004 hatte der Indische Ozean kein Tsunami-Warnsystem [OBSERVED].",
+    "Die natürlichen Zeichen sind starkes Beben, ein zurückweichendes Meer und ein Dröhnen vom Ozean [OBSERVED].",
+    "In Khao Lak war die Welle höher als {wave}. Fast {dead} Menschen starben oder wurden vermisst, in 14 Ländern [OBSERVED]."
+   ],
+   "v_h2": "Eine <em>Schulstunde</em> rettete einen Strand.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Das Beben, die Geschwindigkeit der Welle, das zurückgewichene Meer und die Warnung des Mädchens sind alle belegt.",
+    "<b>Was es bedeutet:</b> Heute gibt es einen Alarm, aber deine erste Warnung ist immer noch das Meer [OBSERVED]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "26. Dezember 2004, 7:58 Uhr thailändischer Zeit: Stärke {mw}, Epizentrum vor Sumatra.",
+    "C2": "Ein Bruch von etwa {rupt} Länge, rund acht Minuten lang.",
+    "C3": "Der Tsunami überquerte den Ozean mit etwa {speed}; an der thailändischen Küste zog sich das Meer zuerst zurück.",
+    "C3b": "Thailändische Küste: Das Meer wich zurück, die Welle kam {thai} nach dem Beben; mehr als {wave} in Khao Lak.",
+    "C3c": "Karte: Küstenlinien von Natural Earth (gemeinfrei); Ankunftszeiten wie in den anderen Quellen.",
+    "C4": "Kein Warnsystem im Indischen Ozean 2004; {dead} Tote oder Vermisste in 14 Ländern; Aceh innerhalb von {aceh}, Somalia nach etwa {som}.",
+    "C7": "Ein Mädchen von {age} Jahren am Strand von Maikhao erkannte die Zeichen aus einer Erdkundestunde.",
+    "C8": "Etwa {ppl} Menschen verließen den Strand; einer der wenigen Strände Phukets ohne Tote.",
+    "C11": "Warnsystem im Indischen Ozean: provisorisch ab 2005, regionale Zentren seit 2011 in Betrieb.",
+    "C12": "Natürliche Warnzeichen: starkes Beben, zurückweichendes Meer, ein Dröhnen."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si estuvieras en la playa el 26 de diciembre de 2004?",
+   "title_html": "¿Y si estuvieras en la <em>playa</em> el 26 de diciembre de 2004?",
+   "seo_title": "¿Y si estuvieras en la playa el 26 de diciembre de 2004? | Caso 026 | Pandas Lab",
+   "description": "Un terremoto de magnitud 9,1, un océano sin alarma y una niña de diez años que recordó su clase de geografía. Qué pasó de verdad en las playas de Tailandia. Las pruebas y todas las fuentes.",
+   "lede": "Estás en una playa de Tailandia la mañana del 26 de diciembre de 2004. El mar está en calma. Nadie sabe lo que acaba de pasar bajo el océano.",
+   "q_h2": "Un océano sin <em>alarma</em>",
+   "q_p": [
+    "A las 7:58 hora local, un terremoto de magnitud {mw} desgarra el fondo marino frente a Sumatra. En la playa apenas lo notas [SCENARIO].",
+    "Seguimos la ola hora a hora, del fondo del mar a la costa, y comprobamos cada historia con las fuentes."
+   ],
+   "q_note": "¿y qué pasa después? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{mw}",
+     "text": "El terremoto: magnitud {mw}, con una ruptura de unos {rupt} que duró unos ocho minutos [OBSERVED].",
+     "alt": "Científicos de fieltro miran el trazo de un sismógrafo que se dispara"
+    },
+    {
+     "big": "{thai}",
+     "text": "En la costa tailandesa el mar se retiró primero. La ola llegó {thai} después del terremoto [OBSERVED].",
+     "alt": "Una playa de fieltro con el mar retirado y gente caminando por el fondo"
+    },
+    {
+     "big": "{ppl}",
+     "text": "En la playa de Maikhao una niña de {age} años reconoció las señales gracias a una clase de geografía. Unas {ppl} personas dejaron la playa, y allí no murió nadie [OBSERVED].",
+     "alt": "Una niña de fieltro señala el mar que se retira mientras da la mano a su madre"
+    },
+    {
+     "big": "2011",
+     "text": "Hoy un sistema de alerta cubre el océano Índico. Sus centros regionales funcionan desde 2011 [OBSERVED].",
+     "alt": "Una torre con sirena de tsunami en una playa de fieltro, gente alejándose"
+    }
+   ],
+   "chart_e": {
+    "title": "Cuándo llegó la ola",
+    "sub": "horas después del terremoto · NOAA, Tsuji et al. 2006",
+    "rows": [
+     "Aceh, Sumatra",
+     "Khao Lak, Tailandia",
+     "Somalia"
+    ],
+    "read": "Cómo leerlo: la ola cruzó el océano a unos {speed}, tan rápido como un avión [OBSERVED].",
+    "note": "Aceh fue golpeada en menos de {aceh}, Somalia tras unas {som} [OBSERVED]."
+   },
+   "m_h2": "El aviso era el <em>mar</em>",
+   "m_p": [
+    "En 2004 el océano Índico no tenía sistema de alerta de tsunamis [OBSERVED].",
+    "Las señales naturales son un temblor fuerte, el mar que se retira y un rugido del océano [OBSERVED].",
+    "En Khao Lak la ola superó los {wave}. Casi {dead} personas murieron o desaparecieron en 14 países [OBSERVED]."
+   ],
+   "v_h2": "Una <em>clase</em> salvó una playa.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el terremoto, la velocidad de la ola, el mar retirado y el aviso de la niña están documentados.",
+    "<b>Lo que significa:</b> hoy hay alarma, pero tu primer aviso sigue siendo el mar [OBSERVED]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "26 de diciembre de 2004, 7:58 hora tailandesa: magnitud {mw}, epicentro frente a Sumatra.",
+    "C2": "Una ruptura de unos {rupt}, que duró unos ocho minutos.",
+    "C3": "El tsunami cruzó el océano a unos {speed}; en la costa tailandesa el mar se retiró primero.",
+    "C3b": "Costa tailandesa: el mar se retiró, la ola llegó {thai} después del terremoto; más de {wave} en Khao Lak.",
+    "C3c": "Mapa: costas de Natural Earth (dominio público); horas de llegada como en las demás fuentes.",
+    "C4": "Ningún sistema de alerta en el Índico en 2004; {dead} muertos o desaparecidos en 14 países; Aceh en menos de {aceh}, Somalia tras unas {som}.",
+    "C7": "Una niña de {age} años en la playa de Maikhao reconoció las señales gracias a una clase de geografía.",
+    "C8": "Unas {ppl} personas evacuadas de la playa; una de las pocas playas de Phuket sin muertos.",
+    "C11": "Sistema de alerta del Índico: provisional desde 2005, centros regionales activos en 2011.",
+    "C12": "Señales naturales de alerta: temblor fuerte, el mar que se retira, un rugido."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu étais sur la plage le 26 décembre 2004 ?",
+   "title_html": "Et si tu étais sur la <em>plage</em> le 26 décembre 2004 ?",
+   "seo_title": "Et si tu étais sur la plage le 26 décembre 2004 ? | Cas 026 | Pandas Lab",
+   "description": "Un séisme de magnitude 9,1, un océan sans alarme et une fillette de dix ans qui s'est souvenue de son cours de géographie. Ce qui s'est vraiment passé sur les plages de Thaïlande. Les preuves et toutes les sources.",
+   "lede": "Tu es sur une plage de Thaïlande le matin du 26 décembre 2004. La mer est calme. Personne ne sait ce qui vient de se passer sous l'océan.",
+   "q_h2": "Un océan sans <em>alarme</em>",
+   "q_p": [
+    "À 7:58 heure locale, un séisme de magnitude {mw} déchire le fond marin au large de Sumatra. Sur la plage, tu le sens à peine [SCENARIO].",
+    "Nous avons suivi la vague heure par heure, du fond de la mer jusqu'à la côte, et vérifié chaque récit dans les sources."
+   ],
+   "q_note": "et ensuite, que se passe-t-il ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "{mw}",
+     "text": "Le séisme : magnitude {mw}, avec une rupture d'environ {rupt} qui a duré environ huit minutes [OBSERVED].",
+     "alt": "Des scientifiques en feutre regardent le tracé d'un sismographe qui s'emballe"
+    },
+    {
+     "big": "{thai}",
+     "text": "Sur la côte thaïlandaise, la mer s'est d'abord retirée. La vague est arrivée {thai} après le séisme [OBSERVED].",
+     "alt": "Une plage en feutre où la mer s'est retirée, des gens marchent sur le fond"
+    },
+    {
+     "big": "{ppl}",
+     "text": "Sur la plage de Maikhao, une fillette de {age} ans a reconnu les signes grâce à un cours de géographie. Environ {ppl} personnes ont quitté la plage, et personne n'y est mort [OBSERVED].",
+     "alt": "Une fillette en feutre montre la mer qui se retire en tenant la main de sa mère"
+    },
+    {
+     "big": "2011",
+     "text": "Aujourd'hui, un système d'alerte couvre l'océan Indien. Ses centres régionaux fonctionnent depuis 2011 [OBSERVED].",
+     "alt": "Une tour à sirène anti-tsunami sur une plage en feutre, des gens s'éloignent"
+    }
+   ],
+   "chart_e": {
+    "title": "Quand la vague est arrivée",
+    "sub": "heures après le séisme · NOAA, Tsuji et al. 2006",
+    "rows": [
+     "Aceh, Sumatra",
+     "Khao Lak, Thaïlande",
+     "Somalie"
+    ],
+    "read": "Comment le lire : la vague a traversé l'océan à environ {speed}, aussi vite qu'un avion de ligne [OBSERVED].",
+    "note": "Aceh a été frappée en moins de {aceh}, la Somalie après environ {som} [OBSERVED]."
+   },
+   "m_h2": "L'alerte, c'était la <em>mer</em>",
+   "m_p": [
+    "En 2004, l'océan Indien n'avait aucun système d'alerte aux tsunamis [OBSERVED].",
+    "Les signes naturels sont une forte secousse, la mer qui se retire et un grondement venu de l'océan [OBSERVED].",
+    "À Khao Lak, la vague dépassait {wave}. Près de {dead} personnes ont été tuées ou portées disparues dans 14 pays [OBSERVED]."
+   ],
+   "v_h2": "Un <em>cours</em> a sauvé une plage.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> le séisme, la vitesse de la vague, la mer retirée et l'alerte de la fillette sont tous documentés.",
+    "<b>Ce que cela signifie :</b> aujourd'hui l'alarme existe, mais ton premier avertissement reste la mer [OBSERVED]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "26 décembre 2004, 7:58 heure thaïlandaise : magnitude {mw}, épicentre au large de Sumatra.",
+    "C2": "Une rupture d'environ {rupt}, qui a duré environ huit minutes.",
+    "C3": "Le tsunami a traversé l'océan à environ {speed} ; sur la côte thaïlandaise, la mer s'est d'abord retirée.",
+    "C3b": "Côte thaïlandaise : la mer s'est retirée, la vague est arrivée {thai} après le séisme ; plus de {wave} à Khao Lak.",
+    "C3c": "Carte : traits de côte Natural Earth (domaine public) ; heures d'arrivée comme dans les autres sources.",
+    "C4": "Aucun système d'alerte dans l'océan Indien en 2004 ; {dead} morts ou disparus dans 14 pays ; Aceh en moins de {aceh}, la Somalie après environ {som}.",
+    "C7": "Une fillette de {age} ans sur la plage de Maikhao a reconnu les signes grâce à un cours de géographie.",
+    "C8": "Environ {ppl} personnes évacuées de la plage ; l'une des rares plages de Phuket sans aucun mort.",
+    "C11": "Système d'alerte de l'océan Indien : provisoire dès 2005, centres régionaux opérationnels en 2011.",
+    "C12": "Signes naturels d'alerte : forte secousse, mer qui se retire, grondement."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-25"
+}

@@ -1,0 +1,539 @@
+{
+ "_comment": [
+  "Site page of Case 048. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 10/12/2026 from case048.json."
+ ],
+ "case": "048",
+ "engine_case": "Motore Vox/cases/case048.json",
+ "world": "earth",
+ "status": "UNSOLVED",
+ "updated": "2026-12-10",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_048/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_snowball.jpg",
+  "src_dir": "../Motore Vox/assets/case_048",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 048 - WHAT IF EARTH FROZE COMPLETELY/048_COVER_v3.png",
+   "p_snowball.jpg": "raw/048_D2_SNOWBALL.png",
+   "p_glare.jpg": "raw/048_B_GLARE.png",
+   "p_beach.jpg": "raw/048_A_FROZEN_BEACH.png",
+   "p_geologist.jpg": "raw/048_E_GEOLOGIST.png",
+   "p_life.jpg": "raw/048_H_LIFE.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "057",
+  "031"
+ ],
+ "numbers": {
+  "open": {
+   "v": 6,
+   "d": 0,
+   "u": "%",
+   "pre": "~"
+  },
+  "ice": {
+   "r": [
+    50,
+    70
+   ],
+   "u": "%"
+  },
+  "snow": {
+   "v": 90,
+   "d": 0,
+   "u": "%"
+  },
+  "eq": {
+   "v": 30,
+   "d": 0,
+   "u": " °C",
+   "pre": "~−"
+  },
+  "km": {
+   "v": 1,
+   "d": 0,
+   "u": " km"
+  },
+  "lat": {
+   "v": 10,
+   "d": 0,
+   "u": "°"
+  },
+  "ago": {
+   "v": 700,
+   "d": 0,
+   "pre": "~"
+  },
+  "sturt": {
+   "r": [
+    717,
+    659
+   ]
+  },
+  "marin": {
+   "r": [
+    650,
+    635
+   ]
+  },
+  "edi": {
+   "v": 635,
+   "d": 0
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_glare.jpg"
+  },
+  {
+   "claim": "C3",
+   "img": "p_beach.jpg"
+  },
+  {
+   "claim": "C6",
+   "img": "p_geologist.jpg"
+  },
+  {
+   "claim": "C8",
+   "img": "p_life.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C1"
+   ],
+   "axis_max": 100,
+   "axis": [
+    0,
+    25,
+    50,
+    75,
+    100
+   ],
+   "axis_u": "%",
+   "rows": [
+    {
+     "val": "open",
+     "width": 6,
+     "color": "blue"
+    },
+    {
+     "val": "ice",
+     "width": 60,
+     "color": "gold"
+    },
+    {
+     "val": "snow",
+     "width": 90,
+     "color": "fern"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C2b",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9"
+ ],
+ "source_names": {
+  "C1": "NSIDC · Science of sea ice",
+  "C2": "Hoffman & Schrag 2002 · Terra Nova",
+  "C2b": "Pandas Lab model (Budyko/North)",
+  "C3": "Pierrehumbert et al. 2011 · Annu. Rev. Earth Planet. Sci.",
+  "C4": "Hoffman & Schrag 2002 · Terra Nova",
+  "C5": "Hoffman et al. 2017 · Science Advances",
+  "C6": "Hoffman & Schrag 2002 · Terra Nova",
+  "C7": "Hoffman & Schrag 2002 · Terra Nova",
+  "C8": "ICS · Global Boundary Stratotype Sections",
+  "C9": "Hoffman et al. · Panglacial state review"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C2b": "calc",
+  "C3": "abstract",
+  "C4": "full",
+  "C5": "full",
+  "C6": "full",
+  "C7": "full",
+  "C8": "data",
+  "C9": "abstract"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if Earth froze completely?",
+   "title_html": "What if Earth <em>froze</em> completely?",
+   "seo_title": "What If Earth Froze Completely? | Case 048 | Pandas Lab",
+   "description": "No movie disaster: the real trigger is ice itself. How a planet runs away into a snowball, why it already happened twice, and how volcanoes thawed it. The evidence and every source.",
+   "lede": "You wake up on a tropical beach. The palms are white, the waves are frozen, and the Sun is shining. What happened?",
+   "q_h2": "A beach under <em>ice</em>",
+   "q_p": [
+    "Most people picture a movie disaster. The real trigger is quieter: ice [SCENARIO].",
+    "We followed the freeze step by step, with simple climate models and the rocks that remember it."
+   ],
+   "q_note": "so how does it start? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{snow}",
+     "text": "Open ocean reflects only {open} of sunlight. Bare ice reflects {ice}, snow-covered ice up to {snow} [OBSERVED].",
+     "alt": "A felt explorer kneeling at the edge of the ice, the last dark ocean below"
+    },
+    {
+     "big": "{eq}",
+     "text": "Once ice covers about half the planet, nothing stops it. Even the equator sinks to {eq} [SIMULATION].",
+     "alt": "A felt man on a frozen tropical beach with icy palms and frozen waves"
+    },
+    {
+     "big": "{lat}",
+     "text": "Geologists find glacier debris in rocks laid down within {lat} of the equator [OBSERVED].",
+     "alt": "A felt geologist with a magnifying glass at a cliff of glacial debris"
+    },
+    {
+     "big": "{edi}",
+     "text": "Life made it through. Around {edi} million years ago the Ediacaran began, with the first large complex creatures [OBSERVED].",
+     "alt": "A felt Ediacaran seafloor with fronds, disks and microbial mats"
+    }
+   ],
+   "chart_e": {
+    "title": "How much sunlight bounces back",
+    "sub": "share of sunlight reflected · NSIDC",
+    "rows": [
+     "Open ocean",
+     "Bare sea ice",
+     "Snow-covered ice"
+    ],
+    "read": "How to read it: more ice means more cold, and more cold means more ice [OBSERVED].",
+    "note": "Bare sea ice reflects between 50 and 70% [OBSERVED]."
+   },
+   "m_h2": "It already <em>happened</em>",
+   "m_p": [
+    "Around {ago} million years ago, Earth froze. Twice: the Sturtian, {sturt} million years ago, and the Marinoan, {marin} [OBSERVED].",
+    "The sea ice may have been up to {km} thick [SIMULATION]. How did it thaw? With no rain to wash it out, volcanic carbon dioxide piled up for millions of years [ESTIMATE].",
+    "But did the oceans freeze completely? Scientists still argue [HYPOTHESIS]."
+   ],
+   "v_h2": "A snowball, <em>twice</em>.",
+   "v_p": [
+    "<b>What we know:</b> ice feeds on itself, and the rocks show glaciers at the equator, twice [OBSERVED].",
+    "<b>What is open:</b> whether the oceans froze solid or kept some open water [HYPOTHESIS]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "Open ocean reflects {open} of sunlight, bare sea ice {ice}, snow-covered ice up to {snow}.",
+    "C2": "In simple climate models the ice runs away once it covers about half the surface.",
+    "C2b": "Our area chart: a simple energy-balance model of the ice line, parameters in our script.",
+    "C3": "About {eq} at the equator in a climate model.",
+    "C4": "Sea ice from hundreds of metres up to about {km} thick.",
+    "C5": "Sturtian {sturt} million years ago, Marinoan {marin} million years ago.",
+    "C6": "Glacial deposits laid down within {lat} of the equator.",
+    "C7": "Volcanic carbon dioxide built up over millions of years to hundreds of times today's level.",
+    "C8": "Life survived; the Ediacaran begins {edi} million years ago, with large complex life afterwards.",
+    "C9": "Whether the oceans froze completely is still debated."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se la Terra gelasse completamente?",
+   "title_html": "E se la Terra <em>gelasse</em> completamente?",
+   "seo_title": "E se la Terra gelasse completamente? | Caso 048 | Pandas Lab",
+   "description": "Nessun disastro da film: il vero innesco è il ghiaccio stesso. Come un pianeta scivola in una palla di neve, perché è già successo due volte e come i vulcani l'hanno sciolto. Le prove e tutte le fonti.",
+   "lede": "Ti svegli su una spiaggia tropicale. Le palme sono bianche, le onde sono gelate e il Sole splende. Cosa è successo?",
+   "q_h2": "Una spiaggia sotto il <em>ghiaccio</em>",
+   "q_p": [
+    "Quasi tutti immaginano un disastro da film. Il vero innesco è più silenzioso: il ghiaccio [SCENARIO].",
+    "Abbiamo seguito il congelamento passo per passo, con semplici modelli del clima e con le rocce che lo ricordano."
+   ],
+   "q_note": "e come comincia? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "{snow}",
+     "text": "L'oceano aperto riflette solo il {open} della luce del Sole. Il ghiaccio nudo ne riflette il {ice}, quello coperto di neve fino al {snow} [OBSERVED].",
+     "alt": "Un esploratore in feltro inginocchiato sul bordo del ghiaccio, sotto l'ultimo oceano scuro"
+    },
+    {
+     "big": "{eq}",
+     "text": "Quando il ghiaccio copre circa metà del pianeta, niente lo ferma più. Anche l'equatore scende a {eq} [SIMULATION].",
+     "alt": "Un uomo in feltro su una spiaggia tropicale gelata, palme ghiacciate e onde congelate"
+    },
+    {
+     "big": "{lat}",
+     "text": "I geologi trovano detriti glaciali in rocce formate entro {lat} dall'equatore [OBSERVED].",
+     "alt": "Una geologa in feltro con la lente davanti a una parete di detriti glaciali"
+    },
+    {
+     "big": "{edi}",
+     "text": "La vita ce l'ha fatta. Circa {edi} milioni di anni fa iniziò l'Ediacarano, con le prime grandi creature complesse [OBSERVED].",
+     "alt": "Un fondale ediacarano in feltro con fronde, dischi e tappeti microbici"
+    }
+   ],
+   "chart_e": {
+    "title": "Quanta luce rimbalza indietro",
+    "sub": "quota di luce solare riflessa · NSIDC",
+    "rows": [
+     "Oceano aperto",
+     "Ghiaccio marino nudo",
+     "Ghiaccio coperto di neve"
+    ],
+    "read": "Come si legge: più ghiaccio vuol dire più freddo, e più freddo vuol dire più ghiaccio [OBSERVED].",
+    "note": "Il ghiaccio marino nudo riflette tra il 50 e il 70% [OBSERVED]."
+   },
+   "m_h2": "È già <em>successo</em>",
+   "m_p": [
+    "Circa {ago} milioni di anni fa la Terra gelò. Due volte: lo Sturtiano, {sturt} milioni di anni fa, e il Marinoano, {marin} [OBSERVED].",
+    "Il ghiaccio marino poteva arrivare a {km} di spessore [SIMULATION]. Come si sciolse? Senza pioggia a lavarla via, l'anidride carbonica dei vulcani si accumulò per milioni di anni [ESTIMATE].",
+    "Ma gli oceani gelarono del tutto? Gli scienziati ne discutono ancora [HYPOTHESIS]."
+   ],
+   "v_h2": "Una palla di neve, <em>due volte</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> il ghiaccio si alimenta da solo, e le rocce mostrano ghiacciai all'equatore, due volte [OBSERVED].",
+    "<b>Cosa resta aperto:</b> se gli oceani gelarono del tutto o tennero un po' d'acqua libera [HYPOTHESIS]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "L'oceano aperto riflette il {open} della luce solare, il ghiaccio marino nudo il {ice}, quello innevato fino al {snow}.",
+    "C2": "Nei modelli climatici semplici il ghiaccio dilaga quando copre circa metà della superficie.",
+    "C2b": "Il nostro grafico ad area: un semplice modello di bilancio energetico della linea del ghiaccio, parametri nel nostro script.",
+    "C3": "Circa {eq} all'equatore in un modello climatico.",
+    "C4": "Ghiaccio marino da centinaia di metri fino a circa {km} di spessore.",
+    "C5": "Sturtiano {sturt} milioni di anni fa, Marinoano {marin} milioni di anni fa.",
+    "C6": "Depositi glaciali formati entro {lat} dall'equatore.",
+    "C7": "L'anidride carbonica dei vulcani si accumulò per milioni di anni fino a centinaia di volte il livello di oggi.",
+    "C8": "La vita sopravvisse; l'Ediacarano inizia {edi} milioni di anni fa, poi arriva la grande vita complessa.",
+    "C9": "Se gli oceani gelarono del tutto è ancora discusso."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn die Erde komplett zufrieren würde?",
+   "title_html": "Was wäre, wenn die Erde komplett <em>zufrieren</em> würde?",
+   "seo_title": "Was wäre, wenn die Erde komplett zufrieren würde? | Fall 048 | Pandas Lab",
+   "description": "Keine Filmkatastrophe: Der wahre Auslöser ist das Eis selbst. Wie ein Planet zum Schneeball wird, warum das schon zweimal geschah und wie Vulkane ihn auftauten. Die Beweise und alle Quellen.",
+   "lede": "Du wachst an einem tropischen Strand auf. Die Palmen sind weiß, die Wellen gefroren, und die Sonne scheint. Was ist passiert?",
+   "q_h2": "Ein Strand unter <em>Eis</em>",
+   "q_p": [
+    "Die meisten stellen sich eine Filmkatastrophe vor. Der wahre Auslöser ist leiser: Eis [SCENARIO].",
+    "Wir sind dem Gefrieren Schritt für Schritt gefolgt, mit einfachen Klimamodellen und den Gesteinen, die sich daran erinnern."
+   ],
+   "q_note": "und wie fängt es an? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{snow}",
+     "text": "Offener Ozean wirft nur {open} des Sonnenlichts zurück. Blankes Eis wirft {ice} zurück, schneebedecktes Eis bis zu {snow} [OBSERVED].",
+     "alt": "Ein Entdecker aus Filz kniet am Eisrand, darunter der letzte dunkle Ozean"
+    },
+    {
+     "big": "{eq}",
+     "text": "Sobald Eis etwa die Hälfte des Planeten bedeckt, hält es nichts mehr auf. Selbst der Äquator fällt auf {eq} [SIMULATION].",
+     "alt": "Ein Mann aus Filz an einem gefrorenen Tropenstrand mit vereisten Palmen und erstarrten Wellen"
+    },
+    {
+     "big": "{lat}",
+     "text": "Geologen finden Gletscherschutt in Gesteinen, die höchstens {lat} vom Äquator entfernt entstanden [OBSERVED].",
+     "alt": "Eine Geologin aus Filz mit Lupe vor einer Wand aus Gletscherschutt"
+    },
+    {
+     "big": "{edi}",
+     "text": "Das Leben hat es geschafft. Vor etwa {edi} Millionen Jahren begann das Ediacarium, mit den ersten großen komplexen Lebewesen [OBSERVED].",
+     "alt": "Ein Meeresboden des Ediacariums aus Filz mit Wedeln, Scheiben und Mikrobenmatten"
+    }
+   ],
+   "chart_e": {
+    "title": "Wie viel Licht zurückprallt",
+    "sub": "Anteil des zurückgeworfenen Sonnenlichts · NSIDC",
+    "rows": [
+     "Offener Ozean",
+     "Blankes Meereis",
+     "Schneebedecktes Eis"
+    ],
+    "read": "So liest du es: Mehr Eis heißt mehr Kälte, und mehr Kälte heißt mehr Eis [OBSERVED].",
+    "note": "Blankes Meereis wirft zwischen 50 und 70 % zurück [OBSERVED]."
+   },
+   "m_h2": "Es ist schon <em>passiert</em>",
+   "m_p": [
+    "Vor etwa {ago} Millionen Jahren fror die Erde zu. Zweimal: das Sturtium vor {sturt} Millionen Jahren und das Marinoium vor {marin} [OBSERVED].",
+    "Das Meereis war vielleicht bis zu {km} dick [SIMULATION]. Wie taute es? Ohne Regen, der es auswusch, sammelte sich vulkanisches Kohlendioxid über Millionen Jahre an [ESTIMATE].",
+    "Aber froren die Ozeane komplett zu? Darüber streiten Forscher noch [HYPOTHESIS]."
+   ],
+   "v_h2": "Ein Schneeball, <em>zweimal</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Eis verstärkt sich selbst, und die Gesteine zeigen Gletscher am Äquator, zweimal [OBSERVED].",
+    "<b>Was offen ist:</b> ob die Ozeane ganz zufroren oder etwas offenes Wasser behielten [HYPOTHESIS]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Offener Ozean wirft {open} des Sonnenlichts zurück, blankes Meereis {ice}, schneebedecktes Eis bis zu {snow}.",
+    "C2": "In einfachen Klimamodellen gerät das Eis außer Kontrolle, sobald es etwa die Hälfte der Oberfläche bedeckt.",
+    "C2b": "Unser Flächendiagramm: ein einfaches Energiebilanzmodell der Eisgrenze, Parameter in unserem Skript.",
+    "C3": "Etwa {eq} am Äquator in einem Klimamodell.",
+    "C4": "Meereis von Hunderten Metern bis etwa {km} Dicke.",
+    "C5": "Sturtium vor {sturt} Millionen Jahren, Marinoium vor {marin} Millionen Jahren.",
+    "C6": "Gletscherablagerungen, die höchstens {lat} vom Äquator entfernt entstanden.",
+    "C7": "Vulkanisches Kohlendioxid sammelte sich über Millionen Jahre bis zum Hundertfachen des heutigen Werts.",
+    "C8": "Das Leben überlebte; das Ediacarium beginnt vor {edi} Millionen Jahren, danach folgt großes komplexes Leben.",
+    "C9": "Ob die Ozeane komplett zufroren, ist noch umstritten."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si la Tierra se congelara por completo?",
+   "title_html": "¿Y si la Tierra se <em>congelara</em> por completo?",
+   "seo_title": "¿Y si la Tierra se congelara por completo? | Caso 048 | Pandas Lab",
+   "description": "Ningún desastre de película: el verdadero detonante es el propio hielo. Cómo un planeta se convierte en una bola de nieve, por qué ya pasó dos veces y cómo los volcanes lo descongelaron. Las pruebas y todas las fuentes.",
+   "lede": "Te despiertas en una playa tropical. Las palmeras están blancas, las olas congeladas y el Sol brilla. ¿Qué ha pasado?",
+   "q_h2": "Una playa bajo el <em>hielo</em>",
+   "q_p": [
+    "Casi todos imaginan un desastre de película. El verdadero detonante es más silencioso: el hielo [SCENARIO].",
+    "Seguimos la congelación paso a paso, con modelos sencillos del clima y con las rocas que la recuerdan."
+   ],
+   "q_note": "¿y cómo empieza? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{snow}",
+     "text": "El océano abierto refleja solo el {open} de la luz del Sol. El hielo desnudo refleja el {ice}, el hielo nevado hasta el {snow} [OBSERVED].",
+     "alt": "Un explorador de fieltro arrodillado al borde del hielo, con el último océano oscuro debajo"
+    },
+    {
+     "big": "{eq}",
+     "text": "Cuando el hielo cubre cerca de la mitad del planeta, nada lo detiene. Hasta el ecuador baja a {eq} [SIMULATION].",
+     "alt": "Un hombre de fieltro en una playa tropical helada, con palmeras escarchadas y olas congeladas"
+    },
+    {
+     "big": "{lat}",
+     "text": "Los geólogos encuentran restos glaciares en rocas formadas a menos de {lat} del ecuador [OBSERVED].",
+     "alt": "Una geóloga de fieltro con lupa ante una pared de restos glaciares"
+    },
+    {
+     "big": "{edi}",
+     "text": "La vida lo superó. Hace unos {edi} millones de años empezó el Ediacárico, con las primeras grandes criaturas complejas [OBSERVED].",
+     "alt": "Un fondo marino ediacárico de fieltro con frondas, discos y tapetes microbianos"
+    }
+   ],
+   "chart_e": {
+    "title": "Cuánta luz rebota",
+    "sub": "parte de la luz solar reflejada · NSIDC",
+    "rows": [
+     "Océano abierto",
+     "Hielo marino desnudo",
+     "Hielo cubierto de nieve"
+    ],
+    "read": "Cómo leerlo: más hielo significa más frío, y más frío significa más hielo [OBSERVED].",
+    "note": "El hielo marino desnudo refleja entre el 50 y el 70% [OBSERVED]."
+   },
+   "m_h2": "Ya <em>pasó</em>",
+   "m_p": [
+    "Hace unos {ago} millones de años la Tierra se congeló. Dos veces: el Sturtiano, hace {sturt} millones de años, y el Marinoano, hace {marin} [OBSERVED].",
+    "El hielo marino pudo llegar a {km} de grosor [SIMULATION]. ¿Cómo se derritió? Sin lluvia que lo lavara, el dióxido de carbono de los volcanes se acumuló durante millones de años [ESTIMATE].",
+    "¿Pero se congelaron del todo los océanos? Los científicos aún lo discuten [HYPOTHESIS]."
+   ],
+   "v_h2": "Una bola de nieve, <em>dos veces</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> el hielo se alimenta a sí mismo, y las rocas muestran glaciares en el ecuador, dos veces [OBSERVED].",
+    "<b>Lo que sigue abierto:</b> si los océanos se congelaron del todo o conservaron algo de agua libre [HYPOTHESIS]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "El océano abierto refleja el {open} de la luz solar, el hielo marino desnudo el {ice}, el hielo nevado hasta el {snow}.",
+    "C2": "En modelos climáticos sencillos el hielo se desboca cuando cubre cerca de la mitad de la superficie.",
+    "C2b": "Nuestro gráfico de área: un modelo sencillo de balance energético de la línea del hielo, parámetros en nuestro script.",
+    "C3": "Unos {eq} en el ecuador en un modelo climático.",
+    "C4": "Hielo marino de cientos de metros hasta unos {km} de grosor.",
+    "C5": "Sturtiano hace {sturt} millones de años, Marinoano hace {marin} millones de años.",
+    "C6": "Depósitos glaciares formados a menos de {lat} del ecuador.",
+    "C7": "El dióxido de carbono volcánico se acumuló durante millones de años hasta cientos de veces el nivel actual.",
+    "C8": "La vida sobrevivió; el Ediacárico empieza hace {edi} millones de años, y después llega la gran vida compleja.",
+    "C9": "Si los océanos se congelaron del todo sigue en debate."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si la Terre gelait complètement ?",
+   "title_html": "Et si la Terre <em>gelait</em> complètement ?",
+   "seo_title": "Et si la Terre gelait complètement ? | Cas 048 | Pandas Lab",
+   "description": "Pas de catastrophe de film : le vrai déclencheur, c'est la glace elle-même. Comment une planète bascule en boule de neige, pourquoi c'est déjà arrivé deux fois et comment les volcans l'ont dégelée. Les preuves et toutes les sources.",
+   "lede": "Tu te réveilles sur une plage tropicale. Les palmiers sont blancs, les vagues sont gelées et le Soleil brille. Que s'est-il passé ?",
+   "q_h2": "Une plage sous la <em>glace</em>",
+   "q_p": [
+    "La plupart des gens imaginent une catastrophe de film. Le vrai déclencheur est plus discret : la glace [SCENARIO].",
+    "Nous avons suivi le gel étape par étape, avec des modèles de climat simples et les roches qui s'en souviennent."
+   ],
+   "q_note": "et comment ça commence ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "{snow}",
+     "text": "L'océan ouvert ne renvoie que {open} de la lumière du Soleil. La glace nue en renvoie {ice}, la glace enneigée jusqu'à {snow} [OBSERVED].",
+     "alt": "Un explorateur en feutre agenouillé au bord de la glace, au-dessus du dernier océan sombre"
+    },
+    {
+     "big": "{eq}",
+     "text": "Une fois que la glace couvre environ la moitié de la planète, plus rien ne l'arrête. Même l'équateur tombe à {eq} [SIMULATION].",
+     "alt": "Un homme en feutre sur une plage tropicale gelée, palmiers givrés et vagues figées"
+    },
+    {
+     "big": "{lat}",
+     "text": "Les géologues trouvent des débris glaciaires dans des roches formées à moins de {lat} de l'équateur [OBSERVED].",
+     "alt": "Une géologue en feutre avec une loupe devant une falaise de débris glaciaires"
+    },
+    {
+     "big": "{edi}",
+     "text": "La vie s'en est sortie. Il y a environ {edi} millions d'années commençait l'Édiacarien, avec les premières grandes créatures complexes [OBSERVED].",
+     "alt": "Un fond marin de l'Édiacarien en feutre avec des frondes, des disques et des tapis microbiens"
+    }
+   ],
+   "chart_e": {
+    "title": "Combien de lumière rebondit",
+    "sub": "part de la lumière solaire renvoyée · NSIDC",
+    "rows": [
+     "Océan ouvert",
+     "Glace de mer nue",
+     "Glace enneigée"
+    ],
+    "read": "Comment le lire : plus de glace, c'est plus de froid, et plus de froid, c'est plus de glace [OBSERVED].",
+    "note": "La glace de mer nue renvoie entre 50 et 70 % [OBSERVED]."
+   },
+   "m_h2": "C'est déjà <em>arrivé</em>",
+   "m_p": [
+    "Il y a environ {ago} millions d'années, la Terre a gelé. Deux fois : le Sturtien, il y a {sturt} millions d'années, et le Marinoen, il y a {marin} [OBSERVED].",
+    "La glace de mer atteignait peut-être {km} d'épaisseur [SIMULATION]. Comment a-t-elle fondu ? Sans pluie pour le lessiver, le dioxyde de carbone des volcans s'est accumulé pendant des millions d'années [ESTIMATE].",
+    "Mais les océans ont-ils gelé entièrement ? Les scientifiques en débattent encore [HYPOTHESIS]."
+   ],
+   "v_h2": "Une boule de neige, <em>deux fois</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> la glace s'entretient elle-même, et les roches montrent des glaciers à l'équateur, deux fois [OBSERVED].",
+    "<b>Ce qui reste ouvert :</b> si les océans ont gelé entièrement ou gardé un peu d'eau libre [HYPOTHESIS]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "L'océan ouvert renvoie {open} de la lumière solaire, la glace de mer nue {ice}, la glace enneigée jusqu'à {snow}.",
+    "C2": "Dans les modèles de climat simples, la glace s'emballe dès qu'elle couvre environ la moitié de la surface.",
+    "C2b": "Notre graphique en aires : un modèle simple de bilan énergétique de la limite des glaces, paramètres dans notre script.",
+    "C3": "Environ {eq} à l'équateur dans un modèle de climat.",
+    "C4": "Glace de mer de plusieurs centaines de mètres jusqu'à environ {km} d'épaisseur.",
+    "C5": "Sturtien il y a {sturt} millions d'années, Marinoen il y a {marin} millions d'années.",
+    "C6": "Dépôts glaciaires formés à moins de {lat} de l'équateur.",
+    "C7": "Le dioxyde de carbone volcanique s'est accumulé pendant des millions d'années jusqu'à des centaines de fois le niveau actuel.",
+    "C8": "La vie a survécu ; l'Édiacarien commence il y a {edi} millions d'années, puis vient la grande vie complexe.",
+    "C9": "On débat encore pour savoir si les océans ont gelé entièrement."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-29"
+}
