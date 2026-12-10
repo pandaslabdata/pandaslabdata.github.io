@@ -1,0 +1,542 @@
+{
+ "_comment": [
+  "Site page of Case 008. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 10/12/2026 from case008.json."
+ ],
+ "case": "008",
+ "engine_case": "Motore Vox/cases/case008.json",
+ "world": "physics",
+ "status": "CLOSED",
+ "updated": "2026-12-10",
+ "dominant_label": "OBSERVED",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_008/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_launch.jpg",
+  "src_dir": "../Motore Vox/assets/case_008",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 008 - WHAT IF YOU RODE A NEW YEARS FIREWORK/008_COVER_v3.png",
+   "p_launch.jpg": "raw/008_A_LAUNCHPAD.png",
+   "p_liftoff.jpg": "raw/008_B_LIFTOFF.png",
+   "p_apex.jpg": "raw/008_C_APEX.png",
+   "p_chemist.jpg": "raw/008_E_CHEMIST.png",
+   "p_record.jpg": "raw/008_H_RECORD.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "073",
+  "067"
+ ],
+ "numbers": {
+  "speed": {
+   "v": 400,
+   "d": 0,
+   "u": " km/h",
+   "pre": "~"
+  },
+  "height": {
+   "v": 210,
+   "d": 0,
+   "u": " m",
+   "pre": "~"
+  },
+  "fuse": {
+   "r": [
+    3,
+    6
+   ],
+   "u": " s"
+  },
+  "temp": {
+   "v": 2000,
+   "d": 0,
+   "u": " °C",
+   "pre": ">"
+  },
+  "shell": {
+   "v": 15,
+   "d": 0,
+   "u": " cm"
+  },
+  "rule": {
+   "v": 70,
+   "d": 0,
+   "u": " ft"
+  },
+  "safe": {
+   "v": 420,
+   "d": 0,
+   "u": " ft"
+  },
+  "safem": {
+   "v": 128,
+   "d": 0,
+   "u": " m",
+   "pre": "~"
+  },
+  "zero": {
+   "v": 0,
+   "d": 0,
+   "u": " ft"
+  },
+  "tons": {
+   "v": 9,
+   "d": 0,
+   "u": " t"
+  },
+  "rec": {
+   "v": 1268,
+   "d": 0,
+   "u": " kg"
+  },
+  "recd": {
+   "v": 1.44,
+   "d": 2,
+   "u": " m"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C3",
+   "img": "p_liftoff.jpg"
+  },
+  {
+   "claim": "C5",
+   "img": "p_apex.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_chemist.jpg"
+  },
+  {
+   "claim": "C12",
+   "img": "p_record.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C9",
+    "C10"
+   ],
+   "axis_max": 500,
+   "axis": [
+    0,
+    100,
+    200,
+    300,
+    400,
+    500
+   ],
+   "axis_u": " ft",
+   "rows": [
+    {
+     "val": "safe",
+     "width": 420,
+     "color": "fern"
+    },
+    {
+     "val": "zero",
+     "width": 0,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11",
+  "C12"
+ ],
+ "source_names": {
+  "C3": "Fire Engineering · Fireworks and their hazards",
+  "C4": "Fire Engineering · Fireworks and their hazards",
+  "C5": "Fire Engineering · Fireworks and their hazards",
+  "C6": "Scientific American · The physics of fireworks",
+  "C7": "The Conversation · The science of fireworks colours",
+  "C8": "APS News · The showy science of fireworks",
+  "C9": "NFPA 1123 · Missouri fire marshal form",
+  "C10": "Pandas Lab calculation",
+  "C11": "City of Sydney · New Year's Eve 2025",
+  "C12": "Guinness World Records · Largest aerial firework shell"
+ },
+ "read_override": {
+  "C3": "full",
+  "C4": "full",
+  "C5": "full",
+  "C6": "full",
+  "C7": "full",
+  "C8": "full",
+  "C9": "data",
+  "C10": "calc",
+  "C11": "full",
+  "C12": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you rode a New Year's firework?",
+   "title_html": "What if you rode a <em>New Year's firework</em>?",
+   "seo_title": "What If You Rode a New Year's Firework? | Case 008 | Pandas Lab",
+   "description": "Strapped to a firework shell at midnight: the launch, the climb, the burst, the chemistry of every colour and the safety distance you would be ignoring. The evidence and every source.",
+   "lede": "Midnight. You are strapped to a firework shell about {shell} wide, inside a steel tube. The countdown starts.",
+   "q_h2": "Strapped to a <em>shell</em>",
+   "q_p": [
+    "The lift charge fires and throws you out of the tube. A few seconds later you are high above the crowd [SCENARIO].",
+    "We followed the shell from the tube to the burst, and checked every number against the pyrotechnic sources."
+   ],
+   "q_note": "so how fast do you go? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{speed}",
+     "text": "You leave the tube at about {speed}, whatever the size of the shell (rule of thumb) [ESTIMATE].",
+     "alt": "Felt legs and boots on a shell lifting off in sparks and smoke"
+    },
+    {
+     "big": "{fuse}",
+     "text": "The time fuse burns for {fuse}, then reaches the burst charge at the top of the climb [OBSERVED].",
+     "alt": "The top of the climb at night, the fuse glowing under felt boots"
+    },
+    {
+     "big": "Sr · Ba · Cu",
+     "text": "Every colour is a metal: strontium for red, barium for green, copper for blue [OBSERVED].",
+     "alt": "A felt chemist over red, green and faint blue flames"
+    },
+    {
+     "big": "{rec}",
+     "text": "The biggest aerial shell ever launched weighed {rec} and measured {recd} across [OBSERVED].",
+     "alt": "A felt crew lowering a giant shell into its mortar in a snowy town"
+    }
+   ],
+   "chart_e": {
+    "title": "How far back you should be",
+    "sub": "safety distance from the tube, in feet · NFPA 1123 and Pandas Lab calculation",
+    "rows": [
+     "The crowd, for a 6-inch shell",
+     "You, on the shell"
+    ],
+    "read": "How to read it: the rules keep the crowd {rule} back for every inch of shell. For yours that is {safe}, about {safem}. You would be at {zero} [ESTIMATE].",
+    "note": "The safety radius grows with the diameter of the largest shell [OBSERVED]."
+   },
+   "m_h2": "The <em>chemistry</em> of the burst",
+   "m_p": [
+    "At the top you are about {height} up [ESTIMATE]. The stars ignite at {temp} [OBSERVED].",
+    "Blue is the hardest colour: too hot, and the copper compound that makes it falls apart [OBSERVED].",
+    "Last New Year's Eve Sydney fired {tons} of fireworks [OBSERVED]."
+   ],
+   "v_h2": "The best seat is <em>far away</em>.",
+   "v_p": [
+    "<b>What we know:</b> launch speed, fuse time, flame temperature and colours are all measured or written in the rules.",
+    "<b>What it means:</b> on the shell you would sit {safe} inside the zone nobody is allowed in [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C3": "Muzzle velocity of about {speed}, whatever the size of the shell (rule of thumb).",
+    "C4": "Roughly 120 feet of height per inch of shell: about {height} for a shell of {shell} (other sources say less).",
+    "C5": "The time fuse burns for about {fuse}.",
+    "C6": "Brilliant colours need more than {temp}.",
+    "C7": "Strontium gives red, barium green, copper blue.",
+    "C8": "Blue is the hardest colour: the copper emitter breaks down when it gets too hot.",
+    "C9": "Safety radius of {rule} per inch of the largest shell diameter.",
+    "C10": "Our calculation: 6 × 70 = {safe} for the crowd; you, on the shell, at {zero}.",
+    "C11": "Sydney fired {tons} of fireworks on New Year's Eve.",
+    "C12": "Largest aerial firework shell: {rec}, {recd} across, Steamboat Springs, 2020."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se cavalcassi un fuoco d'artificio di Capodanno?",
+   "title_html": "E se cavalcassi un <em>fuoco d'artificio</em> di Capodanno?",
+   "seo_title": "E se cavalcassi un fuoco d'artificio di Capodanno? | Caso 008 | Pandas Lab",
+   "description": "Legato a una bomba pirotecnica a mezzanotte: il lancio, la salita, lo scoppio, la chimica di ogni colore e la distanza di sicurezza che ignoreresti. Le prove e tutte le fonti.",
+   "lede": "Mezzanotte. Sei legato a una bomba pirotecnica larga circa {shell}, dentro un tubo d'acciaio. Parte il conto alla rovescia.",
+   "q_h2": "Legato a una <em>bomba</em>",
+   "q_p": [
+    "La carica di lancio esplode e ti spara fuori dal tubo. Pochi secondi dopo sei altissimo sopra la folla [SCENARIO].",
+    "Abbiamo seguito la bomba dal tubo allo scoppio e verificato ogni numero con le fonti pirotecniche."
+   ],
+   "q_note": "e quanto vai veloce? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "{speed}",
+     "text": "Esci dal tubo a circa {speed}, qualunque sia la grandezza della bomba (regola pratica) [ESTIMATE].",
+     "alt": "Gambe e stivali in feltro su una bomba che decolla tra scintille e fumo"
+    },
+    {
+     "big": "{fuse}",
+     "text": "La miccia a tempo brucia per {fuse}, poi raggiunge la carica di scoppio in cima alla salita [OBSERVED].",
+     "alt": "La cima della salita di notte, la miccia che brilla sotto gli stivali in feltro"
+    },
+    {
+     "big": "Sr · Ba · Cu",
+     "text": "Ogni colore è un metallo: stronzio per il rosso, bario per il verde, rame per il blu [OBSERVED].",
+     "alt": "Un chimico in feltro sopra fiamme rosse, verdi e di un blu tenue"
+    },
+    {
+     "big": "{rec}",
+     "text": "La bomba aerea più grande mai lanciata pesava {rec} e misurava {recd} di diametro [OBSERVED].",
+     "alt": "Una squadra in feltro cala una bomba gigante nel mortaio in un paese innevato"
+    }
+   ],
+   "chart_e": {
+    "title": "Quanto dovresti stare lontano",
+    "sub": "distanza di sicurezza dal tubo, in piedi · NFPA 1123 e calcolo Pandas Lab",
+    "rows": [
+     "Il pubblico, per una bomba da 6 pollici",
+     "Tu, sulla bomba"
+    ],
+    "read": "Come si legge: le regole tengono il pubblico a {rule} per ogni pollice di bomba. Per la tua fanno {safe}, circa {safem}. Tu saresti a {zero} [ESTIMATE].",
+    "note": "Il raggio di sicurezza cresce con il diametro della bomba più grande [OBSERVED]."
+   },
+   "m_h2": "La <em>chimica</em> dello scoppio",
+   "m_p": [
+    "In cima sei a circa {height} di altezza [ESTIMATE]. Le stelle si accendono a {temp} [OBSERVED].",
+    "Il blu è il colore più difficile: troppo caldo, e il composto di rame che lo crea si rompe [OBSERVED].",
+    "L'ultimo Capodanno Sydney ha sparato {tons} di fuochi d'artificio [OBSERVED]."
+   ],
+   "v_h2": "Il posto migliore è <em>lontano</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> velocità di lancio, durata della miccia, temperatura delle fiamme e colori sono misurati o scritti nelle regole.",
+    "<b>Cosa significa:</b> sulla bomba staresti {safe} dentro la zona dove nessuno può entrare [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C3": "Velocità all'uscita di circa {speed}, qualunque sia la grandezza della bomba (regola pratica).",
+    "C4": "Circa 120 piedi di quota per pollice di bomba: circa {height} per una bomba di {shell} (altre fonti dicono meno).",
+    "C5": "La miccia a tempo brucia per circa {fuse}.",
+    "C6": "I colori brillanti richiedono più di {temp}.",
+    "C7": "Lo stronzio dà il rosso, il bario il verde, il rame il blu.",
+    "C8": "Il blu è il colore più difficile: l'emettitore al rame si decompone quando è troppo caldo.",
+    "C9": "Raggio di sicurezza di {rule} per pollice del diametro della bomba più grande.",
+    "C10": "Il nostro calcolo: 6 × 70 = {safe} per il pubblico; tu, sulla bomba, a {zero}.",
+    "C11": "Sydney ha sparato {tons} di fuochi d'artificio a Capodanno.",
+    "C12": "La bomba pirotecnica aerea più grande: {rec}, {recd} di diametro, Steamboat Springs, 2020."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du auf einer Silvesterrakete reiten würdest?",
+   "title_html": "Was wäre, wenn du auf einer <em>Silvesterrakete</em> reiten würdest?",
+   "seo_title": "Was wäre, wenn du auf einer Silvesterrakete reiten würdest? | Fall 008 | Pandas Lab",
+   "description": "Um Mitternacht an eine Feuerwerksbombe geschnallt: der Start, der Aufstieg, die Explosion, die Chemie jeder Farbe und der Sicherheitsabstand, den du ignorieren würdest. Die Beweise und alle Quellen.",
+   "lede": "Mitternacht. Du bist an eine Feuerwerksbombe von etwa {shell} Durchmesser geschnallt, in einem Stahlrohr. Der Countdown beginnt.",
+   "q_h2": "Festgeschnallt an einer <em>Bombe</em>",
+   "q_p": [
+    "Die Treibladung zündet und schleudert dich aus dem Rohr. Wenige Sekunden später bist du hoch über der Menge [SCENARIO].",
+    "Wir sind der Bombe vom Rohr bis zur Explosion gefolgt und haben jede Zahl an pyrotechnischen Quellen geprüft."
+   ],
+   "q_note": "und wie schnell bist du? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{speed}",
+     "text": "Du verlässt das Rohr mit etwa {speed}, egal wie groß die Bombe ist (Faustregel) [ESTIMATE].",
+     "alt": "Beine und Stiefel aus Filz auf einer Bombe, die in Funken und Rauch abhebt"
+    },
+    {
+     "big": "{fuse}",
+     "text": "Die Zeitzündschnur brennt {fuse}, dann erreicht sie oben die Zerlegerladung [OBSERVED].",
+     "alt": "Der höchste Punkt bei Nacht, die Zündschnur glüht unter den Filzstiefeln"
+    },
+    {
+     "big": "Sr · Ba · Cu",
+     "text": "Jede Farbe ist ein Metall: Strontium für Rot, Barium für Grün, Kupfer für Blau [OBSERVED].",
+     "alt": "Ein Chemiker aus Filz über roten, grünen und schwach blauen Flammen"
+    },
+    {
+     "big": "{rec}",
+     "text": "Die größte je gestartete Feuerwerksbombe wog {rec} und hatte {recd} Durchmesser [OBSERVED].",
+     "alt": "Eine Crew aus Filz senkt eine Riesenbombe in ihren Mörser, in einem verschneiten Ort"
+    }
+   ],
+   "chart_e": {
+    "title": "Wie weit du weg sein solltest",
+    "sub": "Sicherheitsabstand zum Rohr, in Fuß · NFPA 1123 und Pandas-Lab-Rechnung",
+    "rows": [
+     "Das Publikum, bei einer 6-Zoll-Bombe",
+     "Du, auf der Bombe"
+    ],
+    "read": "So liest du es: Die Regeln halten das Publikum {rule} pro Zoll Bombe zurück. Bei deiner sind das {safe}, etwa {safem}. Du wärst bei {zero} [ESTIMATE].",
+    "note": "Der Sicherheitsradius wächst mit dem Durchmesser der größten Bombe [OBSERVED]."
+   },
+   "m_h2": "Die <em>Chemie</em> der Explosion",
+   "m_p": [
+    "Oben bist du etwa {height} hoch [ESTIMATE]. Die Sterne zünden bei {temp} [OBSERVED].",
+    "Blau ist die schwierigste Farbe: Zu heiß, und die Kupferverbindung, die es erzeugt, zerfällt [OBSERVED].",
+    "Letztes Silvester hat Sydney {tons} Feuerwerk abgeschossen [OBSERVED]."
+   ],
+   "v_h2": "Der beste Platz ist <em>weit weg</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Startgeschwindigkeit, Zündzeit, Flammentemperatur und Farben sind gemessen oder in den Regeln festgelegt.",
+    "<b>Was es bedeutet:</b> Auf der Bombe säßest du {safe} tief in der Zone, die niemand betreten darf [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C3": "Mündungsgeschwindigkeit von etwa {speed}, egal wie groß die Bombe ist (Faustregel).",
+    "C4": "Etwa 120 Fuß Höhe pro Zoll Bombe: rund {height} bei einer Bombe von {shell} (andere Quellen nennen weniger).",
+    "C5": "Die Zeitzündschnur brennt etwa {fuse}.",
+    "C6": "Leuchtende Farben brauchen mehr als {temp}.",
+    "C7": "Strontium ergibt Rot, Barium Grün, Kupfer Blau.",
+    "C8": "Blau ist die schwierigste Farbe: Der Kupferstrahler zerfällt, wenn es zu heiß wird.",
+    "C9": "Sicherheitsradius von {rule} pro Zoll Durchmesser der größten Bombe.",
+    "C10": "Unsere Rechnung: 6 × 70 = {safe} für das Publikum; du, auf der Bombe, bei {zero}.",
+    "C11": "Sydney hat an Silvester {tons} Feuerwerk abgeschossen.",
+    "C12": "Größte Feuerwerksbombe: {rec}, {recd} Durchmesser, Steamboat Springs, 2020."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si montaras un fuego artificial de Año Nuevo?",
+   "title_html": "¿Y si montaras un <em>fuego artificial</em> de Año Nuevo?",
+   "seo_title": "¿Y si montaras un fuego artificial de Año Nuevo? | Caso 008 | Pandas Lab",
+   "description": "Atado a una carcasa pirotécnica a medianoche: el lanzamiento, la subida, la explosión, la química de cada color y la distancia de seguridad que ignorarías. Las pruebas y todas las fuentes.",
+   "lede": "Medianoche. Estás atado a una carcasa pirotécnica de unos {shell} de ancho, dentro de un tubo de acero. Empieza la cuenta atrás.",
+   "q_h2": "Atado a una <em>carcasa</em>",
+   "q_p": [
+    "La carga de lanzamiento estalla y te dispara fuera del tubo. Pocos segundos después estás muy por encima del público [SCENARIO].",
+    "Seguimos la carcasa del tubo a la explosión y comprobamos cada número con las fuentes pirotécnicas."
+   ],
+   "q_note": "¿y a qué velocidad vas? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{speed}",
+     "text": "Sales del tubo a unos {speed}, sea cual sea el tamaño de la carcasa (regla práctica) [ESTIMATE].",
+     "alt": "Piernas y botas de fieltro sobre una carcasa que despega entre chispas y humo"
+    },
+    {
+     "big": "{fuse}",
+     "text": "La mecha de tiempo arde {fuse} y luego alcanza la carga de estallido en lo alto de la subida [OBSERVED].",
+     "alt": "Lo alto de la subida de noche, la mecha brillando bajo las botas de fieltro"
+    },
+    {
+     "big": "Sr · Ba · Cu",
+     "text": "Cada color es un metal: estroncio para el rojo, bario para el verde, cobre para el azul [OBSERVED].",
+     "alt": "Un químico de fieltro sobre llamas rojas, verdes y de un azul tenue"
+    },
+    {
+     "big": "{rec}",
+     "text": "La mayor carcasa aérea jamás lanzada pesaba {rec} y medía {recd} de diámetro [OBSERVED].",
+     "alt": "Un equipo de fieltro baja una carcasa gigante a su mortero en un pueblo nevado"
+    }
+   ],
+   "chart_e": {
+    "title": "A qué distancia deberías estar",
+    "sub": "distancia de seguridad al tubo, en pies · NFPA 1123 y cálculo de Pandas Lab",
+    "rows": [
+     "El público, para una carcasa de 6 pulgadas",
+     "Tú, sobre la carcasa"
+    ],
+    "read": "Cómo leerlo: las normas mantienen al público a {rule} por cada pulgada de carcasa. Para la tuya son {safe}, unos {safem}. Tú estarías a {zero} [ESTIMATE].",
+    "note": "El radio de seguridad crece con el diámetro de la carcasa más grande [OBSERVED]."
+   },
+   "m_h2": "La <em>química</em> de la explosión",
+   "m_p": [
+    "Arriba estás a unos {height} de altura [ESTIMATE]. Las estrellas se encienden a {temp} [OBSERVED].",
+    "El azul es el color más difícil: demasiado calor y el compuesto de cobre que lo produce se descompone [OBSERVED].",
+    "La última Nochevieja Sídney lanzó {tons} de fuegos artificiales [OBSERVED]."
+   ],
+   "v_h2": "El mejor sitio está <em>lejos</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> la velocidad de lanzamiento, la mecha, la temperatura de las llamas y los colores están medidos o escritos en las normas.",
+    "<b>Lo que significa:</b> sobre la carcasa estarías {safe} dentro de la zona donde nadie puede entrar [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C3": "Velocidad de salida de unos {speed}, sea cual sea el tamaño de la carcasa (regla práctica).",
+    "C4": "Unos 120 pies de altura por pulgada de carcasa: unos {height} para una carcasa de {shell} (otras fuentes dan menos).",
+    "C5": "La mecha de tiempo arde unos {fuse}.",
+    "C6": "Los colores brillantes necesitan más de {temp}.",
+    "C7": "El estroncio da el rojo, el bario el verde, el cobre el azul.",
+    "C8": "El azul es el color más difícil: el emisor de cobre se descompone cuando hace demasiado calor.",
+    "C9": "Radio de seguridad de {rule} por pulgada del diámetro de la carcasa más grande.",
+    "C10": "Nuestro cálculo: 6 × 70 = {safe} para el público; tú, sobre la carcasa, a {zero}.",
+    "C11": "Sídney lanzó {tons} de fuegos artificiales en Nochevieja.",
+    "C12": "La mayor carcasa pirotécnica aérea: {rec}, {recd} de diámetro, Steamboat Springs, 2020."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu chevauchais un feu d'artifice du Nouvel An ?",
+   "title_html": "Et si tu chevauchais un <em>feu d'artifice</em> du Nouvel An ?",
+   "seo_title": "Et si tu chevauchais un feu d'artifice du Nouvel An ? | Cas 008 | Pandas Lab",
+   "description": "Attaché à une bombe d'artifice à minuit : le départ, la montée, l'explosion, la chimie de chaque couleur et la distance de sécurité que tu ignorerais. Les preuves et toutes les sources.",
+   "lede": "Minuit. Tu es attaché à une bombe d'artifice d'environ {shell} de diamètre, dans un tube d'acier. Le compte à rebours commence.",
+   "q_h2": "Attaché à une <em>bombe</em>",
+   "q_p": [
+    "La charge de propulsion explose et te projette hors du tube. Quelques secondes plus tard, tu es très haut au-dessus de la foule [SCENARIO].",
+    "Nous avons suivi la bombe du tube jusqu'à l'explosion et vérifié chaque chiffre dans les sources pyrotechniques."
+   ],
+   "q_note": "et tu vas à quelle vitesse ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "{speed}",
+     "text": "Tu sors du tube à environ {speed}, quelle que soit la taille de la bombe (règle empirique) [ESTIMATE].",
+     "alt": "Jambes et bottes en feutre sur une bombe qui décolle dans les étincelles et la fumée"
+    },
+    {
+     "big": "{fuse}",
+     "text": "La mèche à retard brûle {fuse}, puis atteint la charge d'éclatement en haut de la montée [OBSERVED].",
+     "alt": "Le sommet de la montée la nuit, la mèche qui rougeoie sous les bottes en feutre"
+    },
+    {
+     "big": "Sr · Ba · Cu",
+     "text": "Chaque couleur est un métal : strontium pour le rouge, baryum pour le vert, cuivre pour le bleu [OBSERVED].",
+     "alt": "Un chimiste en feutre au-dessus de flammes rouges, vertes et d'un bleu pâle"
+    },
+    {
+     "big": "{rec}",
+     "text": "La plus grosse bombe aérienne jamais tirée pesait {rec} et mesurait {recd} de diamètre [OBSERVED].",
+     "alt": "Une équipe en feutre descend une bombe géante dans son mortier, dans un village enneigé"
+    }
+   ],
+   "chart_e": {
+    "title": "À quelle distance tu devrais être",
+    "sub": "distance de sécurité du tube, en pieds · NFPA 1123 et calcul Pandas Lab",
+    "rows": [
+     "Le public, pour une bombe de 6 pouces",
+     "Toi, sur la bombe"
+    ],
+    "read": "Comment le lire : les règles tiennent le public à {rule} par pouce de bombe. Pour la tienne, cela fait {safe}, environ {safem}. Toi, tu serais à {zero} [ESTIMATE].",
+    "note": "Le rayon de sécurité augmente avec le diamètre de la plus grosse bombe [OBSERVED]."
+   },
+   "m_h2": "La <em>chimie</em> de l'explosion",
+   "m_p": [
+    "Au sommet, tu es à environ {height} de haut [ESTIMATE]. Les étoiles s'allument à {temp} [OBSERVED].",
+    "Le bleu est la couleur la plus difficile : trop chaud, et le composé de cuivre qui le produit se décompose [OBSERVED].",
+    "Au dernier Nouvel An, Sydney a tiré {tons} de feux d'artifice [OBSERVED]."
+   ],
+   "v_h2": "La meilleure place est <em>loin</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> vitesse de départ, durée de la mèche, température des flammes et couleurs sont mesurées ou écrites dans les règles.",
+    "<b>Ce que cela signifie :</b> sur la bombe, tu serais {safe} à l'intérieur de la zone où personne n'a le droit d'entrer [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C3": "Vitesse de sortie d'environ {speed}, quelle que soit la taille de la bombe (règle empirique).",
+    "C4": "Environ 120 pieds de hauteur par pouce de bombe : environ {height} pour une bombe de {shell} (d'autres sources disent moins).",
+    "C5": "La mèche à retard brûle environ {fuse}.",
+    "C6": "Les couleurs brillantes demandent plus de {temp}.",
+    "C7": "Le strontium donne le rouge, le baryum le vert, le cuivre le bleu.",
+    "C8": "Le bleu est la couleur la plus difficile : l'émetteur au cuivre se décompose quand il fait trop chaud.",
+    "C9": "Rayon de sécurité de {rule} par pouce de diamètre de la plus grosse bombe.",
+    "C10": "Notre calcul : 6 × 70 = {safe} pour le public ; toi, sur la bombe, à {zero}.",
+    "C11": "Sydney a tiré {tons} de feux d'artifice au Nouvel An.",
+    "C12": "La plus grosse bombe d'artifice aérienne : {rec}, {recd} de diamètre, Steamboat Springs, 2020."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-31"
+}
