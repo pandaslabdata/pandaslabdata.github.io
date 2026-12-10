@@ -1,0 +1,537 @@
+{
+ "_comment": [
+  "Site page of Case 069. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 10/12/2026 from case069.json."
+ ],
+ "case": "069",
+ "engine_case": "Motore Vox/cases/case069.json",
+ "world": "space",
+ "status": "CLOSED",
+ "updated": "2026-12-10",
+ "dominant_label": "ESTIMATE",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_069/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_fall.jpg",
+  "src_dir": "../Motore Vox/assets/case_069",
+  "copy": {
+   "cover.jpg": "../../../VIDEO PANDAS LAB/CASE 069 - WHAT IF STEVE FELL INTO A BLACK HOLE/069_COVER_v3.png",
+   "p_fall.jpg": "raw/069_A_FULL.png",
+   "p_steve.jpg": "board/STEVE_SIM_PHOTO.png",
+   "p_small.jpg": "board/BH_PHOTO_01.png",
+   "p_giant.jpg": "board/BH_PHOTO_02.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "067",
+  "073"
+ ],
+ "numbers": {
+  "msm": {
+   "v": 10,
+   "d": 0
+  },
+  "msgr": {
+   "v": 4.3,
+   "d": 1
+  },
+  "rs": {
+   "v": 29.5,
+   "d": 1,
+   "u": " km"
+  },
+  "dia": {
+   "v": 59,
+   "d": 0,
+   "u": " km"
+  },
+  "above": {
+   "v": 617,
+   "d": 0,
+   "u": " km"
+  },
+  "g1k": {
+   "v": 1000,
+   "d": 0,
+   "u": " g"
+  },
+  "g10m": {
+   "v": 10000000,
+   "d": 0,
+   "u": " g",
+   "pre": "~"
+  },
+  "gtiny": {
+   "v": 6e-05,
+   "d": 5,
+   "u": " g",
+   "pre": "~"
+  },
+  "sec": {
+   "v": 12.8,
+   "d": 1,
+   "u": " s"
+  },
+  "m87": {
+   "v": 6.5,
+   "d": 1
+  },
+  "one": {
+   "v": 1,
+   "d": 0,
+   "u": " m"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C1",
+   "img": "p_steve.jpg"
+  },
+  {
+   "claim": "C2",
+   "img": "p_small.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_giant.jpg"
+  },
+  {
+   "claim": "C9",
+   "img": "p_fall.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C5",
+    "C7"
+   ],
+   "axis_max": 10,
+   "axis": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "g10m",
+     "width": 10,
+     "color": "red"
+    },
+    {
+     "val": "gtiny",
+     "width": 6e-06,
+     "color": "gold"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "C5",
+  "C6",
+  "C7",
+  "C8",
+  "C9",
+  "C10",
+  "C11"
+ ],
+ "source_names": {
+  "C1": "NASA · Black hole visualization beyond the brink",
+  "C2": "A. Hamilton, JILA · Inside black holes",
+  "C3": "Pandas Lab calculation",
+  "C4": "NASA · Black hole visualization beyond the brink",
+  "C5": "Pandas Lab calculation",
+  "C6": "NASA · Black hole visualization beyond the brink",
+  "C7": "A. Hamilton, JILA · Inside black holes",
+  "C8": "A. Hamilton, JILA · Inside black holes",
+  "C9": "NASA via EurekAlert!, 2024",
+  "C10": "ESO · First image of a black hole (EHT 2019)",
+  "C11": "Pandas Lab simulation (Motore Vox, tidal_fall)"
+ },
+ "read_override": {
+  "C1": "full",
+  "C2": "full",
+  "C3": "calc",
+  "C4": "full",
+  "C5": "calc",
+  "C6": "full",
+  "C7": "full",
+  "C8": "full",
+  "C9": "full",
+  "C10": "full",
+  "C11": "calc"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you fell into a black hole?",
+   "title_html": "What if you fell into a <em>black hole</em>?",
+   "seo_title": "What If You Fell Into a Black Hole? | Case 069 | Pandas Lab",
+   "description": "Would a bigger black hole tear you apart faster? We tested it on Steve: a small one shreds him before the horizon, a giant one lets him cross intact. The evidence and every source.",
+   "lede": "Would a bigger black hole tear you apart faster? We did not test it on you. We tested it on Steve.",
+   "q_h2": "Test subject: <em>Steve</em>",
+   "q_p": [
+    "Steve falls feet first, once into a small black hole and once into a giant one. Same Steve, same fall [SCENARIO].",
+    "What tears you apart is not gravity itself, but the difference in pull between your feet and your head: the tide."
+   ],
+   "q_note": "so who wins? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "Steve",
+     "text": "Steve's fall is a simulation: a ragdoll with real tidal forces on every segment, slowed down on screen [SIMULATION].",
+     "alt": "Felt Steve the panda floating in space above a small black hole"
+    },
+    {
+     "big": "{g10m}",
+     "text": "A small black hole of {msm} Suns: its horizon is about {dia} across. At the horizon the stretch across Steve is {g10m} [ESTIMATE].",
+     "alt": "A small felt black hole with a glowing ring in the dark"
+    },
+    {
+     "big": "{gtiny}",
+     "text": "A giant: Sagittarius A*, about {msgr} million Suns [OBSERVED]. At its horizon the stretch across Steve is only {gtiny} [ESTIMATE].",
+     "alt": "A giant felt black hole surrounded by swirling purple clouds"
+    },
+    {
+     "big": "{sec}",
+     "text": "NASA simulated the plunge into a giant like ours: {sec} after crossing the horizon, even the camera is torn apart [SIMULATION].",
+     "alt": "Felt Steve tumbling towards a glowing giant black hole"
+    }
+   ],
+   "chart_e": {
+    "title": "The stretch at the horizon",
+    "sub": "tidal stretch across a {one} Steve, axis in millions of g · Pandas Lab calculation",
+    "rows": [
+     "Small black hole, 10 Suns",
+     "Sagittarius A*, 4.3 million Suns"
+    ],
+    "read": "How to read it: the giant's bar is there, but far too small to see. Double the mass and the stretch drops to a quarter [ESTIMATE].",
+    "note": "Astrophysicists call being stretched by tides spaghettification [OBSERVED]."
+   },
+   "m_h2": "Why the <em>giant</em> is gentler",
+   "m_p": [
+    "Already {above} above the small horizon, the stretch across Steve reaches {g1k}. The seams snap long before the edge [ESTIMATE].",
+    "The horizon of a giant is so far from its centre that gravity barely changes from head to feet [ESTIMATE].",
+    "Bigger still: M87*, about {m87} billion Suns, would stretch Steve even less at its horizon [OBSERVED]."
+   ],
+   "v_h2": "Bigger is not <em>safer</em>.",
+   "v_p": [
+    "<b>What we know:</b> the tide at the horizon falls with the square of the mass, so the giant lets Steve cross intact [ESTIMATE].",
+    "<b>What it means:</b> the bigger black hole does not save Steve. It just lets him cross before it tears him apart [SIMULATION]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C1": "A small black hole would shred Steve; a giant one would let him in (tides at the horizon).",
+    "C2": "{msm} solar masses: horizon radius {rs}, about {dia} across.",
+    "C3": "About {above} above that horizon, the stretch across a {one} Steve is {g1k} (radial tidal term).",
+    "C4": "Spaghettification is the astrophysicists' term for being stretched by tides.",
+    "C5": "At the horizon of a black hole of {msm} solar masses: about {g10m} across Steve.",
+    "C6": "Sagittarius A*: about {msgr} million solar masses.",
+    "C7": "At the horizon of Sagittarius A* the stretch across Steve is about {gtiny}.",
+    "C8": "The tide at the horizon scales with one over the mass squared: double the mass, a quarter of the stretch.",
+    "C9": "NASA 2024 visualisation, {msgr} million Suns: spaghettification {sec} after crossing the horizon.",
+    "C10": "M87*: {m87} billion solar masses; at its horizon the stretch across Steve is even smaller.",
+    "C11": "Steve's fall: a ragdoll with real tidal forces per segment, slowed down on screen; the seam strength is an assumption."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se cadessi in un buco nero?",
+   "title_html": "E se cadessi in un <em>buco nero</em>?",
+   "seo_title": "E se cadessi in un buco nero? | Caso 069 | Pandas Lab",
+   "description": "Un buco nero più grande ti farebbe a pezzi più in fretta? L'abbiamo provato su Steve: uno piccolo lo straccia prima dell'orizzonte, uno gigante lo lascia passare intero. Le prove e tutte le fonti.",
+   "lede": "Un buco nero più grande ti farebbe a pezzi più in fretta? Non l'abbiamo provato su di te. L'abbiamo provato su Steve.",
+   "q_h2": "Cavia: <em>Steve</em>",
+   "q_p": [
+    "Steve cade di piedi, una volta in un buco nero piccolo e una volta in uno gigante. Stesso Steve, stessa caduta [SCENARIO].",
+    "A farti a pezzi non è la gravità in sé, ma la differenza di attrazione tra i piedi e la testa: la marea."
+   ],
+   "q_note": "e chi vince? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "Steve",
+     "text": "La caduta di Steve è una simulazione: un pupazzo snodato con vere forze di marea su ogni segmento, rallentato sullo schermo [SIMULATION].",
+     "alt": "Steve il panda in feltro che fluttua nello spazio sopra un piccolo buco nero"
+    },
+    {
+     "big": "{g10m}",
+     "text": "Un buco nero piccolo da {msm} Soli: il suo orizzonte è largo circa {dia}. All'orizzonte lo stiramento su Steve è di {g10m} [ESTIMATE].",
+     "alt": "Un piccolo buco nero in feltro con un anello luminoso nel buio"
+    },
+    {
+     "big": "{gtiny}",
+     "text": "Un gigante: Sagittarius A*, circa {msgr} milioni di Soli [OBSERVED]. Al suo orizzonte lo stiramento su Steve è solo di {gtiny} [ESTIMATE].",
+     "alt": "Un buco nero gigante in feltro circondato da nubi viola vorticanti"
+    },
+    {
+     "big": "{sec}",
+     "text": "La NASA ha simulato la caduta in un gigante come il nostro: {sec} dopo aver passato l'orizzonte, anche la telecamera va in pezzi [SIMULATION].",
+     "alt": "Steve in feltro che precipita verso un buco nero gigante luminoso"
+    }
+   ],
+   "chart_e": {
+    "title": "Lo stiramento all'orizzonte",
+    "sub": "stiramento di marea su uno Steve di {one}, asse in milioni di g · calcolo Pandas Lab",
+    "rows": [
+     "Buco nero piccolo, 10 Soli",
+     "Sagittarius A*, 4,3 milioni di Soli"
+    ],
+    "read": "Come si legge: la barra del gigante c'è, ma è troppo piccola per vederla. Raddoppia la massa e lo stiramento scende a un quarto [ESTIMATE].",
+    "note": "Gli astrofisici chiamano spaghettificazione l'essere stirati dalle maree [OBSERVED]."
+   },
+   "m_h2": "Perché il <em>gigante</em> è più gentile",
+   "m_p": [
+    "Già {above} sopra l'orizzonte piccolo, lo stiramento su Steve arriva a {g1k}. Le cuciture saltano molto prima del bordo [ESTIMATE].",
+    "L'orizzonte di un gigante è così lontano dal centro che la gravità quasi non cambia dalla testa ai piedi [ESTIMATE].",
+    "Ancora più grande: M87*, circa {m87} miliardi di Soli, stirerebbe Steve ancora meno al suo orizzonte [OBSERVED]."
+   ],
+   "v_h2": "Più grande non vuol dire più <em>sicuro</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> la marea all'orizzonte cala con il quadrato della massa, quindi il gigante lascia passare Steve intero [ESTIMATE].",
+    "<b>Cosa significa:</b> il buco nero più grande non salva Steve. Lo lascia solo passare prima di farlo a pezzi [SIMULATION]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C1": "Un buco nero piccolo farebbe a pezzi Steve; uno gigante lo lascerebbe entrare (maree all'orizzonte).",
+    "C2": "{msm} masse solari: raggio dell'orizzonte {rs}, largo circa {dia}.",
+    "C3": "Circa {above} sopra quell'orizzonte, lo stiramento su uno Steve di {one} è {g1k} (termine di marea radiale).",
+    "C4": "Spaghettificazione è il termine degli astrofisici per l'essere stirati dalle maree.",
+    "C5": "All'orizzonte di un buco nero da {msm} masse solari: circa {g10m} su Steve.",
+    "C6": "Sagittarius A*: circa {msgr} milioni di masse solari.",
+    "C7": "All'orizzonte di Sagittarius A* lo stiramento su Steve è di circa {gtiny}.",
+    "C8": "La marea all'orizzonte va come uno fratto la massa al quadrato: doppia massa, un quarto dello stiramento.",
+    "C9": "Visualizzazione NASA 2024, {msgr} milioni di Soli: spaghettificazione {sec} dopo aver passato l'orizzonte.",
+    "C10": "M87*: {m87} miliardi di masse solari; al suo orizzonte lo stiramento su Steve è ancora più piccolo.",
+    "C11": "La caduta di Steve: un pupazzo snodato con vere forze di marea per segmento, rallentato sullo schermo; la resistenza delle cuciture è un'ipotesi."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du in ein Schwarzes Loch fallen würdest?",
+   "title_html": "Was wäre, wenn du in ein <em>Schwarzes Loch</em> fallen würdest?",
+   "seo_title": "Was wäre, wenn du in ein Schwarzes Loch fallen würdest? | Fall 069 | Pandas Lab",
+   "description": "Würde dich ein größeres Schwarzes Loch schneller zerreißen? Wir haben es an Steve getestet: Ein kleines zerfetzt ihn vor dem Horizont, ein riesiges lässt ihn heil hindurch. Die Beweise und alle Quellen.",
+   "lede": "Würde dich ein größeres Schwarzes Loch schneller zerreißen? Wir haben es nicht an dir getestet. Wir haben es an Steve getestet.",
+   "q_h2": "Versuchsperson: <em>Steve</em>",
+   "q_p": [
+    "Steve fällt mit den Füßen voran, einmal in ein kleines Schwarzes Loch und einmal in ein riesiges. Derselbe Steve, derselbe Fall [SCENARIO].",
+    "Was dich zerreißt, ist nicht die Schwerkraft selbst, sondern der Unterschied der Anziehung zwischen Füßen und Kopf: die Gezeitenkraft."
+   ],
+   "q_note": "und wer gewinnt? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "Steve",
+     "text": "Steves Fall ist eine Simulation: eine Gliederpuppe mit echten Gezeitenkräften auf jedem Segment, auf dem Bildschirm verlangsamt [SIMULATION].",
+     "alt": "Steve, der Filzpanda, schwebt im All über einem kleinen Schwarzen Loch"
+    },
+    {
+     "big": "{g10m}",
+     "text": "Ein kleines Schwarzes Loch von {msm} Sonnen: Sein Horizont misst etwa {dia}. Am Horizont beträgt die Streckung über Steve {g10m} [ESTIMATE].",
+     "alt": "Ein kleines Schwarzes Loch aus Filz mit einem leuchtenden Ring im Dunkeln"
+    },
+    {
+     "big": "{gtiny}",
+     "text": "Ein Riese: Sagittarius A*, etwa {msgr} Millionen Sonnen [OBSERVED]. An seinem Horizont beträgt die Streckung über Steve nur {gtiny} [ESTIMATE].",
+     "alt": "Ein riesiges Schwarzes Loch aus Filz, umgeben von wirbelnden violetten Wolken"
+    },
+    {
+     "big": "{sec}",
+     "text": "Die NASA hat den Sturz in einen Riesen wie unseren simuliert: {sec} nach dem Überqueren des Horizonts wird sogar die Kamera zerrissen [SIMULATION].",
+     "alt": "Steve aus Filz stürzt auf ein leuchtendes riesiges Schwarzes Loch zu"
+    }
+   ],
+   "chart_e": {
+    "title": "Die Streckung am Horizont",
+    "sub": "Gezeitenstreckung über einen Steve von {one}, Achse in Millionen g · Pandas-Lab-Rechnung",
+    "rows": [
+     "Kleines Schwarzes Loch, 10 Sonnen",
+     "Sagittarius A*, 4,3 Millionen Sonnen"
+    ],
+    "read": "So liest du es: Der Balken des Riesen ist da, aber viel zu klein, um ihn zu sehen. Doppelte Masse, ein Viertel der Streckung [ESTIMATE].",
+    "note": "Astrophysiker nennen das Strecken durch Gezeitenkräfte Spaghettifizierung [OBSERVED]."
+   },
+   "m_h2": "Warum der <em>Riese</em> sanfter ist",
+   "m_p": [
+    "Schon {above} über dem kleinen Horizont erreicht die Streckung über Steve {g1k}. Die Nähte reißen lange vor dem Rand [ESTIMATE].",
+    "Der Horizont eines Riesen liegt so weit vom Zentrum entfernt, dass sich die Schwerkraft von Kopf bis Fuß kaum ändert [ESTIMATE].",
+    "Noch größer: M87*, etwa {m87} Milliarden Sonnen, würde Steve an seinem Horizont noch weniger strecken [OBSERVED]."
+   ],
+   "v_h2": "Größer heißt nicht <em>sicherer</em>.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Die Gezeitenkraft am Horizont sinkt mit dem Quadrat der Masse, also lässt der Riese Steve heil hindurch [ESTIMATE].",
+    "<b>Was es bedeutet:</b> Das größere Schwarze Loch rettet Steve nicht. Es lässt ihn nur hinüber, bevor es ihn zerreißt [SIMULATION]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C1": "Ein kleines Schwarzes Loch würde Steve zerfetzen; ein riesiges würde ihn hineinlassen (Gezeiten am Horizont).",
+    "C2": "{msm} Sonnenmassen: Horizontradius {rs}, etwa {dia} Durchmesser.",
+    "C3": "Etwa {above} über diesem Horizont beträgt die Streckung über einen Steve von {one} {g1k} (radialer Gezeitenterm).",
+    "C4": "Spaghettifizierung ist der Fachbegriff der Astrophysiker für das Strecken durch Gezeiten.",
+    "C5": "Am Horizont eines Schwarzen Lochs von {msm} Sonnenmassen: etwa {g10m} über Steve.",
+    "C6": "Sagittarius A*: etwa {msgr} Millionen Sonnenmassen.",
+    "C7": "Am Horizont von Sagittarius A* beträgt die Streckung über Steve etwa {gtiny}.",
+    "C8": "Die Gezeitenkraft am Horizont geht mit eins durch Masse zum Quadrat: doppelte Masse, ein Viertel der Streckung.",
+    "C9": "NASA-Visualisierung 2024, {msgr} Millionen Sonnen: Spaghettifizierung {sec} nach dem Überqueren des Horizonts.",
+    "C10": "M87*: {m87} Milliarden Sonnenmassen; an seinem Horizont ist die Streckung über Steve noch kleiner.",
+    "C11": "Steves Fall: eine Gliederpuppe mit echten Gezeitenkräften pro Segment, verlangsamt; die Festigkeit der Nähte ist eine Annahme."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si cayeras en un agujero negro?",
+   "title_html": "¿Y si cayeras en un <em>agujero negro</em>?",
+   "seo_title": "¿Y si cayeras en un agujero negro? | Caso 069 | Pandas Lab",
+   "description": "¿Te despedazaría antes un agujero negro más grande? Lo probamos con Steve: uno pequeño lo destroza antes del horizonte, uno gigante lo deja cruzar entero. Las pruebas y todas las fuentes.",
+   "lede": "¿Te despedazaría antes un agujero negro más grande? No lo probamos contigo. Lo probamos con Steve.",
+   "q_h2": "Sujeto de prueba: <em>Steve</em>",
+   "q_p": [
+    "Steve cae de pie, una vez en un agujero negro pequeño y otra en uno gigante. El mismo Steve, la misma caída [SCENARIO].",
+    "Lo que te despedaza no es la gravedad en sí, sino la diferencia de atracción entre los pies y la cabeza: la marea."
+   ],
+   "q_note": "¿y quién gana? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "Steve",
+     "text": "La caída de Steve es una simulación: un muñeco articulado con fuerzas de marea reales en cada segmento, ralentizado en pantalla [SIMULATION].",
+     "alt": "Steve, el panda de fieltro, flotando en el espacio sobre un pequeño agujero negro"
+    },
+    {
+     "big": "{g10m}",
+     "text": "Un agujero negro pequeño de {msm} Soles: su horizonte mide unos {dia}. En el horizonte, el estiramiento sobre Steve es de {g10m} [ESTIMATE].",
+     "alt": "Un pequeño agujero negro de fieltro con un anillo brillante en la oscuridad"
+    },
+    {
+     "big": "{gtiny}",
+     "text": "Un gigante: Sagitario A*, unos {msgr} millones de Soles [OBSERVED]. En su horizonte el estiramiento sobre Steve es solo de {gtiny} [ESTIMATE].",
+     "alt": "Un agujero negro gigante de fieltro rodeado de nubes violetas en remolino"
+    },
+    {
+     "big": "{sec}",
+     "text": "La NASA simuló la caída en un gigante como el nuestro: {sec} después de cruzar el horizonte, hasta la cámara se despedaza [SIMULATION].",
+     "alt": "Steve de fieltro cayendo hacia un agujero negro gigante y brillante"
+    }
+   ],
+   "chart_e": {
+    "title": "El estiramiento en el horizonte",
+    "sub": "estiramiento de marea sobre un Steve de {one}, eje en millones de g · cálculo de Pandas Lab",
+    "rows": [
+     "Agujero negro pequeño, 10 Soles",
+     "Sagitario A*, 4,3 millones de Soles"
+    ],
+    "read": "Cómo leerlo: la barra del gigante está ahí, pero es demasiado pequeña para verla. Doble de masa, un cuarto del estiramiento [ESTIMATE].",
+    "note": "Los astrofísicos llaman espaguetización a ser estirado por las mareas [OBSERVED]."
+   },
+   "m_h2": "Por qué el <em>gigante</em> es más suave",
+   "m_p": [
+    "Ya a {above} sobre el horizonte pequeño, el estiramiento sobre Steve llega a {g1k}. Las costuras saltan mucho antes del borde [ESTIMATE].",
+    "El horizonte de un gigante está tan lejos del centro que la gravedad apenas cambia de la cabeza a los pies [ESTIMATE].",
+    "Más grande aún: M87*, unos {m87} mil millones de Soles, estiraría a Steve todavía menos en su horizonte [OBSERVED]."
+   ],
+   "v_h2": "Más grande no es más <em>seguro</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> la marea en el horizonte baja con el cuadrado de la masa, así que el gigante deja cruzar a Steve entero [ESTIMATE].",
+    "<b>Lo que significa:</b> el agujero negro más grande no salva a Steve. Solo lo deja cruzar antes de despedazarlo [SIMULATION]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C1": "Un agujero negro pequeño destrozaría a Steve; uno gigante lo dejaría entrar (mareas en el horizonte).",
+    "C2": "{msm} masas solares: radio del horizonte {rs}, unos {dia} de diámetro.",
+    "C3": "A unos {above} sobre ese horizonte, el estiramiento sobre un Steve de {one} es de {g1k} (término de marea radial).",
+    "C4": "Espaguetización es el término de los astrofísicos para ser estirado por las mareas.",
+    "C5": "En el horizonte de un agujero negro de {msm} masas solares: unos {g10m} sobre Steve.",
+    "C6": "Sagitario A*: unos {msgr} millones de masas solares.",
+    "C7": "En el horizonte de Sagitario A* el estiramiento sobre Steve es de unos {gtiny}.",
+    "C8": "La marea en el horizonte va como uno entre la masa al cuadrado: doble de masa, un cuarto del estiramiento.",
+    "C9": "Visualización de la NASA 2024, {msgr} millones de Soles: espaguetización {sec} después de cruzar el horizonte.",
+    "C10": "M87*: {m87} mil millones de masas solares; en su horizonte el estiramiento sobre Steve es aún menor.",
+    "C11": "La caída de Steve: un muñeco articulado con fuerzas de marea reales por segmento, ralentizado; la resistencia de las costuras es una suposición."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu tombais dans un trou noir ?",
+   "title_html": "Et si tu tombais dans un <em>trou noir</em> ?",
+   "seo_title": "Et si tu tombais dans un trou noir ? | Cas 069 | Pandas Lab",
+   "description": "Un trou noir plus gros te déchirerait-il plus vite ? Nous l'avons testé sur Steve : un petit le met en pièces avant l'horizon, un géant le laisse passer intact. Les preuves et toutes les sources.",
+   "lede": "Un trou noir plus gros te déchirerait-il plus vite ? Nous ne l'avons pas testé sur toi. Nous l'avons testé sur Steve.",
+   "q_h2": "Cobaye : <em>Steve</em>",
+   "q_p": [
+    "Steve tombe les pieds en avant, une fois dans un petit trou noir et une fois dans un géant. Le même Steve, la même chute [SCENARIO].",
+    "Ce qui te déchire, ce n'est pas la gravité elle-même, mais la différence d'attraction entre tes pieds et ta tête : la marée."
+   ],
+   "q_note": "et qui gagne ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "Steve",
+     "text": "La chute de Steve est une simulation : un pantin articulé avec de vraies forces de marée sur chaque segment, ralenti à l'écran [SIMULATION].",
+     "alt": "Steve, le panda en feutre, flottant dans l'espace au-dessus d'un petit trou noir"
+    },
+    {
+     "big": "{g10m}",
+     "text": "Un petit trou noir de {msm} Soleils : son horizon mesure environ {dia}. À l'horizon, l'étirement sur Steve est de {g10m} [ESTIMATE].",
+     "alt": "Un petit trou noir en feutre avec un anneau lumineux dans le noir"
+    },
+    {
+     "big": "{gtiny}",
+     "text": "Un géant : Sagittarius A*, environ {msgr} millions de Soleils [OBSERVED]. À son horizon, l'étirement sur Steve n'est que de {gtiny} [ESTIMATE].",
+     "alt": "Un trou noir géant en feutre entouré de nuages violets tourbillonnants"
+    },
+    {
+     "big": "{sec}",
+     "text": "La NASA a simulé la plongée dans un géant comme le nôtre : {sec} après avoir franchi l'horizon, même la caméra est déchirée [SIMULATION].",
+     "alt": "Steve en feutre plongeant vers un trou noir géant et lumineux"
+    }
+   ],
+   "chart_e": {
+    "title": "L'étirement à l'horizon",
+    "sub": "étirement de marée sur un Steve de {one}, axe en millions de g · calcul Pandas Lab",
+    "rows": [
+     "Petit trou noir, 10 Soleils",
+     "Sagittarius A*, 4,3 millions de Soleils"
+    ],
+    "read": "Comment le lire : la barre du géant est là, mais bien trop petite pour être vue. Masse doublée, étirement divisé par quatre [ESTIMATE].",
+    "note": "Les astrophysiciens appellent spaghettification le fait d'être étiré par les marées [OBSERVED]."
+   },
+   "m_h2": "Pourquoi le <em>géant</em> est plus doux",
+   "m_p": [
+    "Déjà à {above} au-dessus du petit horizon, l'étirement sur Steve atteint {g1k}. Les coutures lâchent bien avant le bord [ESTIMATE].",
+    "L'horizon d'un géant est si loin de son centre que la gravité change à peine de la tête aux pieds [ESTIMATE].",
+    "Encore plus gros : M87*, environ {m87} milliards de Soleils, étirerait Steve encore moins à son horizon [OBSERVED]."
+   ],
+   "v_h2": "Plus gros n'est pas plus <em>sûr</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> la marée à l'horizon baisse avec le carré de la masse, donc le géant laisse passer Steve intact [ESTIMATE].",
+    "<b>Ce que cela signifie :</b> le plus gros trou noir ne sauve pas Steve. Il le laisse juste passer avant de le déchirer [SIMULATION]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C1": "Un petit trou noir mettrait Steve en pièces ; un géant le laisserait entrer (marées à l'horizon).",
+    "C2": "{msm} masses solaires : rayon de l'horizon {rs}, environ {dia} de diamètre.",
+    "C3": "À environ {above} au-dessus de cet horizon, l'étirement sur un Steve de {one} est de {g1k} (terme de marée radial).",
+    "C4": "La spaghettification est le terme des astrophysiciens pour l'étirement par les marées.",
+    "C5": "À l'horizon d'un trou noir de {msm} masses solaires : environ {g10m} sur Steve.",
+    "C6": "Sagittarius A* : environ {msgr} millions de masses solaires.",
+    "C7": "À l'horizon de Sagittarius A*, l'étirement sur Steve est d'environ {gtiny}.",
+    "C8": "La marée à l'horizon varie comme un sur la masse au carré : masse doublée, étirement divisé par quatre.",
+    "C9": "Visualisation NASA 2024, {msgr} millions de Soleils : spaghettification {sec} après avoir franchi l'horizon.",
+    "C10": "M87* : {m87} milliards de masses solaires ; à son horizon, l'étirement sur Steve est encore plus faible.",
+    "C11": "La chute de Steve : un pantin articulé avec de vraies forces de marée par segment, ralenti ; la résistance des coutures est une hypothèse."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-27"
+}
