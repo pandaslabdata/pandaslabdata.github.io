@@ -24,7 +24,12 @@
    "p_proxima.jpg": "raw/073_G_PROXIMA.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/H0WMWmYQGyU"
+  }
+ ],
  "related": [
   "070",
   "068"
@@ -533,5 +538,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-10"
+ "released": "2026-12-10",
+ "yt": "H0WMWmYQGyU"
 }
