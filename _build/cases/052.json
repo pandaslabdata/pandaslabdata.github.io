@@ -1,0 +1,534 @@
+{
+ "_comment": [
+  "Site page of Case 052. Facts, labels and URLs are read (read-only) from the engine case file. Numbers only in 'numbers'.",
+  "Written 10/12/2026 from case052.json; cover and video from Motore Vox/output/studio/case052 (no folder in VIDEO PANDAS LAB yet)."
+ ],
+ "case": "052",
+ "engine_case": "Motore Vox/cases/case052.json",
+ "world": "physics",
+ "status": "CLOSED",
+ "updated": "2026-12-10",
+ "dominant_label": "ESTIMATE",
+ "images": {
+  "clip_src": "../Motore Vox/assets/case_052/parts/clips/piece_00.png",
+  "cover": "cover.jpg",
+  "og": "cover.jpg",
+  "poster": "p_takeoff.jpg",
+  "src_dir": "../Motore Vox/assets/case_052",
+  "copy": {
+   "cover.jpg": "../../output/studio/case052/cover_9x16.jpg",
+   "p_takeoff.jpg": "raw/v4/052v4_A_TAKEOFF.png",
+   "p_map.jpg": "raw/v4/052v4_F_MAP.png",
+   "p_speed.jpg": "raw/v4/052v4_B_SPEED.png",
+   "p_chimney.jpg": "raw/v4/052v4_C_CHIMNEY.png",
+   "p_radar.jpg": "raw/v4/052v4_H_RADAR.png"
+  }
+ },
+ "posts": [],
+ "related": [
+  "008",
+  "044"
+ ],
+ "numbers": {
+  "kids": {
+   "v": 700,
+   "d": 0,
+   "pre": "~"
+  },
+  "per": {
+   "v": 2.5,
+   "d": 1
+  },
+  "homes": {
+   "v": 280,
+   "d": 0
+  },
+  "hours": {
+   "v": 31,
+   "d": 0,
+   "u": " h"
+  },
+  "rate": {
+   "v": 2509,
+   "d": 0
+  },
+  "gap": {
+   "v": 30,
+   "d": 0,
+   "u": " m"
+  },
+  "speed": {
+   "v": 75,
+   "d": 0,
+   "u": " km/s",
+   "pre": "~"
+  },
+  "met": {
+   "r": [
+    11,
+    72
+   ],
+   "u": " km/s"
+  },
+  "gbig": {
+   "v": 77000000,
+   "d": 0,
+   "u": " g",
+   "pre": "~"
+  },
+  "pil": {
+   "v": 9,
+   "d": 0,
+   "u": " g",
+   "pre": "~"
+  },
+  "crash": {
+   "v": 214,
+   "d": 0,
+   "u": " g"
+  },
+  "ride": {
+   "v": 0.4,
+   "d": 1,
+   "u": " ms",
+   "pre": "~"
+  },
+  "fast": {
+   "v": 72,
+   "d": 0,
+   "u": " km/s"
+  },
+  "slow": {
+   "v": 11,
+   "d": 0,
+   "u": " km/s"
+  }
+ },
+ "exhibits": [
+  {
+   "claim": "C2,C4",
+   "img": "p_map.jpg"
+  },
+  {
+   "claim": "C7",
+   "img": "p_speed.jpg"
+  },
+  {
+   "claim": "C12",
+   "img": "p_chimney.jpg"
+  },
+  {
+   "claim": "C14",
+   "img": "p_radar.jpg"
+  }
+ ],
+ "charts": {
+  "e": {
+   "claims": [
+    "C7",
+    "C3,C5,C6,C10,C13"
+   ],
+   "axis_max": 80,
+   "axis": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "axis_u": "",
+   "rows": [
+    {
+     "val": "slow",
+     "width": 11,
+     "color": "blue"
+    },
+    {
+     "val": "fast",
+     "width": 72,
+     "color": "gold"
+    },
+    {
+     "val": "speed",
+     "width": 75,
+     "color": "red"
+    }
+   ]
+  }
+ },
+ "source_order": [
+  "C2,C4",
+  "C3,C5,C6,C10,C13",
+  "C7",
+  "C8",
+  "C11",
+  "C12",
+  "C14"
+ ],
+ "source_names": {
+  "C2,C4": "University of Exeter · Santa's sleigh physics, 2016",
+  "C3,C5,C6,C10,C13": "Pandas Lab calculation",
+  "C7": "American Meteor Society · Meteor FAQ",
+  "C8": "NASA Science · Meteors and meteorites",
+  "C11": "Air & Space Forces Magazine · G-LOC",
+  "C12": "Wikipedia · G-force (human tolerance)",
+  "C14": "National Guard · NORAD tracks Santa"
+ },
+ "read_override": {
+  "C2,C4": "full",
+  "C3,C5,C6,C10,C13": "calc",
+  "C7": "full",
+  "C8": "full",
+  "C11": "full",
+  "C12": "full",
+  "C14": "full"
+ },
+ "i18n": {
+  "en": {
+   "title": "What if you rode Santa's sleigh?",
+   "title_html": "What if you rode <em>Santa's sleigh</em>?",
+   "seo_title": "What If You Rode Santa's Sleigh? | Case 052 | Pandas Lab",
+   "description": "Hundreds of millions of homes in one night: the sleigh would fly at meteor speed at rooftop height and brake at millions of g at the first chimney. The numbers and every source.",
+   "lede": "Christmas Eve. Santa offers you the seat next to him. You have one night to visit every child on Earth.",
+   "q_h2": "One night, every <em>home</em>",
+   "q_p": [
+    "You climb into the sleigh, the reindeer pull, and the first chimney is already waiting [SCENARIO].",
+    "We did the maths of the delivery round, then checked what the speed and the stops would do to you."
+   ],
+   "q_note": "so how fast is it? →",
+   "e_h2": "Four <em>exhibits</em>",
+   "ex": [
+    {
+     "big": "{hours}",
+     "text": "About {kids} million children wait for presents. Thanks to the time zones, the night lasts {hours} [ESTIMATE].",
+     "alt": "Felt Santa and a passenger in front of a map of the time zones"
+    },
+    {
+     "big": "{speed}",
+     "text": "Meteoroids enter the air at {met} [OBSERVED]. Your sleigh would have to average {speed}, at rooftop height [ESTIMATE].",
+     "alt": "A felt sleigh streaking low over the roofs, the passenger's coat smoking"
+    },
+    {
+     "big": "{gbig}",
+     "text": "To stop at the first chimney, the sleigh brakes at {gbig}. The highest crash a human has survived peaked at {crash} [ESTIMATE].",
+     "alt": "A felt sleigh arriving at a snowy chimney"
+    },
+    {
+     "big": "1955",
+     "text": "NORAD has tracked Santa every Christmas Eve since 1955 [OBSERVED].",
+     "alt": "A felt radar operator watching a streak on the screen, both hands on the knobs"
+    }
+   ],
+   "chart_e": {
+    "title": "Faster than a meteor",
+    "sub": "speed, in km/s · American Meteor Society and Pandas Lab calculation",
+    "rows": [
+     "Slowest meteors",
+     "Fastest meteors",
+     "Santa's sleigh"
+    ],
+    "read": "How to read it: to visit every home in one night, the sleigh beats even the fastest meteors [ESTIMATE].",
+    "note": "At that speed, meteoroids burn up in the air [OBSERVED]."
+   },
+   "m_h2": "The <em>maths</em> of the round",
+   "m_p": [
+    "Say {per} children per home: about {homes} million stops. That is {rate} homes every second [ESTIMATE].",
+    "Even with homes just {gap} apart, the sleigh must average {speed}. Your coat starts to smoke [ESTIMATE].",
+    "Fighter pilots train for about {pil} [OBSERVED]. Your whole ride would last about {ride}, less than a thousandth of a second [ESTIMATE]."
+   ],
+   "v_h2": "Leave the sleigh to <em>Santa</em>.",
+   "v_p": [
+    "<b>What we know:</b> meteor speeds, pilot limits and NORAD's tradition are documented; the delivery round is our calculation.",
+    "<b>What it means:</b> tonight NORAD's radar would catch a streak of fire [ESTIMATE]."
+   ],
+   "f_h2": "Every <em>source</em>, and how we read it",
+   "src": {
+    "C12": "Braking at {gbig}, compared with about {pil} for trained pilots and a {crash} crash peak, the highest a human has survived.",
+    "C2,C4": "About {kids} million children celebrate Christmas; {hours} of night thanks to the time zones.",
+    "C7": "Meteoroids enter Earth's atmosphere at about {met}.",
+    "C8": "Meteoroids that enter the atmosphere at high speed burn up.",
+    "C11": "Fighter pilots train to cope with about {pil}.",
+    "C14": "NORAD began tracking Santa in December 1955.",
+    "C3,C5,C6,C10,C13": "Our calculation: {per} children per home and {gap} between homes give {homes} million homes, {rate} homes per second, {speed} on average and {gbig} of braking."
+   },
+   "w_h2": "The case in <em>motion</em>"
+  },
+  "it": {
+   "title": "E se viaggiassi sulla slitta di Babbo Natale?",
+   "title_html": "E se viaggiassi sulla <em>slitta di Babbo Natale</em>?",
+   "seo_title": "E se viaggiassi sulla slitta di Babbo Natale? | Caso 052 | Pandas Lab",
+   "description": "Centinaia di milioni di case in una notte: la slitta volerebbe alla velocità di una meteora ad altezza tetti e frenerebbe a milioni di g al primo camino. I numeri e tutte le fonti.",
+   "lede": "Vigilia di Natale. Babbo Natale ti offre il posto accanto a lui. Hai una notte per visitare tutti i bambini della Terra.",
+   "q_h2": "Una notte, tutte le <em>case</em>",
+   "q_p": [
+    "Sali sulla slitta, le renne tirano, e il primo camino ti aspetta già [SCENARIO].",
+    "Abbiamo fatto i conti del giro delle consegne, poi verificato cosa ti farebbero la velocità e le fermate."
+   ],
+   "q_note": "e quanto si va veloci? →",
+   "e_h2": "Quattro <em>prove</em>",
+   "ex": [
+    {
+     "big": "{hours}",
+     "text": "Circa {kids} milioni di bambini aspettano i regali. Grazie ai fusi orari la notte dura {hours} [ESTIMATE].",
+     "alt": "Babbo Natale in feltro e un passeggero davanti a una mappa dei fusi orari"
+    },
+    {
+     "big": "{speed}",
+     "text": "Le meteore entrano nell'aria a {met} [OBSERVED]. La tua slitta dovrebbe fare in media {speed}, ad altezza tetti [ESTIMATE].",
+     "alt": "Una slitta in feltro sfreccia bassa sopra i tetti, il cappotto del passeggero fuma"
+    },
+    {
+     "big": "{gbig}",
+     "text": "Per fermarsi al primo camino la slitta frena a {gbig}. Lo schianto più forte a cui un essere umano è sopravvissuto ha toccato {crash} [ESTIMATE].",
+     "alt": "Una slitta in feltro arriva a un camino innevato"
+    },
+    {
+     "big": "1955",
+     "text": "Il NORAD segue Babbo Natale ogni vigilia di Natale dal 1955 [OBSERVED].",
+     "alt": "Un operatore radar in feltro guarda una scia sullo schermo, con le due mani sulle manopole"
+    }
+   ],
+   "chart_e": {
+    "title": "Più veloce di una meteora",
+    "sub": "velocità, in km/s · American Meteor Society e calcolo Pandas Lab",
+    "rows": [
+     "Meteore più lente",
+     "Meteore più veloci",
+     "La slitta di Babbo Natale"
+    ],
+    "read": "Come si legge: per visitare tutte le case in una notte, la slitta batte anche le meteore più veloci [ESTIMATE].",
+    "note": "A quella velocità le meteore bruciano nell'aria [OBSERVED]."
+   },
+   "m_h2": "I <em>conti</em> del giro",
+   "m_p": [
+    "Diciamo {per} bambini per casa: circa {homes} milioni di fermate. Sono {rate} case ogni secondo [ESTIMATE].",
+    "Anche con le case a soli {gap} l'una dall'altra, la slitta deve fare in media {speed}. Il tuo cappotto comincia a fumare [ESTIMATE].",
+    "I piloti dei caccia si allenano per circa {pil} [OBSERVED]. Il tuo viaggio durerebbe circa {ride}, meno di un millesimo di secondo [ESTIMATE]."
+   ],
+   "v_h2": "La slitta lasciala a <em>Babbo Natale</em>.",
+   "v_p": [
+    "<b>Cosa sappiamo:</b> le velocità delle meteore, i limiti dei piloti e la tradizione del NORAD sono documentati; il giro delle consegne è un nostro calcolo.",
+    "<b>Cosa significa:</b> stanotte il radar del NORAD vedrebbe una scia di fuoco [ESTIMATE]."
+   ],
+   "f_h2": "Tutte le <em>fonti</em>, e come le abbiamo lette",
+   "src": {
+    "C12": "Frenata a {gbig}, contro circa {pil} per i piloti allenati e un picco di {crash} in uno schianto, il più alto a cui un essere umano è sopravvissuto.",
+    "C2,C4": "Circa {kids} milioni di bambini festeggiano il Natale; {hours} di notte grazie ai fusi orari.",
+    "C7": "Le meteore entrano nell'atmosfera terrestre a circa {met}.",
+    "C8": "Le meteore che entrano nell'atmosfera ad alta velocità bruciano.",
+    "C11": "I piloti dei caccia si allenano a reggere circa {pil}.",
+    "C14": "Il NORAD ha cominciato a seguire Babbo Natale nel dicembre 1955.",
+    "C3,C5,C6,C10,C13": "Il nostro calcolo: {per} bambini per casa e {gap} tra le case danno {homes} milioni di case, {rate} case al secondo, {speed} di media e {gbig} di frenata."
+   },
+   "w_h2": "Il caso in <em>movimento</em>"
+  },
+  "de": {
+   "title": "Was wäre, wenn du im Schlitten des Weihnachtsmanns mitfahren würdest?",
+   "title_html": "Was wäre, wenn du im <em>Schlitten des Weihnachtsmanns</em> mitfahren würdest?",
+   "seo_title": "Was wäre, wenn du im Schlitten des Weihnachtsmanns mitfahren würdest? | Fall 052 | Pandas Lab",
+   "description": "Hunderte Millionen Häuser in einer Nacht: Der Schlitten flöge mit Meteorgeschwindigkeit auf Dachhöhe und bremste am ersten Kamin mit Millionen g. Die Zahlen und alle Quellen.",
+   "lede": "Heiligabend. Der Weihnachtsmann bietet dir den Platz neben sich an. Du hast eine Nacht, um jedes Kind der Erde zu besuchen.",
+   "q_h2": "Eine Nacht, jedes <em>Haus</em>",
+   "q_p": [
+    "Du steigst in den Schlitten, die Rentiere ziehen, und der erste Kamin wartet schon [SCENARIO].",
+    "Wir haben die Lieferrunde durchgerechnet und dann geprüft, was Geschwindigkeit und Stopps mit dir machen würden."
+   ],
+   "q_note": "und wie schnell geht es? →",
+   "e_h2": "Vier <em>Beweisstücke</em>",
+   "ex": [
+    {
+     "big": "{hours}",
+     "text": "Etwa {kids} Millionen Kinder warten auf Geschenke. Dank der Zeitzonen dauert die Nacht {hours} [ESTIMATE].",
+     "alt": "Ein Weihnachtsmann aus Filz und ein Mitfahrer vor einer Karte der Zeitzonen"
+    },
+    {
+     "big": "{speed}",
+     "text": "Meteoroide treten mit {met} in die Luft ein [OBSERVED]. Dein Schlitten müsste im Schnitt {speed} fliegen, auf Dachhöhe [ESTIMATE].",
+     "alt": "Ein Filzschlitten rast tief über die Dächer, der Mantel des Mitfahrers raucht"
+    },
+    {
+     "big": "{gbig}",
+     "text": "Um am ersten Kamin anzuhalten, bremst der Schlitten mit {gbig}. Der stärkste Aufprall, den ein Mensch überlebt hat, erreichte {crash} [ESTIMATE].",
+     "alt": "Ein Filzschlitten erreicht einen verschneiten Kamin"
+    },
+    {
+     "big": "1955",
+     "text": "NORAD verfolgt den Weihnachtsmann seit 1955 an jedem Heiligabend [OBSERVED].",
+     "alt": "Ein Radaroperator aus Filz sieht einen Streifen auf dem Schirm, beide Hände an den Knöpfen"
+    }
+   ],
+   "chart_e": {
+    "title": "Schneller als ein Meteor",
+    "sub": "Geschwindigkeit in km/s · American Meteor Society und Pandas-Lab-Rechnung",
+    "rows": [
+     "Langsamste Meteore",
+     "Schnellste Meteore",
+     "Schlitten des Weihnachtsmanns"
+    ],
+    "read": "So liest du es: Um jedes Haus in einer Nacht zu besuchen, schlägt der Schlitten selbst die schnellsten Meteore [ESTIMATE].",
+    "note": "Bei dieser Geschwindigkeit verglühen Meteoroide in der Luft [OBSERVED]."
+   },
+   "m_h2": "Die <em>Rechnung</em> der Runde",
+   "m_p": [
+    "Nehmen wir {per} Kinder pro Haus: etwa {homes} Millionen Stopps. Das sind {rate} Häuser pro Sekunde [ESTIMATE].",
+    "Selbst wenn die Häuser nur {gap} auseinanderliegen, muss der Schlitten im Schnitt {speed} fliegen. Dein Mantel beginnt zu rauchen [ESTIMATE].",
+    "Kampfpiloten trainieren für etwa {pil} [OBSERVED]. Deine ganze Fahrt dauerte etwa {ride}, weniger als eine tausendstel Sekunde [ESTIMATE]."
+   ],
+   "v_h2": "Den Schlitten lieber dem <em>Weihnachtsmann</em> überlassen.",
+   "v_p": [
+    "<b>Was wir wissen:</b> Meteorgeschwindigkeiten, Grenzen von Piloten und die NORAD-Tradition sind belegt; die Lieferrunde ist unsere Rechnung.",
+    "<b>Was es bedeutet:</b> Heute Nacht würde das NORAD-Radar einen Feuerstreifen sehen [ESTIMATE]."
+   ],
+   "f_h2": "Jede <em>Quelle</em>, und wie wir sie gelesen haben",
+   "src": {
+    "C12": "Bremsen mit {gbig}, verglichen mit etwa {pil} für trainierte Piloten und einem Aufprall mit {crash}, dem höchsten, den ein Mensch überlebt hat.",
+    "C2,C4": "Etwa {kids} Millionen Kinder feiern Weihnachten; {hours} Nacht dank der Zeitzonen.",
+    "C7": "Meteoroide treten mit etwa {met} in die Erdatmosphäre ein.",
+    "C8": "Meteoroide, die schnell in die Atmosphäre eintreten, verglühen.",
+    "C11": "Kampfpiloten trainieren, um etwa {pil} auszuhalten.",
+    "C14": "NORAD begann im Dezember 1955, den Weihnachtsmann zu verfolgen.",
+    "C3,C5,C6,C10,C13": "Unsere Rechnung: {per} Kinder pro Haus und {gap} zwischen den Häusern ergeben {homes} Millionen Häuser, {rate} Häuser pro Sekunde, {speed} im Schnitt und {gbig} Bremsung."
+   },
+   "w_h2": "Der Fall in <em>Bewegung</em>"
+  },
+  "es": {
+   "title": "¿Y si viajaras en el trineo de Papá Noel?",
+   "title_html": "¿Y si viajaras en el <em>trineo de Papá Noel</em>?",
+   "seo_title": "¿Y si viajaras en el trineo de Papá Noel? | Caso 052 | Pandas Lab",
+   "description": "Cientos de millones de casas en una noche: el trineo volaría a la velocidad de un meteoro a la altura de los tejados y frenaría a millones de g en la primera chimenea. Los números y todas las fuentes.",
+   "lede": "Nochebuena. Papá Noel te ofrece el asiento a su lado. Tienes una noche para visitar a todos los niños de la Tierra.",
+   "q_h2": "Una noche, todas las <em>casas</em>",
+   "q_p": [
+    "Subes al trineo, los renos tiran y la primera chimenea ya te espera [SCENARIO].",
+    "Hicimos las cuentas del reparto y luego comprobamos qué te harían la velocidad y las paradas."
+   ],
+   "q_note": "¿y a qué velocidad va? →",
+   "e_h2": "Cuatro <em>pruebas</em>",
+   "ex": [
+    {
+     "big": "{hours}",
+     "text": "Unos {kids} millones de niños esperan regalos. Gracias a los husos horarios, la noche dura {hours} [ESTIMATE].",
+     "alt": "Papá Noel de fieltro y un pasajero ante un mapa de husos horarios"
+    },
+    {
+     "big": "{speed}",
+     "text": "Los meteoroides entran en el aire a {met} [OBSERVED]. Tu trineo tendría que ir de media a {speed}, a la altura de los tejados [ESTIMATE].",
+     "alt": "Un trineo de fieltro pasa rozando los tejados, el abrigo del pasajero echa humo"
+    },
+    {
+     "big": "{gbig}",
+     "text": "Para parar en la primera chimenea, el trineo frena a {gbig}. El choque más fuerte que ha sobrevivido un ser humano llegó a {crash} [ESTIMATE].",
+     "alt": "Un trineo de fieltro llega a una chimenea nevada"
+    },
+    {
+     "big": "1955",
+     "text": "El NORAD sigue a Papá Noel cada Nochebuena desde 1955 [OBSERVED].",
+     "alt": "Un operador de radar de fieltro mira una estela en la pantalla, con las dos manos en los mandos"
+    }
+   ],
+   "chart_e": {
+    "title": "Más rápido que un meteoro",
+    "sub": "velocidad, en km/s · American Meteor Society y cálculo de Pandas Lab",
+    "rows": [
+     "Meteoros más lentos",
+     "Meteoros más rápidos",
+     "El trineo de Papá Noel"
+    ],
+    "read": "Cómo leerlo: para visitar todas las casas en una noche, el trineo supera incluso a los meteoros más rápidos [ESTIMATE].",
+    "note": "A esa velocidad, los meteoroides se queman en el aire [OBSERVED]."
+   },
+   "m_h2": "Las <em>cuentas</em> del reparto",
+   "m_p": [
+    "Digamos {per} niños por casa: unos {homes} millones de paradas. Son {rate} casas por segundo [ESTIMATE].",
+    "Aunque las casas estén a solo {gap} unas de otras, el trineo debe ir de media a {speed}. Tu abrigo empieza a echar humo [ESTIMATE].",
+    "Los pilotos de caza entrenan para unos {pil} [OBSERVED]. Todo tu viaje duraría unos {ride}, menos de una milésima de segundo [ESTIMATE]."
+   ],
+   "v_h2": "Deja el trineo a <em>Papá Noel</em>.",
+   "v_p": [
+    "<b>Lo que sabemos:</b> las velocidades de los meteoros, los límites de los pilotos y la tradición del NORAD están documentados; el reparto es nuestro cálculo.",
+    "<b>Lo que significa:</b> esta noche el radar del NORAD vería una estela de fuego [ESTIMATE]."
+   ],
+   "f_h2": "Todas las <em>fuentes</em>, y cómo las leímos",
+   "src": {
+    "C12": "Frenada a {gbig}, frente a unos {pil} para pilotos entrenados y un pico de {crash} en un choque, el mayor que ha sobrevivido un ser humano.",
+    "C2,C4": "Unos {kids} millones de niños celebran la Navidad; {hours} de noche gracias a los husos horarios.",
+    "C7": "Los meteoroides entran en la atmósfera terrestre a unos {met}.",
+    "C8": "Los meteoroides que entran en la atmósfera a gran velocidad se queman.",
+    "C11": "Los pilotos de caza entrenan para aguantar unos {pil}.",
+    "C14": "El NORAD empezó a seguir a Papá Noel en diciembre de 1955.",
+    "C3,C5,C6,C10,C13": "Nuestro cálculo: {per} niños por casa y {gap} entre casas dan {homes} millones de casas, {rate} casas por segundo, {speed} de media y {gbig} de frenada."
+   },
+   "w_h2": "El caso en <em>movimiento</em>"
+  },
+  "fr": {
+   "title": "Et si tu montais dans le traîneau du père Noël ?",
+   "title_html": "Et si tu montais dans le <em>traîneau du père Noël</em> ?",
+   "seo_title": "Et si tu montais dans le traîneau du père Noël ? | Cas 052 | Pandas Lab",
+   "description": "Des centaines de millions de maisons en une nuit : le traîneau volerait à la vitesse d'un météore à hauteur des toits et freinerait à des millions de g à la première cheminée. Les chiffres et toutes les sources.",
+   "lede": "Veille de Noël. Le père Noël t'offre la place à côté de lui. Tu as une nuit pour rendre visite à tous les enfants de la Terre.",
+   "q_h2": "Une nuit, toutes les <em>maisons</em>",
+   "q_p": [
+    "Tu montes dans le traîneau, les rennes tirent, et la première cheminée t'attend déjà [SCENARIO].",
+    "Nous avons fait les calculs de la tournée, puis vérifié ce que la vitesse et les arrêts te feraient."
+   ],
+   "q_note": "et ça va à quelle vitesse ? →",
+   "e_h2": "Quatre <em>pièces</em>",
+   "ex": [
+    {
+     "big": "{hours}",
+     "text": "Environ {kids} millions d'enfants attendent des cadeaux. Grâce aux fuseaux horaires, la nuit dure {hours} [ESTIMATE].",
+     "alt": "Un père Noël en feutre et un passager devant une carte des fuseaux horaires"
+    },
+    {
+     "big": "{speed}",
+     "text": "Les météoroïdes entrent dans l'air à {met} [OBSERVED]. Ton traîneau devrait rouler en moyenne à {speed}, à hauteur des toits [ESTIMATE].",
+     "alt": "Un traîneau en feutre file au ras des toits, le manteau du passager fume"
+    },
+    {
+     "big": "{gbig}",
+     "text": "Pour s'arrêter à la première cheminée, le traîneau freine à {gbig}. Le choc le plus violent auquel un humain a survécu a atteint {crash} [ESTIMATE].",
+     "alt": "Un traîneau en feutre arrive à une cheminée enneigée"
+    },
+    {
+     "big": "1955",
+     "text": "Le NORAD suit le père Noël chaque veille de Noël depuis 1955 [OBSERVED].",
+     "alt": "Un opérateur radar en feutre regarde une traînée sur l'écran, les deux mains sur les boutons"
+    }
+   ],
+   "chart_e": {
+    "title": "Plus rapide qu'un météore",
+    "sub": "vitesse, en km/s · American Meteor Society et calcul Pandas Lab",
+    "rows": [
+     "Météores les plus lents",
+     "Météores les plus rapides",
+     "Le traîneau du père Noël"
+    ],
+    "read": "Comment le lire : pour visiter toutes les maisons en une nuit, le traîneau bat même les météores les plus rapides [ESTIMATE].",
+    "note": "À cette vitesse, les météoroïdes brûlent dans l'air [OBSERVED]."
+   },
+   "m_h2": "Les <em>calculs</em> de la tournée",
+   "m_p": [
+    "Disons {per} enfants par maison : environ {homes} millions d'arrêts. Cela fait {rate} maisons par seconde [ESTIMATE].",
+    "Même avec des maisons à seulement {gap} les unes des autres, le traîneau doit rouler en moyenne à {speed}. Ton manteau commence à fumer [ESTIMATE].",
+    "Les pilotes de chasse s'entraînent pour environ {pil} [OBSERVED]. Tout ton voyage durerait environ {ride}, moins d'un millième de seconde [ESTIMATE]."
+   ],
+   "v_h2": "Laisse le traîneau au <em>père Noël</em>.",
+   "v_p": [
+    "<b>Ce que l'on sait :</b> les vitesses des météores, les limites des pilotes et la tradition du NORAD sont documentées ; la tournée est notre calcul.",
+    "<b>Ce que cela signifie :</b> cette nuit, le radar du NORAD verrait une traînée de feu [ESTIMATE]."
+   ],
+   "f_h2": "Toutes les <em>sources</em>, et comment nous les avons lues",
+   "src": {
+    "C12": "Freinage à {gbig}, contre environ {pil} pour des pilotes entraînés et un pic de {crash} lors d'un choc, le plus élevé auquel un humain a survécu.",
+    "C2,C4": "Environ {kids} millions d'enfants fêtent Noël ; {hours} de nuit grâce aux fuseaux horaires.",
+    "C7": "Les météoroïdes entrent dans l'atmosphère terrestre à environ {met}.",
+    "C8": "Les météoroïdes qui entrent dans l'atmosphère à grande vitesse brûlent.",
+    "C11": "Les pilotes de chasse s'entraînent à supporter environ {pil}.",
+    "C14": "Le NORAD a commencé à suivre le père Noël en décembre 1955.",
+    "C3,C5,C6,C10,C13": "Notre calcul : {per} enfants par maison et {gap} entre les maisons donnent {homes} millions de maisons, {rate} maisons par seconde, {speed} en moyenne et {gbig} de freinage."
+   },
+   "w_h2": "L'affaire en <em>mouvement</em>"
+  }
+ },
+ "released": "2026-12-24"
+}
