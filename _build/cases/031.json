@@ -24,7 +24,12 @@
    "p_tide.jpg": "raw/031_I_TIDE.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/gujMq73Nt18"
+  }
+ ],
  "related": [
   "067",
   "073"
@@ -506,5 +511,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-12"
+ "released": "2026-12-12",
+ "yt": "gujMq73Nt18"
 }
