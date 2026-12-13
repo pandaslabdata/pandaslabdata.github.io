@@ -24,7 +24,12 @@
    "p_island.jpg": "raw/033_G_ISLAND.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/j7XrEHqXwoc"
+  }
+ ],
  "related": [
   "071",
   "031"
@@ -593,5 +598,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-13"
+ "released": "2026-12-13",
+ "yt": "j7XrEHqXwoc"
 }
