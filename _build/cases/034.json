@@ -24,7 +24,12 @@
    "p_moon.jpg": "raw/034_H_MOON.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/qE-gGWIKvGQ"
+  }
+ ],
  "related": [
   "073",
   "020"
@@ -521,5 +526,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-16"
+ "released": "2026-12-16",
+ "yt": "qE-gGWIKvGQ"
 }

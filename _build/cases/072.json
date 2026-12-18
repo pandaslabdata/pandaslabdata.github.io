@@ -24,7 +24,12 @@
    "p_morocco.jpg": "raw/072_E_MOROCCO.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/4uBtXN8aUgA"
+  }
+ ],
  "related": [
   "061",
   "020"
@@ -522,5 +527,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-15"
+ "released": "2026-12-15",
+ "yt": "4uBtXN8aUgA"
 }
