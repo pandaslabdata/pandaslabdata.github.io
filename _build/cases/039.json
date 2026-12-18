@@ -24,7 +24,12 @@
    "p_legend.jpg": "raw/039_F_LEGEND.png"
   }
  },
- "posts": [],
+ "posts": [
+  {
+   "platform": "YouTube Short",
+   "url": "https://www.youtube.com/shorts/SEdRqMdhIWM"
+  }
+ ],
  "related": [
   "073",
   "070"
@@ -487,5 +492,6 @@
    "w_h2": "L'affaire en <em>mouvement</em>"
   }
  },
- "released": "2026-12-18"
+ "released": "2026-12-18",
+ "yt": "SEdRqMdhIWM"
 }
